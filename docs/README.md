@@ -30,6 +30,15 @@ agent/tool configuration are deliberately excluded from this reorganization.
 - [Original retraining decisions and historical review](retraining_v007.md)
   — contains clearly marked superseded sections; not a live job-status report.
 
+## v008 hand-off (male and female models, female temporal pilot)
+
+- **[Where the hand-off's files live, and their checksums](handoff_v008/INTEGRATION.md)**
+  — v008 male (5-node) and female (1-node) top-down models in `models/v008/`,
+  282 burrow labels, both full videos and the pilot's check kit in
+  `checks/female_temporal_pilot_v002/`.
+- The collaborator's notes, unedited: [models](handoff_v008/README.md),
+  [plan for female tracks](handoff_v008/PLAN.md), [how to check it](handoff_v008/CHECKING.md).
+
 ## New-model predictions and optional experimental tracking
 
 - [1,000-frame continuation-threshold / five-missed-frame tests](prediction_grace_tests.md)

@@ -45,5 +45,11 @@ models/**/*.ckpt
 !/demo/crab_cam2_2_middle_2000/observations.parquet
 !/demo/crab_cam2_2_middle_2000/frames.parquet
 
+# v008 hand-off (2026-12-23; docs/handoff_v008/INTEGRATION.md). Small hand labels are
+# tracked; checkpoints, full videos and answer-key clips stay ignored and are pinned
+# by docs/handoff_v008/SHA256SUMS.repo.
+!/data/labels/burrows/BurrowLabels3.slp
+!/checks/female_temporal_pilot_v002/answer_key/answer_key_f*.slp
+
 # Local agent planning scratch.
 .superpowers/
