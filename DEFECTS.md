@@ -159,3 +159,13 @@
 - **Impact:** a zero-error rule on a hold-out that grows with the data rejects every candidate, and the pipeline threshold rule built on it (v006) drives the learned threshold to 0.99 on large data (43% test recall)
 - **Regression test:** tests/test_gap_scaling.py::test_role_scores_matches_compare_on_committed_sweeps (plants-only scoring reproduces compare); no rule change was coded
 - **Fix:** none to the rule; the v007 default was chosen on recall at comparable false links (docs/GAP_BRIDGING.md, 'v007 default'). Open: a precision target below 1.0 or a false-link rate per plant, decoy targets scored separately, and a fixed check horizon
+
+## D-017 — hand-off README says the full videos are not included
+- **Found:** 2026-12-23, bringing the v008 hand-off into the repository
+- **Status:** wontfix in the copy (docs/handoff_v008/README.md is kept unedited); corrected in docs/handoff_v008/INTEGRATION.md
+- **Where:** docs/handoff_v008/README.md, "Not included"
+- **Symptom:** lists "full videos" as available on request, but `Crab_Cam_2_2.mp4` and `Crab_Cam_2_3.mp4` (11 GB each) are in the hand-off folder; they were added after its `SHA256SUMS` was written, so they have no checksum there
+- **Repro:** `ls crab_handoff/*.mp4`; `grep -c mp4 crab_handoff/SHA256SUMS` lists only the two answer-key clips
+- **Impact:** documentation only; the videos match the v007 pins (Cam 2_2 sha256 in demo/crab_cam2_2_middle_300/DEMO_COMPLETE.json, both byte counts in predictions/v007_best_body_first_v001/RUN_MANIFEST.json) and are pinned in docs/handoff_v008/SHA256SUMS.repo
+- **Regression test:** none (documentation)
+- **Fix:** none to the copy; tell the collaborator

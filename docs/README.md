@@ -38,6 +38,11 @@ agent/tool configuration are deliberately excluded from this reorganization.
   `checks/female_temporal_pilot_v002/`.
 - The collaborator's notes, unedited: [models](handoff_v008/README.md),
   [plan for female tracks](handoff_v008/PLAN.md), [how to check it](handoff_v008/CHECKING.md).
+- **[Gap bridging vs the female pilot: where they agree, conflict, and how to combine them](handoff_v008/GAP_BRIDGING_VS_PILOT.md)**
+- [Reproducing and scaling the pilot](handoff_v008/PILOT_REPRODUCTION.md)
+  — `scripts/v008_pilot_runner.py` runs the frozen `pilot.py` on v008 predictions made here.
+- Checks: [identity across gaps](../checks/female_identity_check_v001/README.md) (direction 3),
+  [burrow labels vs both videos](../checks/burrow_alignment_v001/README.md).
 
 ## New-model predictions and optional experimental tracking
 

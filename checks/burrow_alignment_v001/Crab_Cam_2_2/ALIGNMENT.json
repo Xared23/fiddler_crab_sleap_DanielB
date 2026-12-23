@@ -1,0 +1,102 @@
+[
+ {
+  "frame": 0,
+  "source": "data/labels/burrows/BurrowLabels3.slp clip frame 563",
+  "n_burrows": 282,
+  "shift_used_px": [
+   0,
+   0
+  ],
+  "v001_rejected_shift_px": [
+   -6,
+   -2
+  ],
+  "darkness_at_shift": 51.0601921081543,
+  "darkness_at_zero_shift": 56.30363845825195,
+  "z_score_vs_all_shifts": 9.724426157210923,
+  "median_residual_px": 9.219544457292887,
+  "accepted": true,
+  "z_score_zero_shift": 9.103307739616207,
+  "rule": "zero shift, confirmed by eye on burrows_overlay_zoom.jpg (v001)"
+ },
+ {
+  "frame": 7200,
+  "source": "data/labels/burrows/BurrowLabels3.slp clip frame 563",
+  "n_burrows": 282,
+  "shift_used_px": [
+   0,
+   0
+  ],
+  "v001_rejected_shift_px": [
+   -8,
+   -2
+  ],
+  "darkness_at_shift": 53.24058151245117,
+  "darkness_at_zero_shift": 61.88290786743164,
+  "z_score_vs_all_shifts": 9.717952115902174,
+  "median_residual_px": 8.602325267042627,
+  "accepted": true,
+  "z_score_zero_shift": 8.675186429493321,
+  "rule": "zero shift, confirmed by eye on burrows_overlay_zoom.jpg (v001)"
+ },
+ {
+  "frame": 14400,
+  "source": "data/labels/burrows/BurrowLabels3.slp clip frame 563",
+  "n_burrows": 282,
+  "shift_used_px": [
+   0,
+   0
+  ],
+  "v001_rejected_shift_px": [
+   -8,
+   -5
+  ],
+  "darkness_at_shift": 55.183528900146484,
+  "darkness_at_zero_shift": 68.85205841064453,
+  "z_score_vs_all_shifts": 9.51025020203757,
+  "median_residual_px": 8.06225774829855,
+  "accepted": true,
+  "z_score_zero_shift": 7.8795505056768445,
+  "rule": "zero shift, confirmed by eye on burrows_overlay_zoom.jpg (v001)"
+ },
+ {
+  "frame": 21600,
+  "source": "data/labels/burrows/BurrowLabels3.slp clip frame 563",
+  "n_burrows": 282,
+  "shift_used_px": [
+   0,
+   0
+  ],
+  "v001_rejected_shift_px": [
+   -8,
+   -6
+  ],
+  "darkness_at_shift": 45.565181732177734,
+  "darkness_at_zero_shift": 63.337310791015625,
+  "z_score_vs_all_shifts": 9.71394014899697,
+  "median_residual_px": 8.602325267042627,
+  "accepted": true,
+  "z_score_zero_shift": 7.721629144190686,
+  "rule": "zero shift, confirmed by eye on burrows_overlay_zoom.jpg (v001)"
+ },
+ {
+  "frame": 28710,
+  "source": "data/labels/burrows/BurrowLabels3.slp clip frame 563",
+  "n_burrows": 282,
+  "shift_used_px": [
+   0,
+   0
+  ],
+  "v001_rejected_shift_px": [
+   -9,
+   -9
+  ],
+  "darkness_at_shift": 47.3582763671875,
+  "darkness_at_zero_shift": 75.7382583618164,
+  "z_score_vs_all_shifts": 9.862249071727058,
+  "median_residual_px": 8.48528137423857,
+  "accepted": true,
+  "z_score_zero_shift": 6.5468813602163625,
+  "rule": "zero shift, confirmed by eye on burrows_overlay_zoom.jpg (v001)"
+ }
+]

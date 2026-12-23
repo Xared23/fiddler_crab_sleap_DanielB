@@ -50,6 +50,11 @@ models/**/*.ckpt
 # by docs/handoff_v008/SHA256SUMS.repo.
 !/data/labels/burrows/BurrowLabels3.slp
 !/checks/female_temporal_pilot_v002/answer_key/answer_key_f*.slp
+# v008 prediction chunks (scripts/v008_pilot_runner.py predict): payload, not source;
+# each folder's RUN_MANIFEST.json stays tracked.
+/predictions/v008_*/*/*.npz
+# Full-frame burrow overlays (3-4 MB each); the zoom overlays are tracked.
+/checks/burrow_alignment_v001/*/f*/burrows_overlay_full.jpg
 
 # Local agent planning scratch.
 .superpowers/
