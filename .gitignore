@@ -55,6 +55,8 @@ models/**/*.ckpt
 /predictions/v008_*/*/*.npz
 # Full-frame burrow overlays (3-4 MB each); the zoom overlays are tracked.
 /checks/burrow_alignment_v001/*/f*/burrows_overlay_full.jpg
+# Pilot runs here: OUT/predict_chunks is a symlink to a predictions/ folder.
+/checks/female_temporal_v008_*/predict_chunks
 
 # Local agent planning scratch.
 .superpowers/

@@ -169,3 +169,13 @@
 - **Impact:** documentation only; the videos match the v007 pins (Cam 2_2 sha256 in demo/crab_cam2_2_middle_300/DEMO_COMPLETE.json, both byte counts in predictions/v007_best_body_first_v001/RUN_MANIFEST.json) and are pinned in docs/handoff_v008/SHA256SUMS.repo
 - **Regression test:** none (documentation)
 - **Fix:** none to the copy; tell the collaborator
+
+## D-018 — the hand-off pilot keeps every keyframe's full grey image alive (OOM on a full video)
+- **Found:** 2026-12-23, running the frozen pilot's `track` stage on all of Crab_Cam_2_3 (Slurm 20558597)
+- **Status:** wontfix in the frozen copy (checks/female_temporal_pilot_v002/source/pilot.py is a provenance snapshot); worked around with memory
+- **Where:** checks/female_temporal_pilot_v002/source/pilot.py, `stage_track`, keyframe loop (`c = g[...]`, `prev_a[i] = c`)
+- **Symptom:** each keyframe's grey image `g` is a 7680×4320 float32 array (132.7 MB). The 32×32 appearance crop stored in `prev_a[i]` is a view into it, not a copy, so every track that ends keeps its last keyframe's whole image alive. Memory grows by about one image per keyframe, about 128 GB for a 28,800-frame video (960 keyframes)
+- **Repro:** `STAGE=track sbatch --mem=96G jobs/v008_pilot_cpu.slurm ... --start 0 --stop 28800` is OOM-killed at keyframe 22380 with MaxRSS 100.7 GB (about 134 MB per keyframe read); the 3,600-frame pilot window (120 keyframes) fits in 48 GB
+- **Impact:** memory only; outputs are unaffected. Full-video runs need about 1.4 × 10^-4 GB per frame of window plus overhead, or windowed runs
+- **Regression test:** none (not fixed; frozen code)
+- **Fix:** none in the copy (`prev_a[i] = c.copy()` would bound it); run with `--mem` ≥ 180G for a full video. Tell the collaborator

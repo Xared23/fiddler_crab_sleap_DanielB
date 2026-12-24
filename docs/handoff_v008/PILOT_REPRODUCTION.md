@@ -54,3 +54,38 @@ Tests: `tests/test_v008_pilot_runner.py`. These include the hand-off's own
 
 So a separate 0.2 female run is not needed, which saves about 7 GPU-hours per
 video.
+
+## Reproduction of the pilot window (frames 20400–23999)
+
+This is `checks/female_temporal_v008_cam2_3_pilot_window/`, made from the
+full-video predictions below (Slurm 20558596, 2 min CPU). It is compared with
+the hand-off's `checks/female_temporal_pilot_v002/`.
+
+| | Hand-off | Here |
+|---|---:|---:|
+| Female detections per frame, 0.05 / 0.2 | 158.0 / 109.9 | 158.0 / 109.9 |
+| Tracks; median real detections; share of detections in tracks ≥ 10 s | 2,246; 31; 0.838 | identical |
+| Track geometry and every track point (`tracks.csv`, `track_points.csv.gz`) | | **identical** |
+| Interpolated points; burrow joins | 30,733; 638 | identical |
+| `flicker`; `at_burrow` | 813; 184 | identical |
+| Male model | v008, older checkpoint | v008, 200 epochs |
+| Male detections per frame | 188.9 | 188.5 |
+| Male distance (histogram valley + 0.5) | 21.5 px | 22.5 px |
+| `male_overlap` tracks | 245 | 276 (206 in both, 39 only in the hand-off, 70 only here) |
+| `motionless`; `weak` | 61; 54 | 63; 53 |
+| Review rows (motionless / weak / male) | 61 / 54 / 157 | 63 / 53 / 173 |
+| Burrow fit (darkest shift; z there; z at zero shift) | (−7, −9) | (−7, −9); 9.7; 7.3 |
+
+- Everything that depends only on the female model, the burrows and
+  `pilot.py` reproduces exactly. That covers detections, tracking, gap filling,
+  burrow joins and `flicker`.
+- **The male model alone changes about a third of the `male_overlap` flags.**
+  The two males-per-frame counts are nearly equal, so the change comes from
+  which males are found and where, not from how many. Versions D–F of the
+  answer-key score inherit this. Score them with the male model that will be
+  used in production (the 200-epoch one), and treat male-overlap results as
+  specific to that model.
+- The hand-off's `review_calls.csv` and pictures were made with the older male
+  model. A reviewer using the 200-epoch model's flags should use
+  `checks/female_temporal_v008_cam2_3_pilot_window/review/` and its
+  `review_calls.csv`.
