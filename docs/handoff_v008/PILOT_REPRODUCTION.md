@@ -89,3 +89,55 @@ the hand-off's `checks/female_temporal_pilot_v002/`.
   model. A reviewer using the 200-epoch model's flags should use
   `checks/female_temporal_v008_cam2_3_pilot_window/review/` and its
   `review_calls.csv`.
+
+## Whole of Crab_Cam_2_3 (frames 0–28799, 16 min)
+
+This is `checks/female_temporal_v008_cam2_3_full/`, made by the same frozen
+`pilot.py` with the pilot's settings unchanged. It ran as Slurm 20561647:
+20 min CPU, peak memory 125 GB (D-018: request `--mem=190G` for a full video).
+The point table and the 195 review sheets are git-ignored and pinned in
+`PAYLOAD_SHA256SUMS`.
+
+| | Pilot window (2 min) | Whole video |
+|---|---:|---:|
+| Female detections per frame, 0.05 / 0.2 | 158.0 / 109.9 | 151.5 / 98.1 |
+| Male detections per frame (200-epoch model) | 188.5 | 171.9 |
+| Tracks | 2,246 | 19,034 |
+| Median real detections per track | 31 | 27 |
+| Share of real detections in tracks ≥ 1 s / ≥ 10 s | 0.984 / 0.838 | 0.982 / 0.822 |
+| Interpolated points per frame; burrow joins | 8.5; 638 | 10.3; 5,365 |
+| `motionless` / `weak` / `male_overlap` tracks | 63 / 53 / 276 | 588 / 472 / 2,123 |
+| Review rows (motionless / weak / male) | 63 / 53 / 173 | 588 / 465 / 1,277 |
+| Longest track | 120 s (the window) | 580 s; 6 tracks ≥ 5 min |
+
+**Consistency with the window run:** all 496,100 real points of the window
+run are also in the whole-video run, which adds 1,066 more in that range.
+These are weak continuations of tracks that started before frame 20400.
+
+**By 2-minute block** (shares are of real detections):
+
+| Frames | Real per frame | Interpolated per frame | Tracks started | In tracks ≥ 10 s | `motionless` | `weak` | `male_overlap` |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 0–3599 | 121.8 | 10.2 | 2,451 | 0.814 | 0.156 | 0.021 | 0.057 |
+| 3600–7199 | 122.0 | 10.9 | 2,500 | 0.798 | 0.136 | 0.030 | 0.040 |
+| 7200–10799 | 126.0 | 11.8 | 2,736 | 0.783 | 0.128 | 0.026 | 0.048 |
+| 10800–14399 | 138.1 | 11.3 | 2,405 | 0.819 | 0.128 | 0.023 | 0.047 |
+| 14400–17999 | 132.9 | 11.0 | 2,388 | 0.822 | 0.110 | 0.031 | 0.039 |
+| 18000–21599 | 139.1 | 9.7 | 2,331 | 0.831 | 0.096 | 0.025 | 0.050 |
+| 21600–25199 | 137.5 | 8.8 | 2,028 | 0.864 | 0.095 | 0.021 | 0.047 |
+| 25200–28799 | 132.4 | 8.8 | 2,195 | 0.838 | 0.085 | 0.016 | 0.045 |
+
+- **Continuity holds over the whole video.** In every block, 78–86% of real
+  detections are in tracks of at least 10 s.
+- **The pilot window is a favourable sample.** It lies in the last third of
+  the video, where continuity is highest and `motionless` junk is lowest.
+  - `motionless` falls steadily from 15.6% of detections in the first
+    2 minutes to 8.5% in the last.
+  - Answer-key results from frames 20928 and 21600 may therefore understate
+    the effect of removing motionless tracks early in the video.
+  - A third answer-key frame from the first 4 minutes would test this.
+- **The review load grows with the video:** 2,330 flagged tracks over
+  16 minutes, against 289 in the window. A person can't review that many by
+  hand. It needs either the answer-key decision on whether to drop flagged
+  groups without review (version E against F), or a VLM pass as the hand-off
+  suggests.
