@@ -57,10 +57,10 @@ models/**/*.ckpt
 /checks/burrow_alignment_v001/*/f*/burrows_overlay_full.jpg
 # Pilot runs here: OUT/predict_chunks is a symlink to a predictions/ folder.
 /checks/female_temporal_v008_*/predict_chunks
-# Full-video pilot payloads (82 MB points, 146 MB sheets); pinned by PAYLOAD_SHA256SUMS.
-/checks/female_temporal_v008_cam2_3_full/track_points.csv.gz
-/checks/female_temporal_v008_cam2_3_full/review/
-/checks/female_temporal_v008_cam2_3_full/burrows_overlay_full.jpg
+# Full-video pilot payloads (about 80 MB points, 130-150 MB sheets); pinned by PAYLOAD_SHA256SUMS.
+/checks/female_temporal_v008_cam2_*_full/track_points.csv.gz
+/checks/female_temporal_v008_cam2_*_full/review/
+/checks/female_temporal_v008_cam2_*_full/burrows_overlay_full.jpg
 
 # Local agent planning scratch.
 .superpowers/

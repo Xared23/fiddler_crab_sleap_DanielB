@@ -8,7 +8,7 @@ cluster. This page covers running it here, unchanged, on v008 predictions made
 in this repository. It addresses three hand-off directions:
 - reproduce the pilot (corroboration);
 - re-run the male predictions with the 200-epoch model (direction 4);
-- scale to the whole of Crab_Cam_2_3 (direction 4).
+- scale to the whole of Crab_Cam_2_3 and then Crab_Cam_2_2 (direction 4).
 
 ## How it runs
 
@@ -141,3 +141,70 @@ These are weak continuations of tracks that started before frame 20400.
   hand. It needs either the answer-key decision on whether to drop flagged
   groups without review (version E against F), or a VLM pass as the hand-off
   suggests.
+
+## Whole of Crab_Cam_2_2 (frames 0–28799, 16 min)
+
+This is `checks/female_temporal_v008_cam2_2_full/`. It used the same runner
+(sha256 `fecf1effd81d…` in all 16 prediction manifests), the same thresholds and
+the unchanged `pilot.py`. The check in `checks/burrow_alignment_v001/` had
+already confirmed the hand-off's precondition (zero burrow shift on Cam 2_2).
+
+- Predictions: Slurm arrays 20738665 (female, 0.05) and 20738666 (male, 0.2).
+  Each was 8 tasks of about 46 min, 720 chunks per sex, about 12.2 GPU-h in all.
+- Track stage: Slurm 20738667 took 12 min of CPU, with 124 GB peak memory
+  (D-018).
+- The answer-key clip is at Cam 2_2 frame 14400, which is a female validation
+  frame in the hand-off README. It is not 20928 or 21600: those are the
+  Cam 2_3 frames, and Cam 2_2 frame 20928 is a male validation frame.
+- The point table, the 170 review sheets, the clip and the full-frame burrow
+  overlay are git-ignored and pinned in `PAYLOAD_SHA256SUMS`.
+
+| | Cam 2_2 | Cam 2_3 |
+|---|---:|---:|
+| Female detections per frame, 0.05 / 0.2 | 141.2 / 94.7 | 151.5 / 98.1 |
+| Male detections per frame (200-epoch model) | 145.2 | 171.9 |
+| Male-overlap tolerance (histogram valley) | 26.5 px | 22.5 px |
+| Burrow alignment z at zero shift | 8.1 | 6.7 |
+| Tracks | 15,451 | 19,034 |
+| Median real detections per track | 27 | 27 |
+| Share of real detections in tracks ≥ 1 s / ≥ 10 s | 0.985 / 0.850 | 0.982 / 0.822 |
+| Interpolated points per frame; burrow joins | 8.3; 4,828 | 10.3; 5,365 |
+| `motionless` / `weak` / `male_overlap` tracks | 503 / 422 / 1,729 | 588 / 472 / 2,123 |
+| Review rows (motionless / weak / male) | 503 / 419 / 1,105 | 588 / 465 / 1,277 |
+| Longest track | 746 s; 11 tracks ≥ 5 min | 580 s; 6 tracks ≥ 5 min |
+
+**By 2-minute block** (shares are of real detections):
+
+| Frames | Real per frame | Interpolated per frame | Tracks started | In tracks ≥ 10 s | `motionless` | `weak` | `male_overlap` |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 0–3599 | 131.8 | 7.2 | 1,978 | 0.860 | 0.112 | 0.014 | 0.040 |
+| 3600–7199 | 137.3 | 7.8 | 1,827 | 0.877 | 0.095 | 0.016 | 0.032 |
+| 7200–10799 | 124.0 | 6.6 | 1,593 | 0.882 | 0.073 | 0.017 | 0.047 |
+| 10800–14399 | 125.1 | 7.5 | 1,668 | 0.885 | 0.083 | 0.019 | 0.053 |
+| 14400–17999 | 127.4 | 8.2 | 1,736 | 0.861 | 0.092 | 0.018 | 0.057 |
+| 18000–21599 | 122.3 | 9.2 | 2,096 | 0.833 | 0.098 | 0.024 | 0.064 |
+| 21600–25199 | 106.9 | 9.1 | 2,114 | 0.813 | 0.127 | 0.033 | 0.056 |
+| 25200–28799 | 114.5 | 10.8 | 2,439 | 0.773 | 0.114 | 0.037 | 0.053 |
+
+- **The pilot carries over to the second camera.** Continuity is a little
+  higher than on Cam 2_3: 77–89% of real detections are in tracks of at least
+  10 s in every block.
+- **The trend over time runs the other way from Cam 2_3.** On Cam 2_2,
+  detections per frame fall in the last 4 minutes (from about 125 to
+  107–115). In the same blocks continuity drops to 0.77–0.81 and the `weak`
+  share doubles. On Cam 2_3, continuity improves over the video. So no single
+  part of either video is representative. The answer-key frames should be
+  spread over time and over both cameras: Cam 2_2 frame 14400 sits in a
+  middling block.
+- **The male-overlap tolerance differs by camera** (26.5 px against 22.5 px).
+  The pilot picks it from each video's own histogram, and the Cam 2_2 valley
+  is clean (`male_female_distance_hist.png`). It is a per-video quantity and
+  should not be fixed across cameras.
+- **Cam 2_2 has fewer male detections** (145 against 172 per frame), yet
+  `male_overlap` marks the same share of tracks: 11.2% on both cameras, and
+  3–6% of real detections per block. The v008 male model has not been
+  re-validated on either video, so the lower count could come from fewer
+  crabs or from lower recall.
+- **Review load:** 2,027 flagged tracks here plus 2,330 on Cam 2_3. This makes
+  the case for the answer-key or VLM decision in the Cam 2_3 section stronger.
+
