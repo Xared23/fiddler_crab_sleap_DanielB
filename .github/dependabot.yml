@@ -1,0 +1,20 @@
+# Weekly, grouped updates for the pinned CI actions and the uv lockfile.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: sam
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: uv
+    directory: /
+    target-branch: sam
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      python-minor:
+        update-types: ["minor", "patch"]

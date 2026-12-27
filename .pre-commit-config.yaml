@@ -1,0 +1,30 @@
+# Fast local checks before each commit (docs/TESTING.md). Install once with
+#   .venv/bin/pre-commit install
+# Revisions are pinned to tags; Dependabot does not bump these, so update them
+# with `.venv/bin/pre-commit autoupdate` when ruff in uv.lock moves.
+exclude: ^(legacy/|logs/|predictions/|analyses/|checks/|models/|demo/)|/source/
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.8
+    hooks:
+      - id: ruff
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        args: ["--maxkb=1000"]
+        exclude: ^tests/fixtures/|^uv\.lock$|^configs/tracking/.*\.joblib$
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        exclude: \.md$
+  - repo: local
+    hooks:
+      - id: crab-verify
+        name: receipts (pinned files unchanged)
+        entry: .venv/bin/crab verify
+        language: system
+        pass_filenames: false
+        always_run: true
