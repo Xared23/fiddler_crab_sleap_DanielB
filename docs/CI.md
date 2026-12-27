@@ -46,7 +46,9 @@ Put the job id in the PR description; the PR template asks for it.
 
 The repository tracks about 3 GB of outputs from before the data policy
 (`docs/DATA.md`). CI uses a sparse, blob-filtered checkout of about 200 MB. It
-holds code, tests, configs, docs, receipts and the two demo observation tables.
+holds code, tests, configs, docs, receipts, the two demo observation tables
+and the 300-frame demo's raw `.predictions.slp` (2 MB; the male tracker and
+`crab run` tests use it).
 The list is the `SPARSE` block at the top of the workflow. A test that needs
 another tracked file must either use a small fixture under `tests/fixtures/` or
 add the path to `SPARSE`.

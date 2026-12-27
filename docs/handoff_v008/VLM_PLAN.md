@@ -50,6 +50,28 @@ check of the VLM must rest on human labels that no VLM has touched.
 5. **Keep auditing.** A person re-checks a random 5% of accepted VLM calls on
    every new video.
 
+## What is built (2026-12-27)
+
+The interface, the calls table, the repeat rule and the per-group scoring are
+in `src/fiddler_crab/vlm/` ([Architecture](../ARCHITECTURE.md#vision-model-check)):
+- `crab vlm call --sample checks/female_blind_labels_v001 --model stub --out <dir>`
+  writes `vlm_calls.parquet`;
+- `crab vlm score --calls ... --key .../_key/KEY.csv --labels labels_AB.csv [--labels labels_CD.csv]`
+  writes per-group coverage, agreement and `not_crab` precision with exact 95%
+  intervals, `hand_to_model` against the bar, and the human-to-human ceiling;
+- `configs/pipeline/female_blind_vlm_stub_v001.yaml` runs both through `crab run`.
+
+The only model is a stub that answers `unsure` to everything. Two things are
+still open:
+- **The labels.** The 400 human labels are not in yet.
+- **The model.** A real model is chosen only once the collaborator says which
+  VLM and prompt made the training labels (step 2).
+
+The bar has a sample-size consequence. With no mistakes, the lower 95% bound
+reaches 0.95 only from 72 `not_crab` calls in a group. A group has 100 labelled
+tracks (50 per camera), so a group can pass only if the model calls most of
+them `not_crab` and gets every one right.
+
 ## Using the labels without a VLM
 
 The same labels answer the hand-off's own questions directly:

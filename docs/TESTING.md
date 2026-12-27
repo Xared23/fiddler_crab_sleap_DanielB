@@ -64,6 +64,12 @@ which cannot be edited:
 - Every defect goes in `DEFECTS.md` when found. Its fix gets a test named
   `test_regression_D###_<slug>` that fails before the fix.
 - Never compare floats with `==`; use `numpy.testing` or `pytest.approx`.
+- Tests live in one folder per package part (`tests/bridging/`, `tests/pipeline/`,
+  `tests/vlm/`, ...). Tests that decode video use the synthetic stripe video of
+  `tests/video_fixtures.py` (imported by that folder's `conftest.py`).
+- `crab run` is tested end to end on committed inputs only
+  (`tests/pipeline/test_runner.py`): the male run file on the 300-frame demo,
+  and the female chain on the pilot fixture.
 - Test inputs: synthetic generators (`tests/bridging/gap_bridging_fixtures.py`), the
   tracked 300-frame demo (`demo/crab_cam2_2_middle_300/observations.parquet`,
   and its raw `.predictions.slp` for the male tracker),
