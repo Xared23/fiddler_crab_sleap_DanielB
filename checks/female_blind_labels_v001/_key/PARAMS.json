@@ -1,0 +1,29 @@
+{
+ "runs": [
+  [
+   "Crab_Cam_2_2",
+   "checks/female_temporal_v008_cam2_2_full",
+   "crab_vids/Crab_Cam_2_2.mp4"
+  ],
+  [
+   "Crab_Cam_2_3",
+   "checks/female_temporal_v008_cam2_3_full",
+   "crab_vids/Crab_Cam_2_3.mp4"
+  ]
+ ],
+ "n_per_group": 50,
+ "n_bins": 5,
+ "n_frames": 28800,
+ "seed": 0,
+ "groups": [
+  "male_overlap",
+  "motionless",
+  "weak",
+  "unflagged"
+ ],
+ "n_track_tiles": 8,
+ "context_frames": 15,
+ "crop_px": 128,
+ "scale": 2,
+ "wide_px": 512
+}

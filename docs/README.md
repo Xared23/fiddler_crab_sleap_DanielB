@@ -43,6 +43,10 @@ agent/tool configuration are deliberately excluded from this reorganization.
   — `scripts/v008_pilot_runner.py` runs the frozen `pilot.py` on v008 predictions made here.
 - Checks: [identity across gaps](../checks/female_identity_check_v001/README.md) (direction 3),
   [burrow labels vs both videos](../checks/burrow_alignment_v001/README.md).
+- [Female gap linking (11–30 frame joins after the pilot) and its planted hold-out](../checks/female_gap_link_v001/README.md)
+  — `scripts/female_gap_link.py`.
+- [A vision-model pass that stays independent of the female labels](handoff_v008/VLM_PLAN.md); step 1, the
+  [blind human labelling sample](../checks/female_blind_labels_v001/INSTRUCTIONS.md) — `scripts/female_blind_sample.py`.
 
 ## New-model predictions and optional experimental tracking
 

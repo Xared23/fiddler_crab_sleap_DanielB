@@ -61,6 +61,8 @@ models/**/*.ckpt
 /checks/female_temporal_v008_cam2_*_full/track_points.csv.gz
 /checks/female_temporal_v008_cam2_*_full/review/
 /checks/female_temporal_v008_cam2_*_full/burrows_overlay_full.jpg
+# Blind labelling strips (about 400 JPEGs); pinned by PAYLOAD_SHA256SUMS in the folder.
+/checks/female_blind_labels_v001/items/
 
 # Local agent planning scratch.
 .superpowers/
