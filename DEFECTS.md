@@ -229,3 +229,34 @@
 - **Impact:** would have broken the default pipeline (learned S1) and the golden test; no outputs were written with the broken loader. The seven committed `.joblib` files pickle `gap_bridging.scorer.SigmoidCalibrator` by module path, and their sha256 is recorded in the scorer manifests, so they cannot be re-saved
 - **Regression test:** tests/bridging/test_gap_bridging_scorer.py::LegacyPickleTests::test_regression_D023_committed_scorers_load_after_package_move and ::test_regression_D023_legacy_name_roundtrip (Hypothesis over calibrator parameters)
 - **Fix:** `scorer.legacy_module_names()` maps `gap_bridging` and `gap_bridging.scorer` to the package for the duration of `joblib.load` only, adds a name only when it is not already imported, and removes it afterwards. Paths in entries D-001 to D-022 are pre-reorganization; legacy/PATHMAP.json maps them to the current files
+
+## D-024 — the duration figure looks for its data under src/ once it moves into the package
+- **Found:** 2026-12-27, phase 3b of the reorganization (moving `scripts/plot_tracklet_durations.py` to `src/fiddler_crab/analysis/durations.py`)
+- **Status:** fixed
+- **Where:** src/fiddler_crab/analysis/durations.py `__main__` (`--root` default `Path(__file__).resolve().parents[1]`)
+- **Symptom:** `FileNotFoundError: .../src/fiddler_crab/demo/crab_cam2_2_middle_2000/observations.parquet`
+- **Repro:** after the move, `crab analyze durations --out /tmp/x` without `--root`
+- **Impact:** the figure could not be rebuilt without passing `--root`; no output was written with the wrong root. The default was right only while the file sat one level below the repository
+- **Regression test:** tests/analysis/test_durations.py::test_regression_D024_default_root_is_the_repository (runs the command from a temporary working directory; needs the committed-run data, so it is `data`-marked)
+- **Fix:** the default is `fiddler_crab.paths.PROJECT_ROOT`, which every moved module uses instead of its own file position
+
+## D-025 — `crab verify --update` reads the lockfile as one of its own receipts
+- **Found:** 2026-12-27, phase 3b of the reorganization (adding the pins of a new test fixture)
+- **Status:** fixed
+- **Where:** src/fiddler_crab/io/receipts.py `scan` (every tracked `*.json` is a receipt, `legacy/PINS.json` included)
+- **Symptom:** after the first `--update`, every rescan lists `legacy/PINS.json` as a receipt of the files it pins, and re-pins files it records under pre-move paths at their `legacy/` paths: on this repository `--update` rewrote about 600 lines of the lockfile for 8 new pins
+- **Repro:** `crab verify --update` twice on a checkout that already has a lockfile; the second lock differs from the first
+- **Impact:** a pin could never lapse: once locked, a file stayed pinned after the receipt that recorded it was deleted, because the lockfile itself recorded it. The committed lock already listed `legacy/PINS.json` among the receipts of 20 entries (each also had a real receipt, so no pin was held by the lockfile alone), and still keyed the 18 files moved in phase 2 by their old paths. `crab verify` (without `--update`) was unaffected
+- **Regression test:** tests/test_receipts.py::test_regression_D025_scan_ignores_its_own_lockfile (rescan is idempotent) and ::test_regression_D025_pin_lapses_when_its_receipt_goes
+- **Fix:** `scan` skips `LOCK_PATH`. The lock was regenerated once: the 20 self-references are gone and the 18 moved files are keyed by their current paths, with no hash changed; a second `--update` reproduces it byte for byte
+
+## D-026 — identity-sheet tiles crash when the centre is far outside the frame
+- **Found:** 2026-12-27, phase 3b (a new Hypothesis test of `draw_tile` while raising coverage of the moved review tools)
+- **Status:** fixed
+- **Where:** src/fiddler_crab/review/identity_sheets.py `draw_tile` (copy of the frame region into the padded crop)
+- **Symptom:** `ValueError: could not broadcast input array from shape (38,70,3) into shape (0,0,3)`
+- **Repro:** `draw_tile(np.zeros((64, 96, 3), np.uint8), (-90.0, -90.0), [], "")`: with no overlap the stop index goes negative and Python slicing counts it from the far edge
+- **Impact:** none on outputs: tiles are centred on a track's own position, which is inside the frame, and partial overlaps were handled correctly. `blind_sample.crop` already had the guard
+- **Regression test:** tests/review/test_identity_sheets.py::test_regression_D026_draw_tile_centre_off_the_frame, and the property test test_draw_tile_marks_only_inside (with the repro as an `@example`)
+- **Fix:** copy the region only when the crop overlaps the frame, as `blind_sample.crop` does
+

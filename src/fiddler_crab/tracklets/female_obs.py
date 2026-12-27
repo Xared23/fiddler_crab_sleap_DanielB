@@ -4,8 +4,8 @@
 Write female pilot detections as a gap-bridging observation table.
 
 ``crab bridge`` (gap bridging, built for the 5-node male skeleton)
-reads an observation parquet with the ``prediction_finalize.OBS_SCHEMA``
-columns. This script fills that schema from a female pilot output folder and
+reads an observation parquet with the ``fiddler_crab.io.schema.OBS_SCHEMA``
+columns. This module fills that schema from a female pilot output folder and
 its raw v008 female detections (threshold 0.05), over a window of frames:
 
 - **tracklets** are the unbroken runs of real detections in each pilot track.
@@ -31,7 +31,6 @@ Sam Dawley
 # ----- standard library -----
 import argparse
 import json
-import sys
 from pathlib import Path
 from typing import Tuple
 
@@ -42,8 +41,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 # ----- local modules -----
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from prediction_finalize import NODES, OBS_SCHEMA  # noqa: E402
+from fiddler_crab.io.schema import NODES, OBS_SCHEMA
 
 # ============================================================
 # CONSTANTS
@@ -191,7 +189,7 @@ def tracklet_table(video: str, real: pd.DataFrame, tracks: pd.DataFrame) -> pd.D
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser = argparse.ArgumentParser(prog="crab tracklets female-obs", description=__doc__.split("\n\n")[0])
 
     # ----- required -----
     parser.add_argument("--pilot", type=Path, required=True, help="pilot output folder")

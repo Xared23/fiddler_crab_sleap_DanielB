@@ -9,9 +9,18 @@ Subcommands so far::
     crab verify --update   # rewrite the lockfile after adding receipts on purpose
     crab bridge run ...    # score-based gap bridging (run, fit, sweep, pool,
                            # export, train, compare, audit); `crab bridge -h`
+    crab bridge female-link ...           # female pilot joins over 11-30 frames
+    crab tracklets female-obs ...         # female pilot -> observation table
+    crab analyze female-agreement ...     # bridging links vs the pilot's links
+    crab analyze durations ...            # tracklet-duration figure and CSV
+    crab review blind-sample ...          # blind labelling strips (needs video)
+    crab review identity-sheets ...       # identity-across-gaps sheets (needs video)
 
-Stage subcommands (predict, tracklets, vlm, analyze, run) are added as their
-code moves into the package; see docs/ARCHITECTURE.md.
+The two-word commands run their module as ``__main__``, so each keeps its own
+argparse block and ``python -m <module>`` works the same way.
+
+Stage subcommands (predict, vlm, run) are added as their code moves into the
+package; see docs/ARCHITECTURE.md.
 
 Sam Dawley
 12/2026
@@ -24,9 +33,10 @@ Sam Dawley
 # ----- standard library -----
 import argparse
 import importlib
+import runpy
 import sys
 from pathlib import Path
-from typing import Callable, Dict, List, Optional
+from typing import Callable, Dict, List, Optional, Tuple
 
 # ----- local modules -----
 from fiddler_crab import __version__
@@ -76,6 +86,22 @@ COMMANDS: Dict[str, Callable[[argparse.Namespace], int]] = {"verify": cmd_verify
 # Commands with their own parser: every argument after the name goes to the
 # module's ``main(argv)``. Imported on use, so `crab verify` needs no numerics.
 PASSTHROUGH: Dict[str, str] = {"bridge": "fiddler_crab.bridging.cli"}
+# Two-word commands whose module is a script: (group, name) -> (module, help).
+# Matched before PASSTHROUGH, so `crab bridge female-link` is not a bridge run.
+SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
+    ("tracklets", "female-obs"): ("fiddler_crab.tracklets.female_obs",
+                                  "female pilot tracks as a gap-bridging observation table"),
+    ("bridge", "female-link"): ("fiddler_crab.bridging.female_link",
+                                "join female pilot tracks across 11-30 frame gaps"),
+    ("analyze", "female-agreement"): ("fiddler_crab.analysis.female_agreement",
+                                      "gap-bridging links on female tracklets vs the pilot's"),
+    ("analyze", "durations"): ("fiddler_crab.analysis.durations",
+                               "tracklet durations before and after gap bridging (figure)"),
+    ("review", "blind-sample"): ("fiddler_crab.review.blind_sample",
+                                 "blind, stratified labelling strips of female tracks"),
+    ("review", "identity-sheets"): ("fiddler_crab.review.identity_sheets",
+                                    "sheets checking that a track keeps one crab across gaps"),
+}
 
 
 def run_passthrough(name: str, argv: List[str]) -> int:
@@ -85,6 +111,25 @@ def run_passthrough(name: str, argv: List[str]) -> int:
     status = module.main(argv)
     assert isinstance(status, int), f"{PASSTHROUGH[name]}.main returned {status!r}"
     return status
+
+
+
+def run_script(key: Tuple[str, str], argv: List[str]) -> int:
+    """Run the module registered for ``key`` as ``__main__`` with ``argv``.
+
+    Its own parser reads ``sys.argv``; a parse error or explicit exit raises
+    SystemExit as it would from ``python -m``. ``sys.argv`` is restored after.
+    """
+    assert key in SCRIPTS, key
+    saved = sys.argv
+    # runpy puts the module's file in argv[0]; each script names its own prog.
+    sys.argv = [SCRIPTS[key][0], *argv]
+    try:
+        runpy.run_module(SCRIPTS[key][0], run_name="__main__", alter_sys=True)
+    finally:
+        sys.argv = saved
+    assert sys.argv is saved
+    return 0
 
 # ============================================================
 # PARSER
@@ -106,16 +151,30 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("bridge", add_help=False, help="gap bridging; `crab bridge -h` for its subcommands")
     p.add_argument("args", nargs=argparse.REMAINDER)
 
-    assert set(sub.choices) == set(COMMANDS) | set(PASSTHROUGH), "parser and command table disagree"
+    # ----- script groups (dispatched in main before argparse; listed for -h) -----
+    groups: Dict[str, argparse._SubParsersAction] = {}
+    for (group, name), (_, text) in SCRIPTS.items():
+        if group in PASSTHROUGH:
+            continue
+        if group not in groups:
+            g = sub.add_parser(group, help=f"{group} stage; `crab {group} -h` for its commands")
+            groups[group] = g.add_subparsers(dest="script", required=True)
+        groups[group].add_parser(name, add_help=False, help=text)
+
+    expected = set(COMMANDS) | set(PASSTHROUGH) | {g for g, _ in SCRIPTS}
+    assert set(sub.choices) == expected, "parser and command table disagree"
     return parser
 
 
 def main(argv: Optional[List[str]] = None) -> int:
     """Entry point for the ``crab`` console script."""
     argv = list(sys.argv[1:] if argv is None else argv)
+    if len(argv) >= 2 and (argv[0], argv[1]) in SCRIPTS:
+        return run_script((argv[0], argv[1]), argv[2:])
     if argv and argv[0] in PASSTHROUGH:
         return run_passthrough(argv[0], argv[1:])
     args = build_parser().parse_args(argv)
+    # A script group parses only without a known script name, so it never gets here.
     assert args.command in COMMANDS, args.command
     return COMMANDS[args.command](args)
 

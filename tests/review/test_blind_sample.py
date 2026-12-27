@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Tests for scripts/female_blind_sample.py (strata, blinding, tile plans, drawing; no video).
+Tests for fiddler_crab.review.blind_sample (strata, blinding, tile plans, drawing; no video).
 
 Sam Dawley
 12/2026
@@ -12,7 +12,6 @@ Sam Dawley
 # ============================================================
 
 # ----- standard library -----
-import sys
 from pathlib import Path
 
 # ----- numerics -----
@@ -20,13 +19,12 @@ import numpy as np
 import pandas as pd
 
 # ----- testing -----
-from hypothesis import given, settings
+import pytest
+from hypothesis import example, given, settings
 from hypothesis import strategies as st
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-import female_blind_sample as b  # noqa: E402
+from fiddler_crab.review import blind_sample as b
 
 # ============================================================
 # HELPERS
@@ -127,3 +125,68 @@ def test_strip_writes_a_jpeg(tmp_path):
     img = cv2.imread(str(tmp_path / "B001.jpg"))
     side = b.CROP * b.SCALE
     assert img.shape == (36 + 2 * (side + 4), b.COLS * (side + 4), 3)
+
+# ============================================================
+# DRAWING AND VIDEO
+# ============================================================
+
+FRAME = np.arange(64 * 96 * 3, dtype=np.uint32).reshape(64, 96, 3).astype(np.uint8)
+
+
+@settings(max_examples=150, deadline=None)
+@given(cx=st.floats(-200, 300), cy=st.floats(-200, 300), size=st.integers(1, 160))
+@example(cx=-500.0, cy=-500.0, size=8)          # entirely outside the frame
+@example(cx=48.0, cy=32.0, size=128)            # larger than the frame
+def test_crop_copies_inside_and_pads_outside(cx: float, cy: float, size: int) -> None:
+    """Every crop pixel is the frame pixel at the same place, or padding (40) off the frame."""
+    c = b.crop(FRAME, (cx, cy), size)
+    assert c.shape == (size, size, 3) and c.dtype == np.uint8
+    x0, y0 = int(round(cx)) - size // 2, int(round(cy)) - size // 2
+    ys, xs = np.mgrid[y0:y0 + size, x0:x0 + size]
+    inside = (xs >= 0) & (xs < FRAME.shape[1]) & (ys >= 0) & (ys < FRAME.shape[0])
+    assert (c[~inside] == 40).all()
+    assert np.array_equal(c[inside], FRAME[ys[inside], xs[inside]])
+
+
+def test_tiles_are_display_size_bgr() -> None:
+    """Track and context tiles are CROP * SCALE square; the context tile outlines the crop."""
+    side = b.CROP * b.SCALE
+    track, wide = b.track_tile(FRAME, (48.0, 32.0), "t=1.0 s"), b.wide_tile(FRAME, (48.0, 32.0))
+    assert track.shape == wide.shape == (side, side, 3)
+    half = b.CROP * side // b.WIDE // 2
+    assert tuple(wide[side // 2 - half, side // 2]) == (0, 255, 255)     # yellow outline (BGR)
+
+
+def test_write_strip_lays_tiles_in_rows(tmp_path: Path) -> None:
+    """Seven tiles make two rows of COLS under a header; the JPEG has that size."""
+    import cv2
+
+    side = b.CROP * b.SCALE
+    path = tmp_path / "strip.jpg"
+    b.write_strip(path, [b.track_tile(FRAME, (10.0, 10.0), str(i)) for i in range(b.COLS + 1)], "B001")
+    img = cv2.imread(str(path))
+    assert img.shape == (36 + 2 * (side + 4), b.COLS * (side + 4), 3)
+    with pytest.raises(AssertionError):
+        b.write_strip(path, [], "empty")
+
+
+@pytest.mark.parametrize("frames", [[0, 1, 2], [5, 150, 151], [3, 40, 199]])
+def test_iter_frames_returns_the_requested_frames(grey_video: Path, frame_index, frames) -> None:
+    """Decoded frame f shows f, across short steps and long seeks alike."""
+    got = list(b.iter_frames(grey_video, frames))
+    assert [f for f, _ in got] == frames
+    assert [frame_index(rgb) for _, rgb in got] == frames
+
+
+def test_render_camera_writes_one_strip_per_item(grey_video: Path, tmp_path: Path) -> None:
+    """Each item gets a context tile plus one tile per planned frame, in one JPEG."""
+    items = pd.DataFrame({"item_id": ["B001", "B002"], "duration_s": [1.5, 2.0]})
+    plans = {"B001": [(10, 40.0, 30.0, "a"), (20, 41.0, 31.0, "b")],
+             "B002": [(20, 10.0, 10.0, "c"), (180, 12.0, 12.0, "d"), (181, 12.0, 12.0, "e")]}
+    wide = {"B001": (15, 40.0, 30.0), "B002": (100, 11.0, 11.0)}
+    b.render_camera(grey_video, items, plans, wide, tmp_path)
+    assert sorted(p.name for p in tmp_path.glob("*.jpg")) == ["B001.jpg", "B002.jpg"]
+    with pytest.raises(AssertionError):
+        b.render_camera(grey_video, items, {"B001": plans["B001"], "B002": []},
+                        {"B001": wide["B001"], "B002": (5, 1.0, 1.0)}, tmp_path / "x")
+

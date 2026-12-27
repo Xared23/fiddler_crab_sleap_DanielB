@@ -9,7 +9,7 @@ learned scorer (S1 at p >= 0.5, max gap 30):
 - males, Crab_Cam_2_2 v007 demo (frames 13410-15409): body-first tracklets
   before, ``logs/gap_default_v007/demo_2000`` trajectories after;
 - females, Crab_Cam_2_2 and Crab_Cam_2_3 (frames 20400-22399): unbroken runs
-  of the frozen pilot's tracks before (``scripts/female_gap_obs.py``), the
+  of the frozen pilot's tracks before (``crab tracklets female-obs``), the
   ``s1_male`` run of ``jobs/female_gap_bridging_v001.slurm`` after, and the
   pilot's own tracks as a reference.
 
@@ -30,7 +30,7 @@ Sam Dawley
 # ----- standard library -----
 import argparse
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List, Mapping, Tuple
 
 # ----- numerics -----
 import numpy as np
@@ -40,6 +40,9 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+
+# ----- local modules -----
+from fiddler_crab.paths import PROJECT_ROOT  # noqa: E402
 
 # ============================================================
 # CONSTANTS
@@ -148,7 +151,7 @@ def _weighted_median(d: pd.DataFrame) -> float:
 # ============================================================
 
 
-def load_panel(root: Path, panel: Dict[str, object]) -> Dict[str, pd.DataFrame]:
+def load_panel(root: Path, panel: Mapping[str, object]) -> Dict[str, pd.DataFrame]:
     """Duration tables for the series present in one panel."""
     assert panel["before"] and panel["after"], panel
     out = {"before": spans_from_observations(root / str(panel["before"])),
@@ -205,11 +208,11 @@ def draw(data: List[Tuple[str, Dict[str, pd.DataFrame]]], xmax: float,
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[2])
+    parser = argparse.ArgumentParser(prog="crab analyze durations", description=__doc__.splitlines()[2])
 
     # ----- optional -----
-    parser.add_argument("--root", type=Path,
-                        default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--root", type=Path, default=PROJECT_ROOT,
+                        help="repository root the panel paths are relative to")
     parser.add_argument("--out", type=Path,
                         default=Path("docs/figures/tracklet_durations_gap_bridging"))
     parser.add_argument("--dpi", type=int, default=600)

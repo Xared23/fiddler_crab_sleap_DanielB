@@ -3,7 +3,7 @@
 """
 Compare gap-bridging links on female tracklets with the links the pilot made.
 
-Input tracklets come from ``scripts/female_gap_obs.py``: each is one unbroken
+Input tracklets come from ``crab tracklets female-obs``: each is one unbroken
 run of real detections in a pilot track, so the pilot's own links are the
 pairs (run r, run r+1) of the same track. A pilot link of at most 10 missing
 frames is a straight-line fill; a longer one is a burrow join. This script
@@ -139,11 +139,11 @@ def trajectory_counts(run_dir: Path) -> Dict:
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser = argparse.ArgumentParser(prog="crab analyze female-agreement", description=__doc__.split("\n\n")[0])
 
     # ----- required -----
     parser.add_argument("--tracklets", type=Path, required=True,
-                        help="tracklets.csv from female_gap_obs.py")
+                        help="tracklets.csv from crab tracklets female-obs")
     parser.add_argument("--run", action="append", nargs=2, metavar=("LABEL", "DIR"), required=True,
                         help="a `crab bridge run` output folder (repeatable)")
     parser.add_argument("--out", type=Path, required=True, help="output JSON")
@@ -154,7 +154,7 @@ if __name__ == "__main__":
     # COMPARE
     # =========================================================
     tl = pd.read_csv(args.tracklets)
-    report: Dict[str, Dict] = {"tracklets": int(len(tl)), "pilot_tracks": int(tl["track"].nunique())}
+    report: Dict[str, object] = {"tracklets": int(len(tl)), "pilot_tracks": int(tl["track"].nunique())}
     rows: List[Dict] = []
     for label, run_dir in args.run:
         res = agreement(tl, load_links(Path(run_dir)))

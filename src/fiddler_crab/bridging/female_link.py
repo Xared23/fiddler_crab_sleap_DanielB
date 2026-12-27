@@ -575,7 +575,7 @@ def run(pilot: Path, out: Path, seeds: Sequence[int], per_gap: int, decoys: int,
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser = argparse.ArgumentParser(prog="crab bridge female-link", description=__doc__.split("\n\n")[0])
 
     # ----- required -----
     parser.add_argument("--pilot", type=Path, required=True, help="pilot folder: tracks.csv, track_points.csv.gz")

@@ -224,7 +224,7 @@ def iter_frames(video: Path, frames: Sequence[int]) -> Iterator[Tuple[int, np.nd
     with av.open(str(video)) as c:
         s = c.streams.video[0]
         s.thread_type = "AUTO"
-        assert s.time_base.denominator == 30000, s.time_base
+        assert s.time_base is not None and s.time_base.denominator == 30000, s.time_base
         it, cur = None, -1
         for f in want:
             if it is None or f - cur > SEEK_JUMP:
@@ -253,8 +253,9 @@ def render_camera(video: Path, items: pd.DataFrame, plans: Dict[str, list], wide
         for iid, k, x, y, lab in need[f]:
             tiles[iid][k] = wide_tile(rgb, (x, y)) if k == 0 else track_tile(rgb, (x, y), lab)
     for r in items.itertuples():
-        t = tiles[r.item_id]
-        assert len(t) == len(plans[r.item_id]) + 1, f"missing tiles for {r.item_id}"
+        iid = str(r.item_id)
+        t = tiles[iid]
+        assert len(t) == len(plans[iid]) + 1, f"missing tiles for {iid}"
         write_strip(out_dir / f"{r.item_id}.jpg", [t[k] for k in sorted(t)],
                     f"{r.item_id}   duration {r.duration_s:.1f} s   (crops follow the track; ticks mark it)")
 
@@ -264,7 +265,7 @@ def render_camera(video: Path, items: pd.DataFrame, plans: Dict[str, list], wide
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser = argparse.ArgumentParser(prog="crab review blind-sample", description=__doc__.split("\n\n")[0])
 
     # ----- required -----
     parser.add_argument("--run", nargs=3, action="append", required=True, metavar=("NAME", "PILOT", "VIDEO"),
@@ -286,7 +287,7 @@ if __name__ == "__main__":
     # =========================================================
     # SAMPLE AND BLIND
     # =========================================================
-    picks, points = [], {}
+    picks: List[pd.DataFrame] = []
     for name, pilot, video in args.run:
         tr = pd.read_csv(Path(pilot) / "tracks.csv")
         picks.append(stratified_sample(tr, args.n_per_group, args.n_bins, args.n_frames, rng).assign(
