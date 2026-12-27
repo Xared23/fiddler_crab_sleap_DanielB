@@ -561,3 +561,11 @@ class SweepProfileTests(unittest.TestCase):
         standard = pq.read_table(self.outs['standard'] / 'holdout_5' / 'holdout_truth.parquet').to_pandas()
         self.assertTrue(standard.category.isna().all())
         self.assertTrue((standard[['left_frames', 'right_frames']].min(axis=1) >= 3).all())
+
+
+def test_regression_D020_sweep_default_holdout_gaps_immutable():
+    """D-020: the sweep's default hold-out gaps are a tuple, so no call can mutate them."""
+    import inspect
+    default = inspect.signature(bridge_gaps.sweep).parameters['holdout_gaps'].default
+    assert isinstance(default, tuple)
+    assert default == bridge_gaps.DEFAULT_HOLDOUT_GAPS

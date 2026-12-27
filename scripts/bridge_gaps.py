@@ -237,7 +237,7 @@ def run_summary(run_dir: Path, marker: dict) -> dict:
 
 
 def sweep(observations: Path, out: Path, max_gaps: list[int], cfg: BridgeConfig,
-          holdout_run: bool = False, holdout_gaps: list[int] = list(DEFAULT_HOLDOUT_GAPS),
+          holdout_run: bool = False, holdout_gaps: tuple[int, ...] | list[int] = DEFAULT_HOLDOUT_GAPS,
           per_gap: int = 8, seed: int = 0, force: bool = False, video: Path | None = None,
           bridges_from: int | None = None, figures_on: bool = True, decoys: int = 0,
           flicker: int = 0, export_features: bool = True,

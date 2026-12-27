@@ -66,3 +66,15 @@ models/**/*.ckpt
 
 # Local agent planning scratch.
 .superpowers/
+
+# Tool caches and coverage output.
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Pipeline outputs (crab run). New outputs live on /scratch with a manifest;
+# only manifests, summaries and small fixtures are tracked (docs/DATA.md).
+/outputs/
