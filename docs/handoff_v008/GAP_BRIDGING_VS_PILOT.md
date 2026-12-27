@@ -74,14 +74,38 @@ All numbers are from the two projects' own outputs:
      a median of 1.4 px and a 99th percentile of 20 px. It therefore replaced
      a linear radius with a sqrt one, `r(dt) = max(6, 1.25 · 3.73 · √dt)` px
      (v002). That is 6 px at dt = 1 and 15.5 px at dt = 11.
-   - The pilot allows 12 px and 30 px at the same two gaps, about twice as
-     much at the long end. It also has no margin veto, which gap bridging
-     found necessary against swaps.
-   - Females may move differently from males, so this is a hypothesis to test
-     on a female hold-out, not a defect. The pilot's contested-link count is
-     low (13 links in 9 tracks), so the wider radius has not visibly mattered
-     in its window. Dense or male-rich areas, and full videos, will test it
-     harder.
+   - The pilot allows 12 px and 30 px at the same two gaps: about twice the
+     male radius at the long end. It also has no margin veto, which gap
+     bridging found necessary against swaps.
+   - **Measured on females (2026-12, `checks/female_gap_link_v001`), twice
+     the male radius is not too wide for females.** Females move further
+     than males, and by how much depends on the camera.
+     - The 99th percentile of female displacement over 30 frames is 23.5 px
+       on Cam 2_2 and 38.2 px on Cam 2_3, against 20 px for males.
+     - Fitted to unflagged female runs, the sqrt gate has k = 4.56 (Cam 2_2)
+       and 7.50 (Cam 2_3), against 3.73 for males.
+
+     | dt (frames) | Male gate | Female fit, Cam 2_2 | Female fit, Cam 2_3 | Pilot |
+     |---:|---:|---:|---:|---:|
+     | 1 | 6.0 | 6.0 | 9.4 | 12 |
+     | 11 | 15.5 | 18.9 | 31.1 | 30 |
+     | 30 | 25.5 | 31.2 | 51.4 | 30 (cap) |
+
+     - At long gaps, the pilot's radius is about right for Cam 2_3 and
+       somewhat wide for Cam 2_2. At dt = 1 it is wider than both female fits.
+     - The male gate is too narrow for females. On planted 11–30-frame gaps
+       cut where the crab moved most, the male gate's recall is 0.914 and
+       0.824. The pilot's linear radius gets 0.963 and 0.894, and the
+       per-video female fit gets 0.947 and 0.966. Precision is ≥ 0.995 for
+       every gate.
+     - So the sqrt form transfers, but the male constant does not. A gate
+       for females has to be fitted on female tracks from the same video.
+   - The hold-out covers only the 11–30-frame extension
+     (`scripts/female_gap_link.py`). The pilot's own links at ≤ 10 frames
+     were not re-tested.
+   - The pilot's contested-link count is low (13 links in 9 tracks in its
+     window). The extension's margin veto refused 0 joins on Cam 2_2 and 4
+     on Cam 2_3, so near-ties are rare at these gaps.
 3. **Features do not transfer.**
    - Every gap-bridging feature beyond position comes from the 5-node male
      skeleton: heading, body-frame offsets, carapace size and claw side. So
@@ -122,6 +146,10 @@ All numbers are from the two projects' own outputs:
      possible before anyone labels.
   2. **The sqrt gate and a margin veto**, tested on that hold-out against the
      pilot's linear radius.
+     - Steps 1 and 2 are done for 11–30-frame gaps
+       (`checks/female_gap_link_v001`).
+     - The female gate must be refitted for each video. The male constant
+       loses recall (see "Gate and cost" above).
   3. **Bridged male trajectories for `male_overlap`.** Male flicker currently
      lowers a female track's male-overlap fraction frame by frame.
 - **Burrow joins:** treat them as their own link class in both tools. If
