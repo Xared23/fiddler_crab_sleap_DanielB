@@ -1,0 +1,4 @@
+[train] 6268 pairs from 5 sweep(s): train 4182 (1568 positive), test 2086 (929 positive); features 'gap,dist,err,radius,dist_over_radius,err_over_radius,speed_a,speed_b,vel_known_a,vel_known_b,n_frames_a,n_frames_b,n_rival_starts,n_rival_ends,hand_cost' (15)
+[train] threshold 0.998874; OOF precision 1.0000 recall 0.7838; test {'n': 2086, 'n_pos': 929, 'threshold': 0.9988737397186311, 'precision': 1.0, 'recall': 0.8428417653390743, 'f1': 0.9147196261682243, 'log_loss': 0.01994483885236515, 'brier': 0.004387422134731021, 'roc_auc': 0.9994473662910184}
+[train] wrote logs/female_gap_bridging_v001/models/Crab_Cam_2_2/link_scorer_s1f_pair.joblib, logs/female_gap_bridging_v001/models/Crab_Cam_2_2/link_scorer_s1f_pair.json, logs/female_gap_bridging_v001/models/Crab_Cam_2_2/link_scorer_s1f_pair_metrics.csv
+[train] threshold 0.998874; train 4182 (1568 positive), test 2086 (929 positive) -> logs/female_gap_bridging_v001/models/Crab_Cam_2_2/link_scorer_s1f_pair.joblib

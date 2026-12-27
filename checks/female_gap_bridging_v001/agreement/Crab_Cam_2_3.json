@@ -1,0 +1,184 @@
+{
+ "tracklets": 7845,
+ "pilot_tracks": 1331,
+ "hand_male": {
+  "fill": {
+   "pilot": 6135,
+   "reproduced": 6054,
+   "contradicted": 23,
+   "open": 58
+  },
+  "burrow": {
+   "pilot": 379,
+   "reproduced": 200,
+   "contradicted": 5,
+   "open": 174
+  },
+  "new": {
+   "links": 152,
+   "by_gap": {
+    "(0, 5]": 2,
+    "(10, 15]": 28,
+    "(15, 30]": 120,
+    "(5, 10]": 2
+   },
+   "by_flags": {
+    "unflagged + unflagged": 52,
+    "flicker + unflagged": 49,
+    "flicker + flicker": 23,
+    "motionless + unflagged": 6,
+    "flicker + male_overlap": 5,
+    "unflagged + weak": 4,
+    "male_overlap + unflagged": 3,
+    "motionless + motionless": 2,
+    "male_overlap + male_overlap": 2,
+    "motionless + weak": 2,
+    "male_overlap + motionless": 1,
+    "flicker + motionless": 1,
+    "flicker + weak": 1,
+    "weak + weak": 1
+   }
+  },
+  "links": 6419,
+  "trajectories": 1426,
+  "status": {
+   "identity": 1329,
+   "spurious": 97
+  }
+ },
+ "hand_female": {
+  "fill": {
+   "pilot": 6135,
+   "reproduced": 6118,
+   "contradicted": 12,
+   "open": 5
+  },
+  "burrow": {
+   "pilot": 379,
+   "reproduced": 211,
+   "contradicted": 4,
+   "open": 164
+  },
+  "new": {
+   "links": 179,
+   "by_gap": {
+    "(0, 5]": 5,
+    "(10, 15]": 34,
+    "(15, 30]": 138,
+    "(5, 10]": 2
+   },
+   "by_flags": {
+    "unflagged + unflagged": 65,
+    "flicker + unflagged": 52,
+    "flicker + flicker": 31,
+    "flicker + male_overlap": 6,
+    "motionless + unflagged": 6,
+    "unflagged + weak": 5,
+    "male_overlap + unflagged": 3,
+    "motionless + motionless": 2,
+    "male_overlap + male_overlap": 2,
+    "motionless + weak": 2,
+    "flicker + motionless": 2,
+    "male_overlap + motionless": 1,
+    "flicker + weak": 1,
+    "weak + weak": 1
+   }
+  },
+  "links": 6512,
+  "trajectories": 1333,
+  "status": {
+   "identity": 1254,
+   "spurious": 79
+  }
+ },
+ "s1_male": {
+  "fill": {
+   "pilot": 6135,
+   "reproduced": 6078,
+   "contradicted": 22,
+   "open": 35
+  },
+  "burrow": {
+   "pilot": 379,
+   "reproduced": 213,
+   "contradicted": 4,
+   "open": 162
+  },
+  "new": {
+   "links": 197,
+   "by_gap": {
+    "(0, 5]": 3,
+    "(10, 15]": 35,
+    "(15, 30]": 157,
+    "(5, 10]": 2
+   },
+   "by_flags": {
+    "unflagged + unflagged": 75,
+    "flicker + unflagged": 58,
+    "flicker + flicker": 32,
+    "flicker + male_overlap": 7,
+    "motionless + unflagged": 6,
+    "unflagged + weak": 5,
+    "male_overlap + unflagged": 4,
+    "motionless + motionless": 2,
+    "male_overlap + male_overlap": 2,
+    "motionless + weak": 2,
+    "male_overlap + motionless": 1,
+    "flicker + motionless": 1,
+    "flicker + weak": 1,
+    "weak + weak": 1
+   }
+  },
+  "links": 6496,
+  "trajectories": 1349,
+  "status": {
+   "identity": 1264,
+   "spurious": 85
+  }
+ },
+ "s1f": {
+  "fill": {
+   "pilot": 6135,
+   "reproduced": 6050,
+   "contradicted": 3,
+   "open": 82
+  },
+  "burrow": {
+   "pilot": 379,
+   "reproduced": 211,
+   "contradicted": 2,
+   "open": 166
+  },
+  "new": {
+   "links": 194,
+   "by_gap": {
+    "(0, 5]": 2,
+    "(10, 15]": 34,
+    "(15, 30]": 156,
+    "(5, 10]": 2
+   },
+   "by_flags": {
+    "unflagged + unflagged": 73,
+    "flicker + unflagged": 58,
+    "flicker + flicker": 31,
+    "flicker + male_overlap": 8,
+    "motionless + unflagged": 6,
+    "unflagged + weak": 4,
+    "male_overlap + unflagged": 4,
+    "motionless + motionless": 2,
+    "male_overlap + male_overlap": 2,
+    "motionless + weak": 2,
+    "male_overlap + motionless": 1,
+    "flicker + motionless": 1,
+    "flicker + weak": 1,
+    "weak + weak": 1
+   }
+  },
+  "links": 6455,
+  "trajectories": 1390,
+  "status": {
+   "identity": 1299,
+   "spurious": 91
+  }
+ }
+}

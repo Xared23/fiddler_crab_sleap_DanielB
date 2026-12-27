@@ -106,14 +106,24 @@ All numbers are from the two projects' own outputs:
    - The pilot's contested-link count is low (13 links in 9 tracks in its
      window). The extension's margin veto refused 0 joins on Cam 2_2 and 4
      on Cam 2_3, so near-ties are rare at these gaps.
-3. **Features do not transfer.**
+3. **The skeleton features do not transfer, but the scorer runs without them.**
    - Every gap-bridging feature beyond position comes from the 5-node male
-     skeleton: heading, body-frame offsets, carapace size and claw side. So
-     does the learned scorer, trained only on Cam 2_2 frames 13410–15409 of
-     v007.
-   - With one female node, only the position and velocity terms survive.
-   - Running `bridge_gaps.py` on female tracks would need a female feature set
-     and a female hold-out. The v007 scorer must not be reused for females.
+     skeleton: heading, body-frame offsets, carapace size and claw side. The
+     learned scorer was trained only on Cam 2_2 frames 13410–15409 of v007.
+   - With one female node, only the position, velocity, length and rival
+     terms survive.
+   - **Tested 2026-12 (`checks/female_gap_bridging_v001`).**
+     - `bridge_gaps.py` runs unchanged on female pilot tracklets. The
+       male-trained S1 (v007 default, p ≥ 0.5) had the best recall on
+       15–30-frame hidden gaps: 0.99 on both cameras, against 0.89–0.96 for
+       the hand cost.
+     - It made at most 1 wrong join per camera in the test-fold plants of
+       that length.
+     - A scorer retrained on female hidden gaps did no better.
+     - The earlier advice not to reuse the v007 scorer for females is
+       withdrawn for linking, but with a limit. The hold-out has no decoys
+       on females, because decoys need claw-side or size cues, so a track
+       whose true continuation is missing is not tested.
 4. **Male inputs change under it.**
    - Gap bridging is validated on v007 male predictions. The hand-off's v008
      male model (200 epochs) is about equal on F1 (0.913 vs 0.919, on 2 frames).

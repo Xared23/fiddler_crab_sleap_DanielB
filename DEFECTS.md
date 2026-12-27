@@ -179,3 +179,13 @@
 - **Impact:** memory only; outputs are unaffected. Full-video runs need about 1.4 × 10^-4 GB per frame of window plus overhead, or windowed runs
 - **Regression test:** none (not fixed; frozen code)
 - **Fix:** none in the copy (`prev_a[i] = c.copy()` would bound it); run with `--mem` ≥ 180G for a full video. Tell the collaborator
+
+## D-019 — `bridge_gaps.py train` fails with an opaque scikit-learn error when a feature is all NaN
+- **Found:** 2026-12-26, retraining the S1 scorer on female tracklets (Slurm 20814628; jobs/female_gap_bridging_v001.slurm `train`)
+- **Status:** open (worked around)
+- **Where:** scripts/gap_bridging/train.py, `run_from_args` → HistGradientBoostingClassifier.fit (no check on the selected feature columns)
+- **Symptom:** `bridge_gaps: error: window shape cannot be larger than input array shape`, raised from sklearn's `_find_binning_thresholds`; the message does not say that a feature column is entirely NaN
+- **Repro:** `bridge_gaps.py train --sweeps <5 hand_female sweeps of logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2> --features all --threshold-rule pipeline --out x.joblib` (female tracklets have one node, so heading_change, size_term, size_diff, side_product, side_term, abs_side_a and abs_side_b are NaN in every pair)
+- **Impact:** any dataset without Shoulder/Claw cues cannot be trained with `--features all`; no wrong output, only a failed run
+- **Regression test:** none yet (not fixed)
+- **Fix:** none yet; a check before fitting that names the all-NaN columns would make the error clear. Workaround: pass `--features` a comma list without them (done in the female job)
