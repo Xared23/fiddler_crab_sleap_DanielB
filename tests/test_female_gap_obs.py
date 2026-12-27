@@ -29,8 +29,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import female_gap_bridge_eval as ev  # noqa: E402
 import female_gap_obs as fo  # noqa: E402
-from gap_bridging import geometry  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
+from fiddler_crab.bridging import geometry  # noqa: E402
+from fiddler_crab.bridging.config import BridgeConfig  # noqa: E402
 
 # ============================================================
 # HELPERS
@@ -136,7 +136,7 @@ def test_observation_table_schema_and_rejections(n_extra, seed):
 
 
 def test_gap_bridging_reads_the_table():
-    """gap_bridging.geometry.endpoints accepts the table: one endpoint pair per tracklet."""
+    """fiddler_crab.bridging.geometry.endpoints accepts the table: one endpoint pair per tracklet."""
     real, tracks = small_case()
     raw = real[["frame", "x", "y", "score"]].copy()
     obs = fo.observation_table("V", fo.mark_tracked(raw, real), real)

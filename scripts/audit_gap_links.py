@@ -12,7 +12,7 @@ Example (v004 horizon 5 as current, horizon 30 as candidate)::
         --out logs/gap_audit/gap5_vs_gap30
 
 writes ``<out>_gained_p<k>.png``, ``<out>_lost_p<k>.png`` and ``<out>.csv``.
-See scripts/gap_bridging/audit.py.
+See src/fiddler_crab/bridging/audit.py (also `crab bridge audit`).
 
 Sam
 11/2026
@@ -30,10 +30,9 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
 
 # ----- local modules -----
-from gap_bridging import audit  # noqa: E402
+from fiddler_crab.bridging import audit
 
 # ============================================================
 # CLI

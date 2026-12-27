@@ -10,7 +10,7 @@ been checked against ground truth.
 
 **Default since v007 (2026-11-08):** the learned link scorer S1 at p ≥ 0.5,
 retrained on the 2,000-frame demo (`configs/tracking/gap_bridging_v007.yaml`,
-model `link_scorer_v007`), used by `bridge_gaps.py run` and `sweep` when
+model `link_scorer_v007`), used by `crab bridge run` and `sweep` when
 `--config` is omitted. It was promoted by user decision without passing the
 precision-1.0 rule, which no linker meets beyond 300 frames (D-016); see
 [v007 default](#v007-default-learned-s1-at-p--05). The v003 hand cost remains
@@ -27,7 +27,7 @@ rejects that detection, the identity ends at frame i and a new tracklet starts a
 i+2 or later. As a result, tracklet lengths in the published dataframe vary
 widely (demo clip: 1,181 tracklets, median length 3 frames).
 
-`scripts/bridge_gaps.py` links pairs of tracklets separated by 1 to `max_gap`
+`crab bridge` (`src/fiddler_crab/bridging/cli.py`) links pairs of tracklets separated by 1 to `max_gap`
 missing frames (default 30 since v003; v001/v002 shipped 5 and v002 recommended 15; see
 [Default horizon (v003)](#default-horizon-v003)). It fills each missing frame with either a real
 detection the tracker had rejected (**recovered**) or a synthesized pose
@@ -40,13 +40,13 @@ low-score detections (**recovered_tail**), uses carapace size and claw side as
 appearance cues when linking, and flags one-frame low-score units as
 `spurious` without removing them; see [v003](#v003-tail-recovery-identity-filter-appearance-cues).
 
-Implementation: `scripts/gap_bridging/` (`geometry.py`, `candidates.py`,
+Implementation: `src/fiddler_crab/bridging/` (`geometry.py`, `candidates.py`,
 `chains.py`, `recover.py`, `tails.py`, `identity.py`, `tables.py`,
 `pipeline.py`; the evaluation tools `fit.py`, `holdout.py` and `figures.py`;
-the weak-label export `export.py`), plus `scripts/reinfer_low_threshold.py`
-and `jobs/reinfer_low_threshold.sh` (re-inference scaffold).
+the weak-label export `export.py`), plus `legacy/scripts/reinfer_low_threshold.py`
+and `legacy/jobs/reinfer_low_threshold.sh` (re-inference scaffold, frozen).
 Parameters: `configs/tracking/gap_bridging_v001.yaml`.
-Tests: `tests/test_gap_bridging_*.py`.
+Tests: `tests/bridging/test_gap_bridging_*.py`.
 
 ## Method
 
@@ -378,11 +378,11 @@ Demo clip (about 3 s on a login node):
 
 ```bash
 # v007 default: learned S1 at p >= 0.5 (configs/tracking/gap_bridging_v007.yaml)
-.venv/bin/python scripts/bridge_gaps.py \
+.venv/bin/crab bridge \
     --observations demo/crab_cam2_2_middle_300/observations.parquet \
     --out outputs/gap_bridging/demo_v007
 # v003 hand cost
-.venv/bin/python scripts/bridge_gaps.py \
+.venv/bin/crab bridge \
     --observations demo/crab_cam2_2_middle_300/observations.parquet \
     --out outputs/gap_bridging/demo_v001 \
     --config configs/tracking/gap_bridging_v001.yaml
@@ -402,7 +402,7 @@ are relative to the project root that holds the dataset:
 
 ```bash
 sbatch --time=01:00:00 --mem=48G --cpus-per-task=4 --wrap \
-  ".venv/bin/python scripts/bridge_gaps.py \
+  ".venv/bin/crab bridge \
      --observations datasets/v007_best_body_first_dataframe_v001/tables/observations \
      --out outputs/gap_bridging/v007_best_body_first_v001 \
      --config configs/tracking/gap_bridging_v001.yaml"
@@ -441,7 +441,7 @@ These numbers come from the v001 config (`gap_bridging_v001.yaml` with
 `demo/crab_cam2_2_middle_300/observations.parquet`; the linear model reproduces
 them exactly, interpolated coordinates included (the original columns of the
 output equal those of a run of the pre-gate-model code, 3233ca6, at `max_gap` 5
-and 30). `tests/test_gap_bridging_pipeline.py::LinearGoldenTests` pins the counts
+and 30). `tests/bridging/test_gap_bridging_pipeline.py::LinearGoldenTests` pins the counts
 below and the SHA-256 of the interpolated rows and of the audit table. The
 v002 default (sqrt, `max_gap` 5) is the first row of the
 [sweep table](#horizon-sweep-results); the current default (v003, `max_gap`
@@ -612,7 +612,7 @@ the vetoed pair's cost. The `stage` column of `links.parquet` gives each pair's
 | `fill_confidence_gaps` | [5, 15] | `high` ≤ 5 < `medium` ≤ 15 < `low` |
 | `link_stages` | [5, 15, 30, 45] | Upper gap of each linking stage (sqrt only); stages ≥ `max_gap` dropped, `max_gap` is the last stage |
 
-**Fit.** `bridge_gaps.py fit` (`scripts/gap_bridging/fit.py`) takes every
+**Fit.** `crab bridge fit` (`src/fiddler_crab/bridging/fit.py`) takes every
 unbroken accepted tracklet (consecutive, unique frames), pools the net shell
 displacements `|p(f + dt) − p(f)|` over all frame pairs inside a tracklet, and
 takes their 99th percentile `D(dt)` for `dt = 1 … 60` (a `dt` with fewer than
@@ -626,7 +626,7 @@ come from a few dozen long tracklets; `radius_safety` covers it
 ([radius figure](#horizon-sweep-results)). Rerun the fit per dataset:
 
 ```bash
-.venv/bin/python scripts/bridge_gaps.py fit \
+.venv/bin/crab bridge fit \
     --observations demo/crab_cam2_2_middle_300/observations.parquet \
     [--max-dt 60] [--quantile 0.99] [--min-samples 200] [--write-yaml radius.yaml]
 ```
@@ -673,7 +673,7 @@ e.g. `fill_confidence == 'high'` keeps only fills of at most 5 frames.
 
 ## Hold-out evaluation
 
-`scripts/gap_bridging/holdout.py` deletes runs of `g` consecutive frames from
+`src/fiddler_crab/bridging/holdout.py` deletes runs of `g` consecutive frames from
 the interior of real tracklets and splits each tracklet in two, exactly as the
 adjacent-frame tracker would have done had the detections been missed:
 
@@ -703,13 +703,13 @@ Caveats:
 
 ## Horizon sweep
 
-`bridge_gaps.py sweep` runs the pipeline at several horizons and, with
+`crab bridge sweep` runs the pipeline at several horizons and, with
 `--holdout`, the hold-out at each (every planted gap length at every horizon
 since the v003 fix wave; before, they were capped at the horizon), then
 writes the tables and figures:
 
 ```bash
-.venv/bin/python scripts/bridge_gaps.py sweep \
+.venv/bin/crab bridge sweep \
     --observations demo/crab_cam2_2_middle_300/observations.parquet \
     --out logs/gap_sweep --max-gaps 5,10,15,30,45,60 \
     --holdout [--holdout-gaps 1,2,3,5,10,15,20,30,45,60] [--per-gap 8] [--seed 0] \
@@ -902,7 +902,7 @@ still passes; its interpolated rows and audit table are unchanged.
 
 ### Tail recovery
 
-`scripts/gap_bridging/tails.py`, run after the gap fill and recovery (method,
+`src/fiddler_crab/bridging/tails.py`, run after the gap fill and recovery (method,
 step 11). This is a continuation-only relaxation of the tracker's Shell-score
 gate. Trajectories are processed in (video, start frame, trajectory) order:
 first the backward tail from the START endpoint, then the forward tail from
@@ -937,7 +937,7 @@ tails. Unassigned rejected rows: 32 at both horizons (9 of them
 
 ### Identity filter
 
-`scripts/gap_bridging/identity.py`, run on the final trajectories (method,
+`src/fiddler_crab/bridging/identity.py`, run on the final trajectories (method,
 step 12). The real frames of a trajectory are its rows with `source` in
 {`observed`, `recovered`, `recovered_tail`}. A trajectory is `spurious` when
 it has fewer than `min_identity_frames` = 2 real frames **and** the median
@@ -1143,7 +1143,7 @@ The detector misses that gap bridging interpolates over can only be fixed
 upstream. v003 ships two ready-to-run but, in this checkout, untested pieces
 for that (no checkpoints, raw videos or GPU here):
 
-- `bridge_gaps.py export --bridged DIR --out DIR [--frame-offset N]
+- `crab bridge export --bridged DIR --out DIR [--frame-offset N]
   [--max-gap-frames N] [--crop-size 256] [--confidences high medium]`
   (`gap_bridging/export.py`) writes the interpolated rows of a bridging run as
   `weak_labels.parquet`, plus a README and a completion marker. The table
@@ -1156,7 +1156,7 @@ for that (no checkpoints, raw videos or GPU here):
   model on it. The export refuses a run whose `observations.parquet` does not
   match its marker. It does not filter on `trajectory_status`; with
   `min_identity_frames = 2` no bridged trajectory can be spurious.
-- `scripts/reinfer_low_threshold.py` and `jobs/reinfer_low_threshold.sh`
+- `legacy/scripts/reinfer_low_threshold.py` and `legacy/jobs/reinfer_low_threshold.sh`
   re-run SLEAP inference on a frame range with a lower centroid threshold
   (default 0.05) and keypoint threshold (0.2). They write an untracked
   `<video>.frames_<start>_<stop-1>.predictions.slp`, `raw_candidates.npz` and
@@ -1176,12 +1176,12 @@ for that (no checkpoints, raw videos or GPU here):
 Demo clip, default config except `max_gap`. The commands (fix wave):
 
 ```bash
-.venv/bin/python scripts/bridge_gaps.py sweep \
+.venv/bin/crab bridge sweep \
     --observations demo/crab_cam2_2_middle_300/observations.parquet \
     --out logs/gap_sweep --max-gaps 5,10,15,30,45,60 --holdout \
     --per-gap 8 --decoys 4 --flicker 2 --force          # seed 0, with figures
 # seeds k = 1..4: the same with --seed k --no-figures --out logs/gap_sweep_seeds/seed_k
-.venv/bin/python scripts/bridge_gaps.py pool \
+.venv/bin/crab bridge pool \
     --sweeps logs/gap_sweep logs/gap_sweep_seeds/seed_1 logs/gap_sweep_seeds/seed_2 \
              logs/gap_sweep_seeds/seed_3 logs/gap_sweep_seeds/seed_4 \
     --out logs/gap_sweep_seeds --rule-precision 1.0 --force
@@ -1263,7 +1263,7 @@ Figures: `logs/gap_sweep/figures/sweep.pdf` (dashed: identities only),
 
 **`max_gap = 30`** (1.0 s), in `BridgeConfig` and
 `configs/tracking/gap_bridging_v001.yaml`. The rule
-(`holdout.apply_rule`, `bridge_gaps.py pool --rule-precision 1.0`): the
+(`holdout.apply_rule`, `crab bridge pool --rule-precision 1.0`): the
 highest horizon whose pooled hold-out precision is 1.0 at every planted gap,
 with decoy false links counted and with every planted gap, also those longer
 than the horizon, scored at every horizon.
@@ -1394,7 +1394,7 @@ unlabelled. `labels.dedupe_pairs` keeps one row per pair across the horizons of 
 sweep (the planted tables are identical across horizons; a feature mismatch
 raises).
 
-### Training (`bridge_gaps.py train`)
+### Training (`crab bridge train`)
 
 `train.train_command` collects the labelled, deduplicated, motion-gated pairs
 of every sweep, fits a `HistGradientBoostingClassifier` (depth 3, 200
@@ -1448,7 +1448,7 @@ cost. A lone gated pair then always links (`c < 2 · 1.05 c`); with the
 shipped fixed values (dummy 0.6, max cost 1.0) a lone pair already always
 links, so the modes differ only inside contested components.
 
-### Comparison (`bridge_gaps.py compare`)
+### Comparison (`crab bridge compare`)
 
 `compare.compare_variants` re-scores every hold-out directory of every seed
 of each variant on one fold of planted originals (`fold_scores`, keeping a
@@ -1560,7 +1560,7 @@ Linking (endpoint matching, Hungarian per component) is under 15% of the wall ti
 - The learned scorer is trained on one clip's planted gaps and inherits the
   survivorship bias of the gate fit; it is shipped as an overlay only.
 - The exact scikit-learn version is pinned in the manifest; a lock update
-  requires `bridge_gaps.py train` again (deterministic given the seed).
+  requires `crab bridge train` again (deterministic given the seed).
 - Calibration and threshold both use out-of-fold train predictions (slightly
   optimistic); promotion uses the test fold through the full pipeline.
 - Mixed-fold decoy hard negatives are unlabelled (target and donor come from
@@ -1574,19 +1574,19 @@ Linking (endpoint matching, Hungarian per component) is under 15% of the wall ti
 ```bash
 # current method, five seeds, with feature export (default)
 for k in 0 1 2 3 4; do
-  .venv/bin/python scripts/bridge_gaps.py sweep \
+  .venv/bin/crab bridge sweep \
       --observations demo/crab_cam2_2_middle_300/observations.parquet \
       --out logs/gap_sweep_v004/current/seed_$k --max-gaps 5,10,15,30,45,60 --holdout \
       --per-gap 8 --decoys 4 --flicker 2 --seed $k --no-figures --force
 done
 # train the scorer, write its threshold into the learned overlay
-.venv/bin/python scripts/bridge_gaps.py train \
+.venv/bin/crab bridge train \
     --sweeps logs/gap_sweep_v004/current/seed_{0,1,2,3,4} \
     --out configs/tracking/link_scorer_v001.joblib --calibration sigmoid \
     --write-config configs/tracking/gap_bridging_v004_learned.yaml
 # the same sweeps with --config configs/tracking/gap_bridging_v004_{global,learned,learned_global}.yaml
 # compare on the test fold (and --fold all), promotion rule through gap 30
-.venv/bin/python scripts/bridge_gaps.py compare \
+.venv/bin/crab bridge compare \
     --variant current=logs/gap_sweep_v004/current/seed_0,...,seed_4 \
     --variant global=... --variant learned=... --variant learned_global=... \
     --out logs/gap_sweep_v004/compare_test --fold test --through-gap 30 \
@@ -1709,7 +1709,7 @@ Demo links at horizon 30: current 827, S1 292, S2 361, S3 123, S1 p ≥ 0.5
 
 ### Visual audit
 
-`bridge_gaps.py audit` renders the links a candidate gained and lost against
+`crab bridge audit` renders the links a candidate gained and lost against
 the current run (`docs/figures/gap_bridging_v005_audit_s1_p50_{gained,lost}_p*.png`
 and the CSV beside them; S1 p ≥ 0.5 vs current, horizon 30, seed-0 runs):
 8 gained (gaps 8–29) and 19 lost (gaps 1–30, median 9). On the video both
@@ -1771,15 +1771,15 @@ trades short-gap burrow links for long-gap ones.
 ```bash
 OBS=demo/crab_cam2_2_middle_300/observations.parquet
 COMMON="--observations $OBS --max-gaps 5,10,15,30,45,60 --holdout --per-gap 8 --decoys 4 --flicker 2 --no-figures --force"
-for k in 0 1 2 3 4; do .venv/bin/python scripts/bridge_gaps.py sweep $COMMON --seed $k --out logs/gap_sweep_v005/current_std/seed_$k; done
-for k in 0 1 2 3 4; do .venv/bin/python scripts/bridge_gaps.py sweep $COMMON --profile short --seed $k --out logs/gap_sweep_v005/current_short/seed_$k; done
-.venv/bin/python scripts/bridge_gaps.py train --sweeps logs/gap_sweep_v005/current_short/seed_{0,1,2,3,4} --features all \
+for k in 0 1 2 3 4; do .venv/bin/crab bridge sweep $COMMON --seed $k --out logs/gap_sweep_v005/current_std/seed_$k; done
+for k in 0 1 2 3 4; do .venv/bin/crab bridge sweep $COMMON --profile short --seed $k --out logs/gap_sweep_v005/current_short/seed_$k; done
+.venv/bin/crab bridge train --sweeps logs/gap_sweep_v005/current_short/seed_{0,1,2,3,4} --features all \
     --out configs/tracking/link_scorer_v005_s1.joblib --write-config configs/tracking/gap_bridging_v005_s1.yaml   # S2: --features no_length; S3: current_std sweeps
 # learned sweeps: the same sweep line with --profile short --config configs/tracking/gap_bridging_v005_<s>.yaml (and p>=0.5 overlays)
-.venv/bin/python scripts/bridge_gaps.py compare --variant current=logs/gap_sweep_v005/current_short/seed_0,... \
+.venv/bin/crab bridge compare --variant current=logs/gap_sweep_v005/current_short/seed_0,... \
     --variant s1=... --variant s1_p50=... --fold test --through-gap 30 --demo-horizon 30 \
     --out logs/gap_sweep_v005/compare_test --docs docs/gap_bridging_v005_comparison.md
-.venv/bin/python scripts/bridge_gaps.py audit --current logs/gap_sweep_v005/current_short/seed_0/max_gap_30 \
+.venv/bin/crab bridge audit --current logs/gap_sweep_v005/current_short/seed_0/max_gap_30 \
     --candidate logs/gap_sweep_v005/s1_p50/seed_0/max_gap_30 --observations $OBS \
     --out docs/figures/gap_bridging_v005_audit_s1_p50 --n 20
 ```
@@ -1991,13 +1991,13 @@ its 26 links, not a faster linker.
 ```bash
 SW=logs/gap_sweep_v005/current_short/seed_{0,1,2,3,4}
 # about 25 min CPU per scorer: submit logs/gap_sweep_v006/slurm/train_v006.slurm (array 1-2) rather than running on a login node
-.venv/bin/python scripts/bridge_gaps.py train --sweeps $SW --features all --threshold-rule pipeline \
+.venv/bin/crab bridge train --sweeps $SW --features all --threshold-rule pipeline \
     --out configs/tracking/link_scorer_v006_s1.joblib --write-config configs/tracking/gap_bridging_v006_s1.yaml   # S2: --features no_length
 # sweeps: the v005 sweep line with --profile short --config configs/tracking/gap_bridging_v006_<s>.yaml -> logs/gap_sweep_v006/<s>/seed_k
-.venv/bin/python scripts/bridge_gaps.py compare --variant current=logs/gap_sweep_v005/current_short/seed_0,... \
+.venv/bin/crab bridge compare --variant current=logs/gap_sweep_v005/current_short/seed_0,... \
     --variant s1_p50=... --variant s1=logs/gap_sweep_v006/s1/seed_0,... --variant s2=... \
     --fold test --through-gap 30 --demo-horizon 30 --out logs/gap_sweep_v006/compare_test --docs docs/gap_bridging_v006_comparison.md
-.venv/bin/python scripts/bridge_gaps.py audit --current logs/gap_sweep_v005/current_short/seed_0/max_gap_30 \
+.venv/bin/crab bridge audit --current logs/gap_sweep_v005/current_short/seed_0/max_gap_30 \
     --candidate logs/gap_sweep_v006/s1/seed_0/max_gap_30 --observations $OBS --out docs/figures/gap_bridging_v006_audit_s1 --n 20
 .venv/bin/python scripts/bench_gap_bridging.py --tiles 1,16 --repeats 5 --configs current=configs/tracking/gap_bridging_v001.yaml \
     s1=configs/tracking/gap_bridging_v006_s1.yaml s2=configs/tracking/gap_bridging_v006_s2.yaml --out logs/bench/gap_bridging_v006.csv
@@ -2052,7 +2052,7 @@ path of the pipeline changed and no default moved; the study adds
   plants. The report therefore also scores plants only (`gap_scaling.py
   natural`, `role_scores`; with decoy targets included it reproduces
   `compare`'s counts exactly).
-- **Runtime and memory**: `bridge_gaps.py run` at max_gap 30 under
+- **Runtime and memory**: `crab bridge run` at max_gap 30 under
   `/usr/bin/time -v`, 3 repeats per window and linker, one Slurm node.
 
 ### Results
@@ -2129,7 +2129,7 @@ decoy targets included):
 
 ### Visual audit (v007)
 
-`bridge_gaps.py audit` on the 2000-frame window (seed-0 runs at horizon 30,
+`crab bridge audit` on the 2000-frame window (seed-0 runs at horizon 30,
 hand cost as current, video stitched losslessly from the 10 chunks; all 2000
 decoded frames match the bundle's `decoded_bgr_sha256`), 20 links rendered per
 side. Frozen v006 S1 gains 127 and loses 127 natural links (pages 1–4 of each
@@ -2215,14 +2215,14 @@ positive) and used at **p ≥ 0.5** with the unmatched dummy tied to 0.5.
   `link_scorer_v007_metrics.csv` and `_threshold_curve.csv`. The manifest's
   `threshold` (0.9896, the pipeline-rule value) is recorded but not used; the
   YAML's 0.5 is the operating threshold.
-- **Where the default applies.** `bridge_gaps.py run` and `sweep` load the YAML
+- **Where the default applies.** `crab bridge run` and `sweep` load the YAML
   when `--config` is omitted (`DEFAULT_CONFIG`); `bench_gap_bridging.py`
   benchmarks it as `default`. `BridgeConfig()` and `load_config(None)` stay the
   hand cost, so library callers, the learned overlays (which inherit the hand
   keys) and every golden test of the hand and linear models are unchanged.
   `jobs/gap_scaling_v007.slurm` now passes `gap_bridging_v001.yaml` explicitly
   for its hand-cost variant.
-- **Check.** `bridge_gaps.py run` without `--config` on the 2,000-frame demo
+- **Check.** `crab bridge run` without `--config` on the 2,000-frame demo
   writes 5,114 links and 1,604 trajectories, byte-identical (links and
   trajectories) to the study's retrained p ≥ 0.5 run
   (`logs/gap_scaling_v007/sweeps/w2000/s1p50_rt/seed_0/max_gap_30`). On the

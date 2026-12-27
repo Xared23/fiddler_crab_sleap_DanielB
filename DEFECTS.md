@@ -219,3 +219,13 @@
 - **Impact:** test only. The line was a precondition, that the two logs differ there; the behaviour checked after it (p equal to the minimum is linked, not refused) holds either way. CI failed by runner hardware
 - **Regression test:** the same test, now without the precondition; it passes whether or not the two logs agree, and the property test below it still covers the rule for any t
 - **Fix:** removed the platform-dependent precondition and recorded why in the test comment
+
+## D-023 — committed link scorers stop loading once gap bridging moves into the package
+- **Found:** 2026-12-27, phase 3a of the reorganization (moving `scripts/gap_bridging/` to `src/fiddler_crab/bridging/`)
+- **Status:** fixed
+- **Where:** src/fiddler_crab/bridging/scorer.py `load_scorer` (`joblib.load`); configs/tracking/link_scorer_*.joblib
+- **Symptom:** `ModuleNotFoundError: No module named 'gap_bridging'` from `pickle.find_class` for every learned-cost run, sweep and train, including the v007 default
+- **Repro:** after the move, `crab bridge run --observations demo/crab_cam2_2_middle_300/observations.parquet --out /tmp/x`
+- **Impact:** would have broken the default pipeline (learned S1) and the golden test; no outputs were written with the broken loader. The seven committed `.joblib` files pickle `gap_bridging.scorer.SigmoidCalibrator` by module path, and their sha256 is recorded in the scorer manifests, so they cannot be re-saved
+- **Regression test:** tests/bridging/test_gap_bridging_scorer.py::LegacyPickleTests::test_regression_D023_committed_scorers_load_after_package_move and ::test_regression_D023_legacy_name_roundtrip (Hypothesis over calibrator parameters)
+- **Fix:** `scorer.legacy_module_names()` maps `gap_bridging` and `gap_bridging.scorer` to the package for the duration of `joblib.load` only, adds a name only when it is not already imported, and removes it afterwards. Paths in entries D-001 to D-022 are pre-reorganization; legacy/PATHMAP.json maps them to the current files

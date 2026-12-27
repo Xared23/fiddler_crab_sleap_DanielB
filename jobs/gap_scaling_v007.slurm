@@ -21,9 +21,10 @@ set -euo pipefail
 STAGE=${1:?usage: sbatch [opts] jobs/gap_scaling_v007.slurm <stage>}
 ROOT=${SLURM_SUBMIT_DIR:?submit from the repository root}
 cd "$ROOT"
-[ -x .venv/bin/python ] && [ -f scripts/bridge_gaps.py ] || { echo "not the repository root: $ROOT" >&2; exit 2; }
+[ -x .venv/bin/python ] && [ -x .venv/bin/crab ] || { echo "not the repository root: $ROOT" >&2; exit 2; }
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1
 PY=.venv/bin/python
+CRAB=.venv/bin/crab
 R=logs/gap_scaling_v007
 SIZES=(300 600 1000 2000)
 HORIZONS=5,10,15,30,45,60
@@ -35,7 +36,7 @@ sweep() {  # sweep <size> <seed> <variant> <config or ''>
     local W=$1 K=$2 V=$3 C=$4 J=$R/windows/w$1/window.json
     local OUT=$R/sweeps/w$W/$V/seed_$K
     mkdir -p "$(dirname "$OUT")"
-    $PY scripts/bridge_gaps.py sweep --observations $R/windows/w$W/observations.parquet \
+    $CRAB bridge sweep --observations $R/windows/w$W/observations.parquet \
         --max-gaps $HORIZONS --holdout --profile short --seed "$K" --no-figures --force \
         --per-gap "$(field $J per_gap)" --decoys "$(field $J decoys)" --flicker "$(field $J flicker)" \
         ${C:+--config "$C"} --out "$OUT" > "$OUT.log" 2>&1
@@ -51,7 +52,7 @@ sweep_frozen)
 train)
     W=${SIZES[$I]}; M=$R/models/w$W; mkdir -p "$M"
     SW=$(for k in 0 1 2 3 4; do printf "%s " $R/sweeps/w$W/current/seed_$k; done)
-    $PY scripts/bridge_gaps.py train --sweeps $SW --features all --threshold-rule pipeline \
+    $CRAB bridge train --sweeps $SW --features all --threshold-rule pipeline \
         --out "$M/link_scorer_s1.joblib" --write-config "$M/gap_bridging_s1.yaml" --force \
         > "$M/train.log" 2>&1
     $PY scripts/gap_scaling.py overlay --scorer "$M/link_scorer_s1.joblib" --probability 0.5 \
@@ -79,7 +80,7 @@ finalize)
         done
         mkdir -p $R/compare/w$W
         for F in test all; do
-            $PY scripts/bridge_gaps.py compare "${VARS[@]}" --fold $F --through-gap 30 \
+            $CRAB bridge compare "${VARS[@]}" --fold $F --through-gap 30 \
                 --demo-horizon 30 --out $R/compare/w$W/$F --force > $R/compare/w${W}_$F.log 2>&1
         done
     done
@@ -88,7 +89,7 @@ finalize)
     [ -f "${VID%.mp4}.json" ] || $PY scripts/gap_scaling.py concat-video \
         --bundle demo/crab_cam2_2_middle_2000 --out "$VID"
     for V in s1_frozen s1p50_frozen s1_rt; do
-        $PY scripts/bridge_gaps.py audit --current $R/sweeps/w2000/current/seed_0/max_gap_30 \
+        $CRAB bridge audit --current $R/sweeps/w2000/current/seed_0/max_gap_30 \
             --candidate $R/sweeps/w2000/$V/seed_0/max_gap_30 \
             --observations $R/windows/w2000/observations.parquet --video "$VID" \
             --out $R/audit/w2000_$V --n 20 --force

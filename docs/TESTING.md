@@ -18,8 +18,9 @@ uv sync --extra train          # project + dev tools (pytest, ruff, mypy, ...) +
 | Check | Command | Time |
 |---|---|---|
 | Lint | `.venv/bin/ruff check .` | 1 s |
-| Types | `.venv/bin/mypy` (checks `src/fiddler_crab`) | 10 s |
+| Types | `.venv/bin/mypy` (checks `src/fiddler_crab`; modules moved in phase 3a are listed in `[[tool.mypy.overrides]]` until cleaned) | 10 s |
 | Tests, as in CI | `.venv/bin/python -m pytest -n 4 -m "not data and not gpu"` | about 1 min |
+| Coverage, as in CI | add `--cov` to the test command (fails below the 92 % floor) | about 1 min |
 | Golden outputs | `.venv/bin/python -m pytest -m golden` | about 1 min |
 | Pinned files | `.venv/bin/crab verify` | 1 s |
 | Repository hygiene | `.venv/bin/python tools/check_hygiene.py --base origin/sam` | 2 s |
@@ -58,7 +59,7 @@ which cannot be edited:
 - Every defect goes in `DEFECTS.md` when found. Its fix gets a test named
   `test_regression_D###_<slug>` that fails before the fix.
 - Never compare floats with `==`; use `numpy.testing` or `pytest.approx`.
-- Test inputs: synthetic generators (`tests/gap_bridging_fixtures.py`), the
+- Test inputs: synthetic generators (`tests/bridging/gap_bridging_fixtures.py`), the
   tracked 300-frame demo (`demo/crab_cam2_2_middle_300/observations.parquet`),
   or small files under `tests/fixtures/` (git-tracked, under 10 MB in total).
 

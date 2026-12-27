@@ -3,7 +3,7 @@
 """
 Write female pilot detections as a gap-bridging observation table.
 
-``scripts/bridge_gaps.py`` (gap bridging, built for the 5-node male skeleton)
+``crab bridge`` (gap bridging, built for the 5-node male skeleton)
 reads an observation parquet with the ``prediction_finalize.OBS_SCHEMA``
 columns. This script fills that schema from a female pilot output folder and
 its raw v008 female detections (threshold 0.05), over a window of frames:

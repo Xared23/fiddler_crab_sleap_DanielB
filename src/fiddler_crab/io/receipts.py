@@ -63,13 +63,27 @@ CONTENT_PASS_MAX_BYTES = 5 * 1024 * 1024
 
 
 def sha256(path: Path) -> str:
-    """SHA-256 hex digest of a file, read in 8 MiB blocks."""
-    assert path.is_file(), f"not a file: {path}"
+    """SHA-256 hex digest of a file, read in 8 MiB blocks.
+
+    Raises FileNotFoundError for a missing path or a directory, as the pinned
+    ``scripts/pipeline_common.sha256`` does (callers catch it to report a
+    missing input).
+    """
+    if not path.is_file():
+        raise FileNotFoundError(f"not a file: {path}")
     h = hashlib.sha256()
     with path.open("rb") as stream:
         for block in iter(lambda: stream.read(CHUNK), b""):
             h.update(block)
     digest = h.hexdigest()
+    assert HEX64.match(digest), digest
+    return digest
+
+
+def fingerprint(value: object) -> str:
+    """SHA-256 of ``value`` as canonical JSON (sorted keys, default separators)."""
+    assert value is not None, "refusing to fingerprint null"
+    digest = hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
     assert HEX64.match(digest), digest
     return digest
 
