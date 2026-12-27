@@ -88,15 +88,19 @@ extend-exclude = ["logs", "predictions", "**/source/**"]
 select = ["F", "E9", "E101", "B006", "B008", "B904"]
 
 [tool.ruff.lint.per-file-ignores]
+# Frozen code (legacy/, byte-identical to what produced the receipts) keeps the
+# findings it had; only rules it breaks are ignored, so new defect classes
+# still surface there.
+"legacy/scripts/prediction_run.py" = ["F841"]
+"legacy/scripts/milestone_checkpoints.py" = ["F401"]
+"legacy/scripts/prepare_crab_demo.py" = ["F401"]
+"legacy/scripts/publish_existing_crab_demo.py" = ["F401"]
+"legacy/scripts/replace_crab_demo_2000.py" = ["F401"]
+"legacy/tests/test_crab_demo.py" = ["F401"]
+"legacy/tests/test_prediction_run.py" = ["F401"]
+# Pinned but still in use; these move into legacy/ in phase 3.
 "scripts/body_first_tracklets.py" = ["F401"]
-"scripts/prediction_run.py" = ["F841"]
-"scripts/milestone_checkpoints.py" = ["F401"]
-"tests/test_prediction_run.py" = ["F401"]
 "scripts/legacy_dataset/publish.py" = ["F401"]
-"scripts/publish_existing_crab_demo.py" = ["F401"]
-"scripts/prepare_crab_demo.py" = ["F401"]
-"scripts/replace_crab_demo_2000.py" = ["F401"]
-"tests/test_crab_demo.py" = ["F401"]
 # Analysis scripts are recorded by sha256 in their run receipts (COMPLETE.json).
 "analyses/**" = ["F401", "F811"]
 
@@ -151,6 +155,4 @@ link_allow = ["datasets/legacy_native_tracklets_v001/config/*"]
 foreign_root_allow = [
     "legacy/**", "analyses/**", "checks/**", "models/**", "demo/**", "predictions/**", "*/source/**",
     "src/fiddler_crab/io/receipts.py", "tools/check_hygiene.py",
-    # Until phase 2 of the reorganization moves them into legacy/:
-    "jobs/*.sh", "scripts/*.sh", "*.sh", "della_*.yaml", "configs/v007_19f/*.yaml",
 ]

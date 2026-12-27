@@ -30,9 +30,9 @@ prediction: no region masks, weighting, filtering, or separate models.
 
 | Artifact | Path |
 | --- | --- |
-| Run decisions and limits | [`configs/v007_19f/run.yaml`](../configs/v007_19f/run.yaml) |
-| Full centroid config | [`configs/v007_19f/centroid.yaml`](../configs/v007_19f/centroid.yaml) |
-| Full pose config | [`configs/v007_19f/centered.yaml`](../configs/v007_19f/centered.yaml) |
+| Run decisions and limits | [`legacy/configs/v007_19f/run.yaml`](../legacy/configs/v007_19f/run.yaml) |
+| Full centroid config | [`legacy/configs/v007_19f/centroid.yaml`](../legacy/configs/v007_19f/centroid.yaml) |
+| Full pose config | [`legacy/configs/v007_19f/centered.yaml`](../legacy/configs/v007_19f/centered.yaml) |
 | Fixed split, counts, checksums, source provenance | [`data/labels/v007_19f/manifest.json`](../data/labels/v007_19f/manifest.json) |
 | Derived training/validation labels | `data/labels/v007_19f/{train,val}.slp` |
 | Original collaborator file, unchanged backup | `data/labels/v007_19f/source/danlabels.v007.collaborator.slp` |
