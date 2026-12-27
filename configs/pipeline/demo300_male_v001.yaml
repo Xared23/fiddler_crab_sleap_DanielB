@@ -1,0 +1,14 @@
+# Male path on the committed 300-frame demo (Crab_Cam_2_2 frames 14250-14549, v007
+# predictions): body-first tracklets, then learned S1 gap bridging. Needs no video,
+# model or GPU, so CI runs it end to end (tests/pipeline/test_run_male_demo.py).
+#   crab run configs/pipeline/demo300_male_v001.yaml
+run_id: demo300_male_v001
+output_root: outputs/demo300_male_v001
+cameras:
+  Crab_Cam_2_2:
+    frames: [0, 300]              # demo-local frame numbers
+    size: [7680, 4320]
+    male_predictions: demo/crab_cam2_2_middle_300/Crab_Cam_2_2.frames_014250_014549.predictions.slp
+stages:
+  male_tracklets: {config: configs/tracking/body_first_v001.yaml}
+  male_bridge: {config: configs/tracking/gap_bridging_v007.yaml}

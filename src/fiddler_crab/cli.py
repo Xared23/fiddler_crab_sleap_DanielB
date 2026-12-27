@@ -6,6 +6,7 @@ The ``crab`` command: one entry point for every pipeline stage.
 Subcommands so far::
 
     crab verify            # check pinned files against legacy/PINS.json
+    crab run RUN.yaml      # every stage of a run, skipping current ones; `crab run -h`
     crab verify --update   # rewrite the lockfile after adding receipts on purpose
     crab bridge run ...    # score-based gap bridging (run, fit, sweep, pool,
                            # export, train, compare, audit); `crab bridge -h`
@@ -19,12 +20,13 @@ Subcommands so far::
     crab review blind-sample ...          # blind labelling strips (needs video)
     crab review identity-sheets ...       # identity-across-gaps sheets (needs video)
     crab review burrows ...               # burrow labels vs a video over time (needs video)
+    crab vlm call ...                     # vision-model calls on blind strips
+    crab vlm score ...                    # VLM calls vs blind human labels, per flag group
 
 The two-word commands run their module as ``__main__``, so each keeps its own
 argparse block and ``python -m <module>`` works the same way.
 
-Stage subcommands (vlm, run) are added as their code moves into the package;
-see docs/ARCHITECTURE.md.
+How the stages fit together: docs/ARCHITECTURE.md.
 
 Sam Dawley
 12/2026
@@ -89,7 +91,7 @@ def cmd_verify(args: argparse.Namespace) -> int:
 COMMANDS: Dict[str, Callable[[argparse.Namespace], int]] = {"verify": cmd_verify}
 # Commands with their own parser: every argument after the name goes to the
 # module's ``main(argv)``. Imported on use, so `crab verify` needs no numerics.
-PASSTHROUGH: Dict[str, str] = {"bridge": "fiddler_crab.bridging.cli"}
+PASSTHROUGH: Dict[str, str] = {"bridge": "fiddler_crab.bridging.cli", "run": "fiddler_crab.pipeline.cli"}
 # Two-word commands whose module is a script: (group, name) -> (module, help).
 # Matched before PASSTHROUGH, so `crab bridge female-link` is not a bridge run.
 SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
@@ -113,6 +115,8 @@ SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
                                     "sheets checking that a track keeps one crab across gaps"),
     ("review", "burrows"): ("fiddler_crab.review.burrow_alignment",
                             "burrow labels vs a video at several times (the pilot's own check)"),
+    ("vlm", "call"): ("fiddler_crab.vlm.calls", "vision-model calls on blind strips (two calls each)"),
+    ("vlm", "score"): ("fiddler_crab.vlm.agreement", "score vision-model calls against blind human labels"),
 }
 
 
@@ -161,6 +165,8 @@ def build_parser() -> argparse.ArgumentParser:
 
     # ----- passthrough (parsed by the command's own module) -----
     p = sub.add_parser("bridge", add_help=False, help="gap bridging; `crab bridge -h` for its subcommands")
+    p.add_argument("args", nargs=argparse.REMAINDER)
+    p = sub.add_parser("run", add_help=False, help="run every stage of a run file; `crab run -h`")
     p.add_argument("args", nargs=argparse.REMAINDER)
 
     # ----- script groups (dispatched in main before argparse; listed for -h) -----
