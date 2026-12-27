@@ -543,10 +543,10 @@ class LearnedCostTests(unittest.TestCase):
                     self.assertEqual(d.decision, 'linked')
 
     def test_regression_probability_at_minimum_is_not_refused(self):
-        # math.log and np.log differ by one ulp at this t; the gate limit must use the
-        # scorer's np.log so that p == learned_min_probability passes.
+        # On some CPUs math.log and np.log differ by one ulp at this t (numpy's SIMD log);
+        # the gate limit must use the scorer's np.log so that p == learned_min_probability
+        # passes. Where the two logs agree (D-022) the checks below still hold.
         t = 0.9571529830729761
-        self.assertNotEqual(-math.log(t), float(-np.log(t)))
         cfg = self.learned(learned_min_probability=t)
         ends, starts = lone_pair()
         e, s, rows, cols = sorted_pairs(ends, starts, cfg)
