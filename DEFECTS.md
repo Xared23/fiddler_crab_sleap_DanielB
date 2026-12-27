@@ -209,3 +209,13 @@
 - **Impact:** the test cannot run on hosts whose FFmpeg lacks the native H.264 decoder; chunk building there would fail the same way. Outputs already made are unaffected
 - **Regression test:** none (environment); `ffprobe_decodes_h264()` in tests/conftest.py skips the test with this ID where the probe fails, and CI installs Ubuntu's ffmpeg so it runs there
 - **Fix:** none in the pinned code; an ffprobe with the native decoder (Ubuntu's ffmpeg, or imageio-ffmpeg's bundled binary) makes it pass
+
+## D-022 — a gap-bridging regression test asserts a CPU-dependent floating-point difference
+- **Found:** 2026-12-27, first GitHub Actions run (PR #1): failed on the Python 3.11 and 3.13 runners, passed on 3.12 and on Della
+- **Status:** fixed
+- **Where:** tests/test_gap_bridging_assignment.py::LearnedCostTests::test_regression_probability_at_minimum_is_not_refused
+- **Symptom:** `AssertionError: 0.04379204338437857 == 0.04379204338437857` from `assertNotEqual(-math.log(t), float(-np.log(t)))`
+- **Repro:** run the test on a CPU where numpy's vectorized log rounds like libm at t = 0.9571529830729761 (GitHub's ubuntu-latest runners vary by machine)
+- **Impact:** test only. The line was a precondition, that the two logs differ there; the behaviour checked after it (p equal to the minimum is linked, not refused) holds either way. CI failed by runner hardware
+- **Regression test:** the same test, now without the precondition; it passes whether or not the two logs agree, and the property test below it still covers the rule for any t
+- **Fix:** removed the platform-dependent precondition and recorded why in the test comment
