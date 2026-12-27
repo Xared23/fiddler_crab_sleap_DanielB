@@ -53,6 +53,7 @@ env:
     /demo/**/*.csv
     /demo/crab_cam2_2_middle_300/observations.parquet
     /demo/crab_cam2_2_middle_300/frames.parquet
+    /demo/crab_cam2_2_middle_300/*.predictions.slp
     /demo/crab_cam2_2_middle_2000/observations.parquet
     /demo/crab_cam2_2_middle_2000/frames.parquet
     /checks/**/*.json

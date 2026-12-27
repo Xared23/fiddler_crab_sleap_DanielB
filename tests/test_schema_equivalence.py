@@ -3,7 +3,7 @@
 """
 Golden equivalence of fiddler_crab.io.schema with the pinned prediction_finalize.
 
-``scripts/prediction_finalize.py`` is sha256-pinned and stays byte-identical;
+``legacy/scripts/prediction_finalize.py`` is sha256-pinned and stays byte-identical;
 the package carries copies of its ``NODES``, ``OBS_SCHEMA`` and
 ``TRACK_SCHEMA``. The original is loaded here by file path (its sibling
 imports resolved from its own folder) and every copy must equal it exactly:
@@ -34,7 +34,7 @@ from fiddler_crab.paths import PROJECT_ROOT
 # CONSTANTS
 # ============================================================
 
-PINNED = PROJECT_ROOT / "scripts/prediction_finalize.py"
+PINNED = PROJECT_ROOT / "legacy/scripts/prediction_finalize.py"
 pytestmark = pytest.mark.golden
 
 # ============================================================

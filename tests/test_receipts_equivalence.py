@@ -3,7 +3,7 @@
 """
 Golden equivalence of fiddler_crab.io.receipts with the pinned pipeline_common.
 
-``scripts/pipeline_common.py`` is sha256-pinned and stays byte-identical; the
+``legacy/scripts/pipeline_common.py`` is sha256-pinned and stays byte-identical; the
 package carries copies of its ``sha256``, ``fingerprint`` and ``atomic_json``.
 Each copy must give the same digest or the same bytes on disk as the original,
 which is loaded here by file path.
@@ -35,7 +35,7 @@ from fiddler_crab.paths import PROJECT_ROOT
 # CONSTANTS
 # ============================================================
 
-PINNED = PROJECT_ROOT / "scripts/pipeline_common.py"
+PINNED = PROJECT_ROOT / "legacy/scripts/pipeline_common.py"
 pytestmark = pytest.mark.golden
 
 # JSON values the pipeline writes: nested dicts and lists of scalars.
