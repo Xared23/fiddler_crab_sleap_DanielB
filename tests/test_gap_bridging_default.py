@@ -27,6 +27,9 @@ from pathlib import Path
 import pyarrow.parquet as pq
 import yaml
 
+# ----- testing -----
+import pytest
+
 # ----- local modules -----
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -36,6 +39,9 @@ import bridge_gaps  # noqa: E402
 from gap_bridging import scorer  # noqa: E402
 from gap_bridging.config import BridgeConfig, load_config  # noqa: E402
 from test_gap_bridging_pipeline import interpolated_digest, links_digest  # noqa: E402
+
+# Golden outputs: run as their own CI job (pytest -m golden).
+pytestmark = pytest.mark.golden
 
 # ============================================================
 # CONSTANTS

@@ -7,6 +7,8 @@ import subprocess
 import tempfile
 import unittest
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 PYTHON = ROOT / '.venv/bin/python'
 SCRIPT = ROOT / 'scripts/reinfer_low_threshold.py'
@@ -40,6 +42,7 @@ class ReinferCliTests(unittest.TestCase):
         # The frame-number caveat for derive_tracks is part of the help.
         self.assertIn('derive_tracks requires start == 0', ' '.join(result.stdout.split()))
 
+    @pytest.mark.data('demo/crab_cam2_2_middle_300/Crab_Cam_2_2.frames_014250_014549.mp4')
     def test_dry_run_reports_missing_checkpoints(self):
         result = self.dry()
         self.assertEqual(result.returncode, 2, result.stderr)

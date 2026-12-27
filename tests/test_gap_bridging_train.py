@@ -180,7 +180,7 @@ def write_bridged(bridged: Path, pairs: pa.Table) -> None:
 
 def make_sweep(root: Path, seed: int = 0, n_plants: int = 40, n_decoys: int = 4,
                horizons: Sequence[int] = HORIZONS, write_features: bool = True,
-               cfg: BridgeConfig = BridgeConfig()) -> Path:
+               cfg: BridgeConfig | None = None) -> Path:
     """A fake sweep directory: ``holdout_<h>/`` with truth, pair features, links, the
     bridged marker and ``holdout_<h>.json`` with ``config`` (``cfg`` at ``max_gap = h``).
 
@@ -226,7 +226,7 @@ def make_sweep(root: Path, seed: int = 0, n_plants: int = 40, n_decoys: int = 4,
             rows = [r for r in pairs if r['gap_frames'] <= h]
             write_bridged(run / holdout.BRIDGED_DIR,
                           pa.Table.from_pylist(rows, schema=features.PAIR_FEATURES_SCHEMA))
-        config = cfg.to_dict()
+        config = (cfg or BridgeConfig()).to_dict()
         config['max_gap'] = h
         (run / f'holdout_{h}.json').write_text(json.dumps({'config': config}) + '\n')
     (sweep / 'holdout_99').mkdir()          # incomplete: no JSON

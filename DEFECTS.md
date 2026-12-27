@@ -189,3 +189,23 @@
 - **Impact:** any dataset without Shoulder/Claw cues cannot be trained with `--features all`; no wrong output, only a failed run
 - **Regression test:** none yet (not fixed)
 - **Fix:** none yet; a check before fitting that names the all-NaN columns would make the error clear. Workaround: pass `--features` a comma list without them (done in the female job)
+
+## D-020 — mutable and call defaults in the sweep and a test fixture (latent)
+- **Found:** 2026-12-27, first run of the new ruff gate (B006, B008)
+- **Status:** fixed
+- **Where:** scripts/bridge_gaps.py `sweep(holdout_gaps=list(...))`; tests/test_gap_bridging_train.py `make_sweep(cfg=BridgeConfig())`
+- **Symptom:** a list default is shared by every call, so a caller that mutated it would change later calls; a call default is evaluated once at import
+- **Repro:** `ruff check scripts/bridge_gaps.py tests/test_gap_bridging_train.py`
+- **Impact:** none observed: `sweep` never mutates the list and `BridgeConfig` is a frozen dataclass; fixed so the gate starts clean
+- **Regression test:** tests/test_gap_bridging_sweep.py::test_regression_D020_sweep_default_holdout_gaps_immutable
+- **Fix:** tuple default `DEFAULT_HOLDOUT_GAPS`; `cfg: BridgeConfig | None = None` resolved inside `make_sweep`
+
+## D-021 — the demo chunk test fails where the system ffprobe has only the openh264 decoder
+- **Found:** 2026-12-27, simulating the CI checkout for the reorganization
+- **Status:** wontfix in code (scripts/chunk_crab_demo.py and tests/test_crab_demo_chunks.py are sha256-pinned); gated in tests/conftest.py
+- **Where:** scripts/chunk_crab_demo.py `probe` (`shutil.which('ffprobe') or '/usr/bin/ffprobe'`); tests/test_crab_demo_chunks.py::ChunkTests::test_real_packet_copy_including_partial_final_gop
+- **Symptom:** `ffprobe ... returned non-zero exit status 1`; stderr `[libopenh264] Unable to create decoder`
+- **Repro:** on a Della login node (FFmpeg 7.1.5, /usr/bin/ffprobe): `.venv/bin/python -m pytest tests/test_crab_demo_chunks.py -k partial_final`
+- **Impact:** the test cannot run on hosts whose FFmpeg lacks the native H.264 decoder; chunk building there would fail the same way. Outputs already made are unaffected
+- **Regression test:** none (environment); `ffprobe_decodes_h264()` in tests/conftest.py skips the test with this ID where the probe fails, and CI installs Ubuntu's ffmpeg so it runs there
+- **Fix:** none in the pinned code; an ffprobe with the native decoder (Ubuntu's ffmpeg, or imageio-ffmpeg's bundled binary) makes it pass
