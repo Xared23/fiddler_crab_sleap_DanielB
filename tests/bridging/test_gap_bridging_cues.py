@@ -27,7 +27,6 @@ Sam
 
 # ----- standard library -----
 import math
-import sys
 import unittest
 from dataclasses import replace
 from pathlib import Path
@@ -41,18 +40,16 @@ import pyarrow.parquet as pq
 from hypothesis import assume, given, settings, strategies as st
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
-from gap_bridging import candidates  # noqa: E402
-from gap_bridging.candidates import link_tracklets  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.geometry import (MAX_SHOULDER_LENGTH_PX, MIN_SHOULDER_LENGTH_PX,  # noqa: E402
-                                   endpoints, tracklet_cues)
-from gap_bridging.types import Endpoint  # noqa: E402
-from gap_bridging_fixtures import (DEFAULT_OFFSETS, Crab, make_observations,  # noqa: E402
+ROOT = Path(__file__).resolve().parents[2]
+from fiddler_crab.bridging import candidates
+from fiddler_crab.bridging.candidates import link_tracklets
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.geometry import (MAX_SHOULDER_LENGTH_PX, MIN_SHOULDER_LENGTH_PX,
+                                            endpoints, tracklet_cues)
+from fiddler_crab.bridging.types import Endpoint
+from gap_bridging_fixtures import (DEFAULT_OFFSETS, Crab, make_observations,
                                    node_positions, straight_crab)
-from test_gap_bridging_candidates import (CFG as LINEAR, SQRT, by_pair,  # noqa: E402
+from test_gap_bridging_candidates import (CFG as LINEAR, SQRT, by_pair,
                                           chain_free_runner_up, ep, radius, reversed_scene,
                                           same_decision, scenes)
 

@@ -19,21 +19,22 @@ import json
 import math
 import os
 from pathlib import Path
+import pickle
 import subprocess
 import sys
 import tempfile
+import types
 import unittest
 
 # ----- numerics -----
-from hypothesis import given, settings, strategies as st
+from hypothesis import example, given, settings, strategies as st
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import features, scorer  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
+from fiddler_crab.bridging import features, scorer
+from fiddler_crab.bridging.config import BridgeConfig
 
 # ============================================================
 # CONSTANTS
@@ -287,13 +288,13 @@ class PersistenceTests(unittest.TestCase):
         with self.assertRaises(FileNotFoundError) as ctx:
             scorer.load_scorer(self.tmp / 'nope.joblib')
         self.assertIn('nope.joblib', str(ctx.exception))
-        self.assertIn('bridge_gaps.py train', str(ctx.exception))
+        self.assertIn('crab bridge train', str(ctx.exception))
 
     def test_missing_manifest(self):
         scorer.manifest_path(self.path).unlink()
         with self.assertRaises(FileNotFoundError) as ctx:
             scorer.load_scorer(self.path)
-        self.assertIn('bridge_gaps.py train', str(ctx.exception))
+        self.assertIn('crab bridge train', str(ctx.exception))
 
     def test_version_mismatch(self):
         import sklearn
@@ -332,7 +333,7 @@ class PersistenceTests(unittest.TestCase):
         with self.assertRaises(FileNotFoundError) as ctx:
             scorer.resolve_scorer(BridgeConfig(cost_model='learned',
                                                scorer_path=str(self.tmp / 'gone.joblib')))
-        self.assertIn('bridge_gaps.py train', str(ctx.exception))
+        self.assertIn('crab bridge train', str(ctx.exception))
         cfg = BridgeConfig(cost_model='learned', scorer_path=str(self.path))
         s = scorer.resolve_scorer(cfg)
         self.assertIsInstance(s, scorer.LinkScorer)
@@ -533,11 +534,71 @@ class CommittedManifestTests(unittest.TestCase):
         self.assertEqual(loaded.manifest.feature_set, 'all')
 
 
+def legacy_pickle(value: object) -> bytes:
+    """Protocol-0 pickle of ``value`` naming the pre-package module ``gap_bridging.scorer``."""
+    data = pickle.dumps(value, protocol=0)
+    assert b'fiddler_crab.bridging.scorer' in data, data[:200]
+    return data.replace(b'fiddler_crab.bridging.scorer', b'gap_bridging.scorer')
+
+
+class LegacyPickleTests(unittest.TestCase):
+    """D-023: scorers pickled before the package move name ``gap_bridging.scorer``."""
+
+    MODELS = sorted((ROOT / 'configs/tracking').glob('link_scorer_*.joblib'))
+
+    def test_regression_D023_committed_scorers_load_after_package_move(self):
+        import sklearn
+
+        if not self.MODELS:
+            self.skipTest('committed scorer models not present')
+        loaded = 0
+        for path in self.MODELS:
+            version = json.loads(scorer.manifest_path(path).read_text())['sklearn_version']
+            if version != sklearn.__version__:
+                continue
+            with self.subTest(model=path.name):
+                self.assertIn(b'gap_bridging.scorer', path.read_bytes())
+                model = scorer.load_scorer(path)
+                self.assertEqual(type(model.calibrator).__module__.split('.')[0],
+                                 'fiddler_crab' if isinstance(model.calibrator,
+                                                              scorer.SigmoidCalibrator)
+                                 else 'sklearn')
+                loaded += 1
+        self.assertGreater(loaded, 0, 'no committed scorer matches the installed scikit-learn')
+        self.assertNotIn('gap_bridging', sys.modules)
+        self.assertNotIn('gap_bridging.scorer', sys.modules)
+
+    @settings(max_examples=50)
+    @given(coef=st.floats(1e-6, 1e6), intercept=st.floats(-1e6, 1e6))
+    @example(coef=1.0, intercept=0.0)
+    def test_regression_D023_legacy_name_roundtrip(self, coef, intercept):
+        cal = scorer.SigmoidCalibrator(coef=coef, intercept=intercept)
+        data = legacy_pickle(cal)
+        with self.assertRaises(ModuleNotFoundError):
+            pickle.loads(data)
+        with scorer.legacy_module_names():
+            back = pickle.loads(data)
+        self.assertIsInstance(back, scorer.SigmoidCalibrator)
+        self.assertEqual((back.coef, back.intercept), (cal.coef, cal.intercept))
+        self.assertNotIn('gap_bridging', sys.modules)
+
+    def test_alias_leaves_an_existing_module_alone(self):
+        sentinel = types.ModuleType('gap_bridging')
+        sys.modules['gap_bridging'] = sentinel
+        try:
+            with scorer.legacy_module_names():
+                self.assertIs(sys.modules['gap_bridging'], sentinel)
+            self.assertIs(sys.modules['gap_bridging'], sentinel)
+        finally:
+            del sys.modules['gap_bridging']
+        self.assertNotIn('gap_bridging.scorer', sys.modules)
+
+
 class LazyImportTests(unittest.TestCase):
 
     def test_import_does_not_load_sklearn(self):
-        code = ("import sys; sys.path.insert(0, 'scripts'); import gap_bridging.scorer; "
-                "import gap_bridging.train; "
+        code = ("import sys; import fiddler_crab.bridging.scorer; "
+                "import fiddler_crab.bridging.train; "
                 "assert 'sklearn' not in sys.modules and 'joblib' not in sys.modules")
         result = subprocess.run([sys.executable, '-c', code], cwd=ROOT, capture_output=True,
                                 text=True)

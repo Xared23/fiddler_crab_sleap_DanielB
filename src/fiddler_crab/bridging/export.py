@@ -10,7 +10,7 @@ and clipped to stay inside the image. These rows are fine-tuning candidates,
 not labels: they are interpolations between real detections and have not been
 reviewed by a person.
 
-``main(argv)`` is the ``bridge_gaps.py export`` subcommand::
+``main(argv)`` is the ``crab bridge export`` subcommand::
 
     export --bridged DIR --out DIR [--frame-offset N] [--max-gap-frames N]
            [--crop-size N] [--confidences high medium] [--force]
@@ -40,9 +40,9 @@ import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
 # ----- local modules -----
-from gap_bridging import tables
-from gap_bridging.types import NODES
-from pipeline_common import atomic_json, fingerprint, sha256
+from fiddler_crab.bridging import tables
+from fiddler_crab.bridging.types import NODES
+from fiddler_crab.io.receipts import atomic_json, fingerprint, sha256
 
 # ============================================================
 # CONSTANTS
@@ -384,9 +384,9 @@ def run(args: argparse.Namespace) -> dict:
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    """``bridge_gaps.py export`` entry point; ``argv`` excludes the subcommand name."""
+    """``crab bridge export`` entry point; ``argv`` excludes the subcommand name."""
     parser = add_arguments(argparse.ArgumentParser(
-        prog='bridge_gaps.py export',
+        prog='crab bridge export',
         description='Export interpolated frames as weak labels (fine-tuning candidates, '
                     'not labels).'))
     args = parser.parse_args(sys.argv[1:] if argv is None else list(argv))

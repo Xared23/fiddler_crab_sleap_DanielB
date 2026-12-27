@@ -3,21 +3,21 @@
 """
 Pipeline-level threshold of the learned link scorer (v006).
 
-The pair-level threshold (:func:`gap_bridging.train.choose_threshold`, the
+The pair-level threshold (:func:`fiddler_crab.bridging.train.choose_threshold`, the
 smallest out-of-fold probability with pair precision 1) ignores what the
 linker does after scoring: the one-to-one assignment and the margin veto
 remove most of the negative pairs that score high, so it lands near 0.99.
 This module chooses the threshold where the promotion rule is evaluated:
 after assignment, per planted gap, on the TRAIN-fold plants of hold-out runs.
 
-A hold-out run (``holdout_<h>/`` of ``bridge_gaps.py sweep --holdout``) is
+A hold-out run (``holdout_<h>/`` of ``crab bridge sweep --holdout``) is
 loaded once (:func:`load_scene`: its own config, the endpoints of its planted
 observation table, its train-fold truth rows). For each candidate threshold
 ``t`` (:func:`candidate_thresholds`, the OOF probabilities of the training
 pairs), :func:`curve_point` links the scene with ``cost_model: learned``,
 ``learned_min_probability = learned_unmatched_probability = t``
 (:func:`scene_config`; every other parameter is the run's) and scores the
-links against the train-fold truth (:func:`gap_bridging.holdout.score_links`).
+links against the train-fold truth (:func:`fiddler_crab.bridging.holdout.score_links`).
 :func:`pipeline_curve` collects the per-run rows, :func:`pool_curve` sums
 them over runs, and :func:`choose_pipeline_threshold` returns the smallest
 candidate from which every larger candidate also has no false link and at
@@ -50,8 +50,8 @@ import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
 # ----- local modules -----
-from gap_bridging import config, geometry, holdout, labels, pipeline
-from gap_bridging.config import BridgeConfig
+from fiddler_crab.bridging import config, geometry, holdout, labels, pipeline
+from fiddler_crab.bridging.config import BridgeConfig
 
 # ============================================================
 # CONSTANTS
@@ -134,9 +134,9 @@ class HoldoutScene:
     """One hold-out run, ready to be linked at any threshold.
 
     ``cfg`` is the run's own config (``scorer_path`` forced to None);
-    ``endpoints`` are :func:`gap_bridging.geometry.endpoints` of its planted
+    ``endpoints`` are :func:`fiddler_crab.bridging.geometry.endpoints` of its planted
     observation table; ``truth_train`` its train-fold truth rows (the
-    :data:`gap_bridging.holdout.TRUTH_SCHEMA` columns it has); ``n_truth``
+    :data:`fiddler_crab.bridging.holdout.TRUTH_SCHEMA` columns it has); ``n_truth``
     the number of all its truth rows.
     """
     run_dir: Path
@@ -183,13 +183,13 @@ def load_scene(run_dir: Path, salt: str = labels.DEFAULT_SALT,
         Hold-out run directory (``holdout_<h>.json``,
         ``planted_observations.parquet``, ``holdout_truth.parquet``).
     salt, test_fraction
-        Fold assignment (:func:`gap_bridging.labels.truth_folds`).
+        Fold assignment (:func:`fiddler_crab.bridging.labels.truth_folds`).
 
     Returns
     -------
     HoldoutScene
         Endpoints computed with the run's config, exactly as
-        :func:`gap_bridging.pipeline.run` computed them for the run.
+        :func:`fiddler_crab.bridging.pipeline.run` computed them for the run.
 
     Raises
     ------
@@ -242,7 +242,7 @@ def curve_point(scene: HoldoutScene, scorer: Any, threshold: float) -> List[dict
     ----------
     scene : HoldoutScene
         Output of :func:`load_scene`.
-    scorer : gap_bridging.scorer.Scorer
+    scorer : fiddler_crab.bridging.scorer.Scorer
         The learned scorer (``feature_names``, ``cost``).
     threshold : float
         ``learned_min_probability`` and ``learned_unmatched_probability``,
@@ -281,7 +281,7 @@ def crossfit_scenes(scene: HoldoutScene, fold_of_original: Dict[str, int], n_fol
         Output of :func:`load_scene`.
     fold_of_original : dict
         ``original_id -> fold index`` of the training cross-validation
-        (:func:`gap_bridging.train.fit_fold_models`): the fold whose model did
+        (:func:`fiddler_crab.bridging.train.fit_fold_models`): the fold whose model did
         NOT see the original's pairs. An original absent from the mapping
         contributed no labelled pair, so no fold model saw it; it goes to
         fold 0.
@@ -322,7 +322,7 @@ def pipeline_curve(scenes: Sequence[HoldoutScene], scorer: Any, thresholds: Sequ
     ----------
     scenes : sequence of HoldoutScene
         Hold-out runs, in output order.
-    scorer : gap_bridging.scorer.Scorer or sequence of them
+    scorer : fiddler_crab.bridging.scorer.Scorer or sequence of them
         The learned scorer, or one scorer per scene (cross-fitting:
         :func:`crossfit_scenes` scenes paired with their fold models).
     thresholds : sequence of float
@@ -522,7 +522,7 @@ def summary(pooled: pa.Table, chosen: float, through_gap: int,
     through_gap : int
         The rule's gap.
     pair_threshold : float, optional
-        The pair-level threshold (:func:`gap_bridging.train.choose_threshold`)
+        The pair-level threshold (:func:`fiddler_crab.bridging.train.choose_threshold`)
         for comparison.
 
     Returns

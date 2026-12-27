@@ -4,7 +4,6 @@ from __future__ import annotations
 import json
 import math
 from pathlib import Path
-import sys
 import tempfile
 import unittest
 from unittest import mock
@@ -15,15 +14,13 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
-from gap_bridging import chains, geometry, recover, tables  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.types import Bridge, Endpoint, LinkDecision  # noqa: E402
-from gap_bridging_fixtures import make_observations, straight_crab  # noqa: E402
-from pipeline_common import sha256  # noqa: E402
+from fiddler_crab.bridging import chains, geometry, recover, tables
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import Bridge, Endpoint, LinkDecision
+from gap_bridging_fixtures import make_observations, straight_crab
+from fiddler_crab.io.receipts import sha256
 
 DEMO = ROOT / 'demo/crab_cam2_2_middle_300/observations.parquet'
 CFG = BridgeConfig()

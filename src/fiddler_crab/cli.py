@@ -7,9 +7,11 @@ Subcommands so far::
 
     crab verify            # check pinned files against legacy/PINS.json
     crab verify --update   # rewrite the lockfile after adding receipts on purpose
+    crab bridge run ...    # score-based gap bridging (run, fit, sweep, pool,
+                           # export, train, compare, audit); `crab bridge -h`
 
-Stage subcommands (predict, tracklets, bridge, vlm, analyze, run) are added
-as their code moves into the package; see docs/ARCHITECTURE.md.
+Stage subcommands (predict, tracklets, vlm, analyze, run) are added as their
+code moves into the package; see docs/ARCHITECTURE.md.
 
 Sam Dawley
 12/2026
@@ -21,6 +23,7 @@ Sam Dawley
 
 # ----- standard library -----
 import argparse
+import importlib
 import sys
 from pathlib import Path
 from typing import Callable, Dict, List, Optional
@@ -70,6 +73,18 @@ def cmd_verify(args: argparse.Namespace) -> int:
 
 
 COMMANDS: Dict[str, Callable[[argparse.Namespace], int]] = {"verify": cmd_verify}
+# Commands with their own parser: every argument after the name goes to the
+# module's ``main(argv)``. Imported on use, so `crab verify` needs no numerics.
+PASSTHROUGH: Dict[str, str] = {"bridge": "fiddler_crab.bridging.cli"}
+
+
+def run_passthrough(name: str, argv: List[str]) -> int:
+    """Hand ``argv`` to the ``main`` of the module registered for ``name``."""
+    assert name in PASSTHROUGH, name
+    module = importlib.import_module(PASSTHROUGH[name])
+    status = module.main(argv)
+    assert isinstance(status, int), f"{PASSTHROUGH[name]}.main returned {status!r}"
+    return status
 
 # ============================================================
 # PARSER
@@ -87,12 +102,19 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--root", type=Path, default=Path.cwd())
     p.add_argument("--update", action="store_true", help="rewrite legacy/PINS.json from the receipts on disk")
 
-    assert set(sub.choices) == set(COMMANDS), "parser and command table disagree"
+    # ----- passthrough (parsed by the command's own module) -----
+    p = sub.add_parser("bridge", add_help=False, help="gap bridging; `crab bridge -h` for its subcommands")
+    p.add_argument("args", nargs=argparse.REMAINDER)
+
+    assert set(sub.choices) == set(COMMANDS) | set(PASSTHROUGH), "parser and command table disagree"
     return parser
 
 
 def main(argv: Optional[List[str]] = None) -> int:
     """Entry point for the ``crab`` console script."""
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if argv and argv[0] in PASSTHROUGH:
+        return run_passthrough(argv[0], argv[1:])
     args = build_parser().parse_args(argv)
     assert args.command in COMMANDS, args.command
     return COMMANDS[args.command](args)

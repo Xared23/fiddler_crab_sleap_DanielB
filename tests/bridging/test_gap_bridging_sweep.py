@@ -7,7 +7,6 @@ import io
 import json
 import math
 from pathlib import Path
-import sys
 import tempfile
 import unittest
 
@@ -16,14 +15,12 @@ import numpy as np
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
-import bridge_gaps  # noqa: E402
-from gap_bridging import figures, fit, holdout, pipeline  # noqa: E402
-from gap_bridging.config import BridgeConfig, load_config  # noqa: E402
-from gap_bridging_fixtures import make_observations, straight_crab  # noqa: E402
+from fiddler_crab.bridging import cli as bridge_gaps
+from fiddler_crab.bridging import figures, fit, holdout, pipeline
+from fiddler_crab.bridging.config import BridgeConfig, load_config
+from gap_bridging_fixtures import make_observations, straight_crab
 
 DEMO_DIR = ROOT / 'demo/crab_cam2_2_middle_300'
 DEMO = DEMO_DIR / 'observations.parquet'
@@ -344,11 +341,11 @@ class TrainCompareCliTests(unittest.TestCase):
                 self.assertTrue(nonempty(out / f'holdout_{horizon}' / 'bridged' / 'pair_features.parquet'))
 
     def test_train_writes_model_manifest_and_overlay(self):
-        from gap_bridging import scorer as scorer_mod
+        from fiddler_crab.bridging import scorer as scorer_mod
         self.assertEqual(self.train_code, 0)
         self.assertTrue(nonempty(self.model))
         manifest = json.loads(scorer_mod.manifest_path(self.model).read_text())
-        self.assertEqual(tuple(manifest['feature_names']), tuple(__import__('gap_bridging.features', fromlist=['x']).FEATURE_NAMES))
+        self.assertEqual(tuple(manifest['feature_names']), tuple(__import__('fiddler_crab.bridging.features', fromlist=['x']).FEATURE_NAMES))
         cfg = load_config(self.overlay)
         self.assertEqual(cfg.cost_model, 'learned')
         self.assertEqual(Path(cfg.scorer_path), self.model.resolve())
@@ -400,7 +397,7 @@ class TrainCompareCliTests(unittest.TestCase):
         holdout_<curve-horizon> run through the real linker, writes the curve beside the
         model, records the pair-level value and ties the overlay's dummy probability."""
         import csv
-        from gap_bridging import scorer as scorer_mod, threshold as threshold_mod
+        from fiddler_crab.bridging import scorer as scorer_mod, threshold as threshold_mod
         tmp = Path(self._tmp.name)
         model = tmp / 'models' / 'pipeline.joblib'
         overlay = tmp / 'models' / 'pipeline.yaml'

@@ -8,7 +8,7 @@ links detections across at most 10 missed frames, or up to 300 frames at a
 labelled burrow. This post-processing step reads a pilot output folder
 (``tracks.csv``, ``track_points.csv.gz``) and joins a track's last real
 detection to another track's first real detection 11-30 frames later. It
-borrows from ``scripts/gap_bridging`` (male tracklets) only the pieces that
+borrows from ``fiddler_crab.bridging`` (male tracklets) only the pieces that
 measured well on females (docs/handoff_v008/GAP_BRIDGING_VS_PILOT.md):
 
 - a sqrt gate ``r(dt) = max(r_min, safety * (r0 + k * sqrt(dt)))``, refitted

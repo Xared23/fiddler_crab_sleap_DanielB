@@ -15,18 +15,16 @@ Sam
 # ----- standard library -----
 import math
 from pathlib import Path
-import sys
 import tempfile
 import unittest
 
 # ----- numerics -----
 from hypothesis import given, settings, strategies as st
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging.config import BridgeConfig, load_config  # noqa: E402
+from fiddler_crab.bridging.config import BridgeConfig, load_config
 
 # ============================================================
 # CONSTANTS

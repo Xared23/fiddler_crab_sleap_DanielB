@@ -16,7 +16,6 @@ import csv
 import json
 import math
 from pathlib import Path
-import sys
 import tempfile
 from typing import Dict, List, Tuple
 import unittest
@@ -29,14 +28,12 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import geometry, holdout, tables  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging_fixtures import (DEFAULT_OFFSETS, Crab, make_observations,  # noqa: E402
+from fiddler_crab.bridging import geometry, holdout, tables
+from fiddler_crab.bridging.config import BridgeConfig
+from gap_bridging_fixtures import (DEFAULT_OFFSETS, Crab, make_observations,
                                    straight_crab)
 
 # ============================================================
@@ -616,7 +613,7 @@ class DecoyVetoExampleTests(unittest.TestCase):
             path = write(planted, Path(tmp))
             for cues in (True, False):
                 out = Path(tmp) / f'cues_{cues}'
-                from gap_bridging import pipeline
+                from fiddler_crab.bridging import pipeline
                 pipeline.run(path, out, BridgeConfig(max_gap=5, appearance_cues=cues))
                 links = pq.read_table(out / 'links.parquet')
                 outcome[cues] = score_dict(holdout.score_links(links, truth))[2]
@@ -852,7 +849,7 @@ class HoldoutFeatureExportTests(unittest.TestCase):
     """``run_holdout(export_features=True)`` writes the training features and keeps the config."""
 
     def test_export_features(self):
-        from gap_bridging import features, labels
+        from fiddler_crab.bridging import features, labels
         crabs = [straight_crab(c, 0, N_FRAMES, (200.0 + 500.0 * c, 300.0 + 400.0 * (c % 2)),
                                (0.5, 0.2)) for c in range(1, 9)]
         table = make_observations(crabs)
@@ -883,7 +880,7 @@ class HoldoutFeatureExportTests(unittest.TestCase):
     def test_regression_linear_export_is_skipped(self):
         # features.pair_feature_table is sqrt-only: under the linear model the export
         # request is ignored instead of failing after the linking.
-        from gap_bridging import features
+        from fiddler_crab.bridging import features
         crabs = [straight_crab(c, 0, N_FRAMES, (200.0 + 500.0 * c, 300.0 + 400.0 * (c % 2)),
                                (0.5, 0.2)) for c in range(1, 5)]
         with tempfile.TemporaryDirectory() as tmp:
@@ -1527,7 +1524,7 @@ class DemoProfileTests(unittest.TestCase):
             self.assertAlmostEqual(counts[category] / n_plants, prob, delta=0.06, msg=category)
 
     def test_natural_link_mix(self):
-        from gap_bridging import pipeline
+        from fiddler_crab.bridging import pipeline
         with tempfile.TemporaryDirectory() as tmp:
             pipeline.run(DEMO, Path(tmp), BridgeConfig(max_gap=30))
             links = pq.read_table(Path(tmp) / 'links.parquet')
@@ -1540,7 +1537,7 @@ class DemoProfileTests(unittest.TestCase):
             self.assertAlmostEqual(got, want, delta=0.05)
 
     def test_run_holdout_short_with_features(self):
-        from gap_bridging import features
+        from fiddler_crab.bridging import features
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / 'out'
             summary = holdout.run_holdout(DEMO, out, BridgeConfig(max_gap=30), (1, 5, 30),

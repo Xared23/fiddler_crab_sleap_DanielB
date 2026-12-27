@@ -4,7 +4,7 @@
 Per-pair feature export for the learned link scorer (v004).
 
 One row per enumerated candidate pair, in the enumeration order of
-:func:`gap_bridging.candidates.link_tracklets` (ENDs sorted by (frame,
+:func:`fiddler_crab.bridging.candidates.link_tracklets` (ENDs sorted by (frame,
 tracklet_id), then STARTs likewise), with the same R_max prefilter. The
 features are the quantities the hand cost is built from, kept separate and
 unweighted, plus tracklet-level context (lengths, cue sample sizes, rival
@@ -75,9 +75,9 @@ import numpy as np
 import pyarrow as pa
 
 # ----- local modules -----
-from gap_bridging import candidates, geometry
-from gap_bridging.config import BridgeConfig
-from gap_bridging.types import Endpoint
+from fiddler_crab.bridging import candidates, geometry
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import Endpoint
 
 # ============================================================
 # CONSTANTS

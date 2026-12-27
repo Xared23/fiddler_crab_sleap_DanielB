@@ -41,7 +41,7 @@ from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.ticker import NullLocator, ScalarFormatter  # noqa: E402
 
 # ----- local modules -----
-from gap_bridging.config import BridgeConfig  # noqa: E402
+from fiddler_crab.bridging.config import BridgeConfig  # noqa: E402
 
 # ============================================================
 # STYLE
@@ -130,7 +130,7 @@ def fig_start_curve(bridged_dirs: list[Path], out: Path) -> list[Path]:
     """Cumulative identity starts over the clip, one colour per horizon.
 
     A start is a trajectory whose ``start_frame`` lies after its video's
-    first frame (as in :func:`gap_bridging.identity.identity_starts`). Solid
+    first frame (as in :func:`fiddler_crab.bridging.identity.identity_starts`). Solid
     lines count every trajectory, dashed lines identities only
     (``trajectory_status == 'identity'``); the dotted grey line counts the
     starts of the input tracklets (no bridging). Frames are counted from each
@@ -231,9 +231,9 @@ def fig_radius_fit(quantiles: pa.Table, fit: dict, cfg: BridgeConfig, out: Path)
     Parameters
     ----------
     quantiles : pa.Table
-        :func:`gap_bridging.fit.displacement_quantiles` output.
+        :func:`fiddler_crab.bridging.fit.displacement_quantiles` output.
     fit : dict
-        :func:`gap_bridging.fit.fit_radius` output.
+        :func:`fiddler_crab.bridging.fit.fit_radius` output.
     cfg : BridgeConfig
         Supplies the configured sqrt radius (``radius_*``, safety and floor
         applied, regardless of ``gate_model``) and the legacy

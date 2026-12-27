@@ -34,8 +34,8 @@ import pyarrow as pa
 import pyarrow.compute as pc
 
 # ----- local modules -----
-from gap_bridging.config import BridgeConfig
-from gap_bridging.types import NODES, SHELL, SHOULDER, Bridge, Endpoint
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import NODES, SHELL, SHOULDER, Bridge, Endpoint
 
 # ============================================================
 # CONSTANTS

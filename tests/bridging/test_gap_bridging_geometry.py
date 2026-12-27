@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Tests for scripts/gap_bridging/geometry.py (WP-A): endpoints, Hermite and
+Tests for fiddler_crab.bridging.geometry.py (WP-A): endpoints, Hermite and
 angle interpolation, rigid node placement, bridge filling and synthetic rows.
 
 Sam
@@ -15,7 +15,6 @@ Sam
 # ----- standard library -----
 import math
 from pathlib import Path
-import sys
 import unittest
 
 # ----- numerics -----
@@ -26,15 +25,13 @@ import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.geometry import (damped_tangents, endpoints, fill_bridge,  # noqa: E402
-                                   fill_confidence, hermite, interp_angle, place_nodes,
-                                   synthetic_rows)
-from gap_bridging.types import Endpoint  # noqa: E402
-from gap_bridging_fixtures import (DEFAULT_OFFSETS, FPS, NODES, SCHEMA, make_observations,  # noqa: E402
+ROOT = Path(__file__).resolve().parents[2]
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.geometry import (damped_tangents, endpoints, fill_bridge,
+                                            fill_confidence, hermite, interp_angle, place_nodes,
+                                            synthetic_rows)
+from fiddler_crab.bridging.types import Endpoint
+from gap_bridging_fixtures import (DEFAULT_OFFSETS, FPS, NODES, SCHEMA, make_observations,
                                    node_positions, straight_crab, turning_crab)
 
 # ============================================================

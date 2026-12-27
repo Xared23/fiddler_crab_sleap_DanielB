@@ -18,8 +18,8 @@ import numpy as np
 import pyarrow as pa
 import pyarrow.compute as pc
 
-from gap_bridging.config import BridgeConfig
-from gap_bridging.types import Bridge
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import Bridge
 
 RecoveryKey = tuple[str, int, str]   # (video_id, frame, trajectory_id)
 Candidate = tuple[str, float, float]  # (detection_id, body_x, body_y)

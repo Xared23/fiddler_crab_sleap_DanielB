@@ -3,7 +3,7 @@
 """
 Labels and train/test folds for the learned link scorer (v004).
 
-Labels come from the frame-deletion hold-out (:mod:`gap_bridging.holdout`):
+Labels come from the frame-deletion hold-out (:mod:`fiddler_crab.bridging.holdout`):
 a candidate pair is a positive when it rejoins the two halves of a planted
 gap, a negative when it touches a planted half but is not that half's true
 partner, and unlabelled otherwise. Folds are a deterministic function of the
@@ -54,7 +54,7 @@ import numpy as np
 import pyarrow as pa
 
 # ----- local modules -----
-from gap_bridging.features import FEATURE_NAMES, PAIR_FEATURES_SCHEMA, feature_matrix
+from fiddler_crab.bridging.features import FEATURE_NAMES, PAIR_FEATURES_SCHEMA, feature_matrix
 
 # ============================================================
 # CONSTANTS
@@ -147,7 +147,7 @@ def truth_folds(truth: pa.Table, salt: str = DEFAULT_SALT,
     Parameters
     ----------
     truth : pa.Table
-        Truth table of :func:`gap_bridging.holdout.plant_gaps` (a table
+        Truth table of :func:`fiddler_crab.bridging.holdout.plant_gaps` (a table
         without ``role`` is all plants).
     salt, test_fraction
         As :func:`fold_of`.
@@ -239,9 +239,9 @@ def label_pairs(features: pa.Table, truth: pa.Table, salt: str = DEFAULT_SALT,
     ----------
     features : pa.Table
         :data:`PAIR_FEATURES_SCHEMA` rows of the planted observations
-        (:func:`gap_bridging.features.pair_feature_table`).
+        (:func:`fiddler_crab.bridging.features.pair_feature_table`).
     truth : pa.Table
-        The matching :func:`gap_bridging.holdout.plant_gaps` truth table.
+        The matching :func:`fiddler_crab.bridging.holdout.plant_gaps` truth table.
     salt, test_fraction
         As :func:`fold_of`.
 
@@ -354,7 +354,7 @@ def dedupe_pairs(tables: Sequence[pa.Table], horizons: Sequence[int]) -> pa.Tabl
     ValueError
         On mismatched lengths, repeated horizons, differing schemas, a pair
         repeated within one table, or a recurring pair whose
-        :data:`~gap_bridging.features.FEATURE_NAMES` values differ (NaN equal
+        :data:`~fiddler_crab.bridging.features.FEATURE_NAMES` values differ (NaN equal
         to NaN) between horizons.
     """
     if len(tables) != len(horizons) or not tables:

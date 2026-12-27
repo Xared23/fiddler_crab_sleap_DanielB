@@ -38,10 +38,10 @@ import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
 # ----- local modules -----
-from gap_bridging import candidates, chains, features, geometry, identity, recover, tables, tails
-from gap_bridging.config import BridgeConfig
-from gap_bridging.types import DECISIONS, Bridge, Endpoint
-from pipeline_common import sha256
+from fiddler_crab.bridging import candidates, chains, features, geometry, identity, recover, tables, tails
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import DECISIONS, Bridge, Endpoint
+from fiddler_crab.io.receipts import sha256
 
 # ============================================================
 # CONSTANTS
@@ -56,7 +56,7 @@ VERSIONED_PACKAGES = ('numpy', 'scipy', 'pyarrow', 'scikit-learn')
 
 def _progress(stage: str, started: float, detail: str) -> None:
     """Print one progress line (flushed so Slurm logs stay current)."""
-    print(f"[bridge_gaps] {time.monotonic() - started:7.1f}s {stage}: {detail}", flush=True)
+    print(f"[crab bridge] {time.monotonic() - started:7.1f}s {stage}: {detail}", flush=True)
 
 
 def input_files(observations_path: Path) -> list[Path]:
@@ -383,7 +383,7 @@ def run(observations_path: Path, out_dir: Path, cfg: BridgeConfig, force: bool =
         raise FileExistsError(f"outputs already exist in {out_dir}: {existing}; use --force")
     scorer = None
     if cfg.cost_model == 'learned':
-        from gap_bridging import scorer as scorer_mod
+        from fiddler_crab.bridging import scorer as scorer_mod
         scorer = scorer_mod.resolve_scorer(cfg)
 
     files = input_files(observations_path)

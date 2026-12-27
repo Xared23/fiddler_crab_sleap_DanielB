@@ -37,13 +37,12 @@ import pyarrow.compute as pc
 import pyarrow.parquet as pq
 import yaml
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import features, holdout, labels, scorer, tables, train  # noqa: E402
-from gap_bridging.config import BridgeConfig, load_config  # noqa: E402
-from pipeline_common import sha256  # noqa: E402
+from fiddler_crab.bridging import features, holdout, labels, scorer, tables, train
+from fiddler_crab.bridging.config import BridgeConfig, load_config
+from fiddler_crab.io.receipts import sha256
 
 # ============================================================
 # CONSTANTS
@@ -470,7 +469,7 @@ class DataTests(Patched):
         with self.assertRaises(FileNotFoundError) as ctx:
             train.collect_training_rows([sweep], 'salt', 0.4)
         self.assertIn(features.PAIR_FEATURES_NAME, str(ctx.exception))
-        self.assertIn('bridge_gaps.py sweep', str(ctx.exception))
+        self.assertIn('crab bridge sweep', str(ctx.exception))
         with self.assertRaises(FileNotFoundError):
             train.collect_training_rows([self.tmp / 'empty'], 'salt', 0.4)
 
@@ -619,7 +618,7 @@ class TrainCommandTests(Patched):
         self.assertEqual({r['fold'] for r in rows}, {'test'})
         self.assertEqual(sorted(int(r['gap_frames']) for r in rows), sorted(PLANT_GAPS))
         text = overlay.read_text()
-        self.assertTrue(text.startswith('# Written by `bridge_gaps.py train`'))
+        self.assertTrue(text.startswith('# Written by `crab bridge train`'))
         self.assertNotIn('old comment', text)
         cfg = load_config(overlay)
         self.assertEqual(cfg.cost_model, 'learned')
@@ -638,7 +637,7 @@ class TrainCommandTests(Patched):
 
     def _fake_threshold_module(self, chosen: float = 0.3, candidates=(0.1, 0.3, 0.9)):
         """Patch every ``gap_bridging.threshold`` function ``train_command`` uses; records calls."""
-        from gap_bridging import threshold as threshold_mod
+        from fiddler_crab.bridging import threshold as threshold_mod
         calls: Dict[str, list] = {k: [] for k in ('load_scene', 'candidate_thresholds',
                                                   'pipeline_curve', 'choose', 'summary',
                                                   'write_curve', 'crossfit')}
@@ -784,7 +783,7 @@ class TrainCommandTests(Patched):
     def test_pair_oof_rule_unchanged_by_v006(self):
         """Golden: the default rule writes the same overlay keys as before v006 and records
         pair_threshold == threshold, no summary, and never touches the threshold module."""
-        from gap_bridging import threshold as threshold_mod
+        from fiddler_crab.bridging import threshold as threshold_mod
         out = self.tmp / 'models' / 'g.joblib'
         overlay = self.tmp / 'cfg' / 'g.yaml'
         with mock.patch.object(threshold_mod, 'load_scene',

@@ -120,6 +120,23 @@ warn_unused_ignores = true
 warn_redundant_casts = true
 ignore_missing_imports = true
 
+# Moved in phase 3a from scripts/gap_bridging without edits beyond imports; they
+# carry type errors from before the package existed (mostly pandas-stubs
+# arithmetic in audit.py and Optional arguments in holdout.py). Remove a module
+# from this list when it is cleaned; new modules are never added.
+[[tool.mypy.overrides]]
+module = [
+    "fiddler_crab.bridging.audit",
+    "fiddler_crab.bridging.candidates",
+    "fiddler_crab.bridging.cli",
+    "fiddler_crab.bridging.compare",
+    "fiddler_crab.bridging.figures",
+    "fiddler_crab.bridging.holdout",
+    "fiddler_crab.bridging.labels",
+    "fiddler_crab.bridging.train",
+]
+ignore_errors = true
+
 # ============================================================
 # TESTS
 # ============================================================
@@ -137,6 +154,11 @@ markers = [
 [tool.coverage.run]
 source = ["fiddler_crab"]
 branch = true
+
+# Floor = coverage measured when it was set (94 %, phase 3a, CI test-job selection)
+# minus 2 points; raise it as coverage grows, never lower it to pass a PR.
+[tool.coverage.report]
+fail_under = 92
 
 # ============================================================
 # HYGIENE (tools/check_hygiene.py, run in CI)

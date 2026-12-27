@@ -48,17 +48,16 @@ import time
 from typing import Sequence
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 # ----- numerics -----
-import numpy as np  # noqa: E402
-import pyarrow as pa  # noqa: E402
-import pyarrow.compute as pc  # noqa: E402
-import pyarrow.parquet as pq  # noqa: E402
+import numpy as np
+import pyarrow as pa
+import pyarrow.compute as pc
+import pyarrow.parquet as pq
 
 # ----- local modules -----
-from gap_bridging import geometry, holdout, pipeline  # noqa: E402
-from gap_bridging.config import BridgeConfig, load_config  # noqa: E402
+from fiddler_crab.bridging import geometry, holdout, pipeline
+from fiddler_crab.bridging.config import BridgeConfig, load_config
 
 # ============================================================
 # CONSTANTS

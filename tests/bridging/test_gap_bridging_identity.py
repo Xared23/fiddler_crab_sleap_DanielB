@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 from pathlib import Path
-import sys
 import tempfile
 import unittest
 
@@ -10,12 +9,11 @@ from hypothesis import given, settings, strategies as st
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
+ROOT = Path(__file__).resolve().parents[2]
 
-from gap_bridging import identity, pipeline, tables  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from pipeline_common import sha256  # noqa: E402
+from fiddler_crab.bridging import identity, pipeline, tables
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.io.receipts import sha256
 
 DEMO = ROOT / 'demo/crab_cam2_2_middle_300/observations.parquet'
 CFG = BridgeConfig()

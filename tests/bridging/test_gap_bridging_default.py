@@ -31,14 +31,12 @@ import yaml
 import pytest
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
-import bridge_gaps  # noqa: E402
-from gap_bridging import scorer  # noqa: E402
-from gap_bridging.config import BridgeConfig, load_config  # noqa: E402
-from test_gap_bridging_pipeline import interpolated_digest, links_digest  # noqa: E402
+from fiddler_crab.bridging import cli as bridge_gaps
+from fiddler_crab.bridging import scorer
+from fiddler_crab.bridging.config import BridgeConfig, load_config
+from test_gap_bridging_pipeline import interpolated_digest, links_digest
 
 # Golden outputs: run as their own CI job (pytest -m golden).
 pytestmark = pytest.mark.golden
@@ -109,12 +107,12 @@ class DefaultConfigTests(unittest.TestCase):
 
 @unittest.skipUnless(DEMO.is_file(), 'demo clip not available')
 class DefaultDemoGoldenTests(unittest.TestCase):
-    """`bridge_gaps.py run` without --config on the 300-frame demo (about 4 s)."""
+    """`crab bridge run` without --config on the 300-frame demo (about 4 s)."""
 
     def test_default_demo_golden(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / 'run'
-            done = subprocess.run([sys.executable, str(ROOT / 'scripts/bridge_gaps.py'),
+            done = subprocess.run([sys.executable, '-m', 'fiddler_crab', 'bridge',
                                    '--observations', str(DEMO), '--out', str(out)],
                                   capture_output=True, text=True, check=False)
             self.assertEqual(done.returncode, 0, done.stderr[-2000:])

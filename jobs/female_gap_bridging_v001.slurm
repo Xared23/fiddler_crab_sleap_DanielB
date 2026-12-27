@@ -1,5 +1,5 @@
 #!/bin/bash
-# Gap bridging (scripts/bridge_gaps.py, built for males) on female pilot tracklets, v001.
+# Gap bridging (`crab bridge`, built for males) on female pilot tracklets, v001.
 # Window: frames 20400-22400 of Crab_Cam_2_2 and Crab_Cam_2_3 (2,000 frames, the size of the
 # male W2000 demo); tracklets = unbroken runs of real detections in pilot tracks
 # (scripts/female_gap_obs.py). Hold-out settings = male W2000 (34 plants, 17 decoys,
@@ -28,9 +28,10 @@ set -euo pipefail
 STAGE=${1:?usage: sbatch [opts] jobs/female_gap_bridging_v001.slurm <stage>}
 ROOT=${SLURM_SUBMIT_DIR:?submit from the repository root}
 cd "$ROOT"
-[ -x .venv/bin/python ] && [ -f scripts/bridge_gaps.py ] || { echo "not the repository root: $ROOT" >&2; exit 2; }
+[ -x .venv/bin/python ] && [ -x .venv/bin/crab ] || { echo "not the repository root: $ROOT" >&2; exit 2; }
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1
 PY=.venv/bin/python
+CRAB=.venv/bin/crab
 R=logs/female_gap_bridging_v001
 CAMS=(Crab_Cam_2_2 Crab_Cam_2_3)
 F0=20400; F1=22400
@@ -53,7 +54,7 @@ cfg() {  # cfg <cam> <variant>: config path for a variant
 sweep() {  # sweep <cam> <variant> <seed>
     local OUT=$R/sweeps/$1/$2/seed_$3
     mkdir -p "$(dirname "$OUT")"
-    $PY scripts/bridge_gaps.py sweep --observations "$R/input/$1/observations.parquet" \
+    $CRAB bridge sweep --observations "$R/input/$1/observations.parquet" \
         --max-gaps $HORIZONS --holdout --profile short --seed "$3" --no-figures --force \
         --per-gap 34 --decoys 17 --flicker 8 --config "$(cfg "$1" "$2")" --out "$OUT" > "$OUT.log" 2>&1
     echo "swept $1 $2 seed $3"
@@ -72,7 +73,7 @@ prep)
         $PY scripts/female_gap_obs.py --pilot "checks/female_temporal_v008_cam${C#Crab_Cam_}_full" \
             --video "$C" --frames $F0 $F1 --out $R/input/$C 2>&1 | tail -1 || true
         [ -f $R/input/$C/observations.parquet ] || { echo "no input for $C" >&2; exit 1; }
-        $PY scripts/bridge_gaps.py fit --observations $R/input/$C/observations.parquet \
+        $CRAB bridge fit --observations $R/input/$C/observations.parquet \
             --write-yaml $R/configs/$C/gate_fit.yaml > $R/configs/$C/gate_fit.log 2>&1
         K=$(awk '/^radius_k_px:/{print $2}' $R/configs/$C/gate_fit.yaml)
         R0=$(awk '/^radius_r0_px:/{print $2}' $R/configs/$C/gate_fit.yaml)
@@ -86,7 +87,7 @@ train)
     C=${CAMS[$I]}; M=$R/models/$C
     mkdir -p "$M"
     SW=$(for k in 0 1 2 3 4; do printf "%s " $R/sweeps/$C/hand_female/seed_$k; done)
-    $PY scripts/bridge_gaps.py train --sweeps $SW --features "$FEMALE_FEATURES" --threshold-rule pair_oof \
+    $CRAB bridge train --sweeps $SW --features "$FEMALE_FEATURES" --threshold-rule pair_oof \
         --allow-degenerate-threshold --out "$M/link_scorer_s1f_pair.joblib" --force > "$M/train_s1f.log" 2>&1
     K=$(awk '/^radius_k_px:/{print $2}' $R/configs/$C/gate_fit.yaml)
     R0=$(awk '/^radius_r0_px:/{print $2}' $R/configs/$C/gate_fit.yaml)
@@ -104,7 +105,7 @@ finalize)
             RUNS+=(--run "$V" "$R/sweeps/$C/$V/seed_0/max_gap_30")
         done
         for F in test all; do
-            $PY scripts/bridge_gaps.py compare "${VARS[@]}" --fold $F --through-gap 30 \
+            $CRAB bridge compare "${VARS[@]}" --fold $F --through-gap 30 \
                 --out $R/compare/$C/$F --force > $R/compare/${C}_$F.log 2>&1
         done
         $PY scripts/female_gap_bridge_eval.py --tracklets $R/input/$C/tracklets.csv "${RUNS[@]}" \

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from typing import Mapping, Sequence
 
-from gap_bridging.types import Endpoint
+from fiddler_crab.bridging.types import Endpoint
 
 
 # --------------------------------------------------------------------------- #

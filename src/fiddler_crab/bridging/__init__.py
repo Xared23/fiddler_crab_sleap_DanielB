@@ -7,7 +7,7 @@ Inputs are never modified; every linking decision is written to an audit table.
 """
 from __future__ import annotations
 
-from gap_bridging.config import BridgeConfig, load_config
-from gap_bridging.types import NODES, Bridge, Endpoint, LinkDecision
+from fiddler_crab.bridging.config import BridgeConfig, load_config
+from fiddler_crab.bridging.types import NODES, Bridge, Endpoint, LinkDecision
 
 __all__ = ["BridgeConfig", "load_config", "NODES", "Bridge", "Endpoint", "LinkDecision"]

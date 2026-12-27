@@ -15,11 +15,11 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-from gap_bridging.config import BridgeConfig
-from gap_bridging.geometry import fill_confidence
-from gap_bridging.identity import status_column
-from gap_bridging.types import DECISIONS, SOURCES, Bridge, LinkDecision
-from pipeline_common import atomic_json, sha256
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.geometry import fill_confidence
+from fiddler_crab.bridging.identity import status_column
+from fiddler_crab.bridging.types import DECISIONS, SOURCES, Bridge, LinkDecision
+from fiddler_crab.io.receipts import atomic_json, sha256
 
 RecoveryKey = tuple[str, int, str]
 BridgeInfo = tuple[int, str]          # (gap_frames, fill_confidence) of one bridge
@@ -189,15 +189,15 @@ def assemble_observations(obs: pa.Table, trajectory_of_tracklet: dict[str, str],
         :func:`bridge_info_table`); must cover every recovering bridge. None
         leaves ``gap_frames`` and ``fill_confidence`` null on recovered rows.
     tails : mapping, optional
-        Tail recoveries (:func:`gap_bridging.tails.recover_tails`), same key
+        Tail recoveries (:func:`fiddler_crab.bridging.tails.recover_tails`), same key
         and value convention as ``recovered``; their rows get
         ``source='recovered_tail'``. A detection may not be in both mappings.
     tail_bridge_of : mapping, optional
-        ``key -> tail bridge id`` (:func:`gap_bridging.tails.tail_bridge_of`);
+        ``key -> tail bridge id`` (:func:`fiddler_crab.bridging.tails.tail_bridge_of`);
         required with a non-empty ``tails``.
     tail_info : mapping, optional
         ``tail bridge id -> (tail length, fill_confidence)``
-        (:func:`gap_bridging.tails.tail_info`); None leaves the two columns
+        (:func:`fiddler_crab.bridging.tails.tail_info`); None leaves the two columns
         null on tail rows.
 
     Returns
@@ -279,7 +279,7 @@ def append_status(observations: pa.Table, trajectories: pa.Table,
         Output of :func:`trajectory_table` (:data:`TRAJECTORY_BASE_SCHEMA`).
     status : mapping
         ``trajectory_id -> 'identity' | 'spurious'``
-        (:func:`gap_bridging.identity.classify_trajectories`), covering every
+        (:func:`fiddler_crab.bridging.identity.classify_trajectories`), covering every
         trajectory.
 
     Returns

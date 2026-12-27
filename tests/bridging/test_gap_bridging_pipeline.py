@@ -8,7 +8,6 @@ import os
 from dataclasses import replace
 from pathlib import Path
 import subprocess
-import sys
 import tempfile
 import unittest
 from unittest import mock
@@ -19,20 +18,18 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
-from gap_bridging import geometry, identity, pipeline, tables  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.types import DECISIONS, NODES  # noqa: E402
-from gap_bridging_fixtures import (Crab, make_observations, node_positions,  # noqa: E402
+from fiddler_crab.bridging import geometry, identity, pipeline, tables
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import DECISIONS, NODES
+from gap_bridging_fixtures import (Crab, make_observations, node_positions,
                                    straight_crab, tracklet_count)
-from pipeline_common import sha256  # noqa: E402
+from fiddler_crab.io.receipts import sha256
 
 DEMO = ROOT / 'demo/crab_cam2_2_middle_300/observations.parquet'
 PYTHON = ROOT / '.venv/bin/python'
-CLI = ROOT / 'scripts/bridge_gaps.py'
+CLI = ('-m', 'fiddler_crab', 'bridge')       # the `crab bridge` entry point
 CFG = BridgeConfig()
 LINEAR = BridgeConfig(gate_model='linear')
 OUTPUTS = tables.OUTPUT_NAMES
@@ -582,11 +579,11 @@ class MaxGapZeroTests(unittest.TestCase):
 # CLI
 # --------------------------------------------------------------------------- #
 class CliTests(unittest.TestCase):
-    """scripts/bridge_gaps.py as a subprocess."""
+    """``crab bridge`` (``python -m fiddler_crab bridge``) as a subprocess."""
 
     def run_cli(self, *args: str) -> subprocess.CompletedProcess:
         env = {k: v for k, v in os.environ.items() if k != 'PYTHONPATH'}
-        return subprocess.run([str(PYTHON), str(CLI), *args], capture_output=True, text=True,
+        return subprocess.run([str(PYTHON), *CLI, *args], capture_output=True, text=True,
                               cwd=str(ROOT), env=env, timeout=300)
 
     def test_smoke_and_refuse_overwrite(self):
@@ -600,7 +597,7 @@ class CliTests(unittest.TestCase):
             marker = json.loads(first.stdout[first.stdout.index('\n{') + 1:])
             self.assertEqual(marker, json.loads((out / tables.COMPLETE_NAME).read_text()))
             self.assertEqual(marker['counts']['trajectories'], 3)
-            self.assertIn('[bridge_gaps]', first.stdout)
+            self.assertIn('[crab bridge]', first.stdout)
             hashes = {n: sha256(out / n) for n in OUTPUTS}
 
             refused = self.run_cli(*base, '--max-gap', '0')
@@ -798,7 +795,7 @@ class FeatureExportTests(unittest.TestCase):
     """``export_pair_features`` adds ``pair_features.parquet`` without changing the outputs."""
 
     def test_export_matches_links_and_leaves_outputs_unchanged(self):
-        from gap_bridging import features
+        from fiddler_crab.bridging import features
         with tempfile.TemporaryDirectory() as tmp:
             path = write_parquet(scene_table(), Path(tmp))
             plain = pipeline.run(path, Path(tmp) / 'plain', CFG)
@@ -823,7 +820,7 @@ class FeatureExportTests(unittest.TestCase):
                 pipeline.run(path, out, cfg)
 
     def test_regression_force_rerun_without_export_removes_stale_features(self):
-        from gap_bridging import features
+        from fiddler_crab.bridging import features
         with tempfile.TemporaryDirectory() as tmp:
             path = write_parquet(scene_table(), Path(tmp))
             out = Path(tmp) / 'run'

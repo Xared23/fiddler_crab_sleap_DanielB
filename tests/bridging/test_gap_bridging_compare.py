@@ -19,7 +19,6 @@ import json
 import math
 from pathlib import Path
 import shutil
-import sys
 import tempfile
 from typing import Dict, List
 import unittest
@@ -31,15 +30,13 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-import bridge_gaps  # noqa: E402
-from gap_bridging import compare, holdout, labels  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging_fixtures import DEFAULT_OFFSETS, make_observations, straight_crab  # noqa: E402
+from fiddler_crab.bridging import cli as bridge_gaps
+from fiddler_crab.bridging import compare, holdout, labels
+from fiddler_crab.bridging.config import BridgeConfig
+from gap_bridging_fixtures import DEFAULT_OFFSETS, make_observations, straight_crab
 
 # ============================================================
 # CONSTANTS

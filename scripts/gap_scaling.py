@@ -6,7 +6,7 @@ Scale gap bridging from the 300-frame demo to the 2,000-frame demo (v007).
 The study cuts nested frame windows out of the 2,000-frame demo, all centred
 on the 300-frame demo (whose frames are row-identical to the same frames of
 the larger set), runs the hold-out sweeps and ``compare`` of
-``scripts/bridge_gaps.py`` on each window, and collects how three linkers
+``crab bridge`` on each window, and collects how three linkers
 behave as the data grow: the v003 hand cost, the v006 S1 learned scorer at
 its pipeline threshold and the v005 S1 scorer at p >= 0.5, each with the
 committed (frozen) model and with a model retrained on the window's own
@@ -176,9 +176,8 @@ def max_feasible_per_gap(observations: Path, target: int, seeds: Sequence[int],
     """
     if target < 1 or not seeds:
         raise ValueError("target must be positive and seeds non-empty")
-    sys.path.insert(0, str(ROOT / 'scripts'))
-    from gap_bridging import holdout, pipeline
-    from gap_bridging.config import BridgeConfig
+    from fiddler_crab.bridging import holdout, pipeline
+    from fiddler_crab.bridging.config import BridgeConfig
     obs = pipeline.read_observations(pipeline.input_files(Path(observations)))
     for per_gap in range(target, 0, -1):
         plan = planting(per_gap)
@@ -502,7 +501,7 @@ def parse_gnu_time(text: str) -> Dict[str, float]:
 
 def measure_run(observations: Path, config: Optional[Path], label: str, repeats: int,
                 max_gap: int = HORIZON) -> List[Dict]:
-    """Time ``bridge_gaps.py run`` ``repeats`` times under ``/usr/bin/time -v``.
+    """Time ``crab bridge run`` ``repeats`` times under ``/usr/bin/time -v``.
 
     Parameters
     ----------
@@ -529,7 +528,7 @@ def measure_run(observations: Path, config: Optional[Path], label: str, repeats:
     rows = []
     for repeat in range(repeats):
         with tempfile.TemporaryDirectory(prefix='gap_scaling_') as tmp:
-            cmd = ['/usr/bin/time', '-v', sys.executable, str(ROOT / 'scripts/bridge_gaps.py'),
+            cmd = ['/usr/bin/time', '-v', sys.executable, '-m', 'fiddler_crab', 'bridge',
                    'run', '--observations', str(observations), '--out', f"{tmp}/run",
                    '--max-gap', str(max_gap)] + (['--config', str(config)] if config else [])
             done = subprocess.run(cmd, capture_output=True, text=True, check=False)
@@ -646,14 +645,13 @@ def holdout_rows(root: Path, sizes: Sequence[int], horizon: int = HORIZON,
     """Hold-out totals and the promotion rule at a fixed horizon, per window, variant and fold.
 
     ``compare`` checks the rule at the baseline's chosen horizon, which moves
-    between windows; here :func:`gap_bridging.compare.promotion_check` is
+    between windows; here :func:`fiddler_crab.bridging.compare.promotion_check` is
     re-applied to compare's own pooled per-gap rows at ``horizon`` for every
     window, with compare's natural-link floor (horizon 30). Compare's chosen
     horizon and verdict are kept as ``compare_horizon`` / ``compare_ok``.
     Rows are written for ``max_gap`` ``horizon`` and 60.
     """
-    sys.path.insert(0, str(ROOT / 'scripts'))
-    from gap_bridging import compare
+    from fiddler_crab.bridging import compare
     rows = []
     for size in sizes:
         for fold in ('test', 'all'):
@@ -726,10 +724,9 @@ def role_scores(holdout_dir: Path, fold: str, roles: Sequence[str]) -> Dict[int,
     -------
     Dict[int, Dict]
         ``{gap: {'planted', 'recovered', 'false_link', 'missed'}}``; the same
-        rule as :func:`gap_bridging.holdout.score_links` on the kept rows.
+        rule as :func:`fiddler_crab.bridging.holdout.score_links` on the kept rows.
     """
-    sys.path.insert(0, str(ROOT / 'scripts'))
-    from gap_bridging import compare, holdout, labels
+    from fiddler_crab.bridging import compare, holdout, labels
     if fold not in ('test', 'train', 'all') or not roles:
         raise ValueError(f"bad fold {fold!r} or empty roles")
     truth = pq.read_table(Path(holdout_dir) / holdout.TRUTH_NAME)

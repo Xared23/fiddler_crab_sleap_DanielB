@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-import sys
 import tempfile
 import unittest
 
@@ -12,12 +11,11 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
+ROOT = Path(__file__).resolve().parents[2]
 
-from gap_bridging import export, pipeline, tables  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from pipeline_common import sha256  # noqa: E402
+from fiddler_crab.bridging import export, pipeline, tables
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.io.receipts import sha256
 
 DEMO = ROOT / 'demo/crab_cam2_2_middle_300/observations.parquet'
 DEMO_FIRST_FRAME = 14250

@@ -23,7 +23,6 @@ Sam
 
 # ----- standard library -----
 import math
-import sys
 import unittest
 from dataclasses import replace
 from pathlib import Path
@@ -37,13 +36,12 @@ import numpy as np
 from hypothesis import example, given, settings, strategies as st
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DEMO = ROOT / 'demo/crab_cam2_2_middle_300/observations.parquet'
-sys.path.insert(0, str(ROOT / 'scripts'))
-from gap_bridging import candidates, geometry  # noqa: E402
-from gap_bridging.candidates import link_tracklets  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.types import DECISIONS, Endpoint  # noqa: E402
+from fiddler_crab.bridging import candidates, geometry
+from fiddler_crab.bridging.candidates import link_tracklets
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import DECISIONS, Endpoint
 
 # ============================================================
 # HELPERS

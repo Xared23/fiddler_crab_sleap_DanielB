@@ -25,7 +25,6 @@ Sam
 import math
 from dataclasses import replace
 from pathlib import Path
-import sys
 import tempfile
 from typing import Dict, List, Optional, Tuple
 import unittest
@@ -36,17 +35,15 @@ import numpy as np
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import candidates, features, geometry  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.features import (FEATURE_NAMES, PAIR_FEATURES_SCHEMA,  # noqa: E402
-                                   feature_matrix, pair_feature_table, pair_features)
-from gap_bridging.types import Endpoint  # noqa: E402
-from gap_bridging_fixtures import (DEFAULT_OFFSETS, make_observations,  # noqa: E402
+from fiddler_crab.bridging import candidates, features, geometry
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.features import (FEATURE_NAMES, PAIR_FEATURES_SCHEMA,
+                                            feature_matrix, pair_feature_table, pair_features)
+from fiddler_crab.bridging.types import Endpoint
+from gap_bridging_fixtures import (DEFAULT_OFFSETS, make_observations,
                                    straight_crab)
 
 # ============================================================
@@ -651,7 +648,7 @@ class DemoFeatureTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        from gap_bridging import pipeline
+        from fiddler_crab.bridging import pipeline
         cls.cfg = BridgeConfig()
         with tempfile.TemporaryDirectory() as tmp:
             pipeline.run(DEMO, Path(tmp), cls.cfg)

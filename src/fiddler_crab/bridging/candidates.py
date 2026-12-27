@@ -78,8 +78,8 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 
 # ----- local modules -----
-from gap_bridging.config import BridgeConfig
-from gap_bridging.types import NODES, SHOULDER, Endpoint, LinkDecision
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import NODES, SHOULDER, Endpoint, LinkDecision
 
 # ============================================================
 # CONSTANTS
@@ -573,7 +573,7 @@ def _pair_costs_learned(ends: List[Endpoint], starts: List[Endpoint], rows: np.n
     ----------
     ends, starts, rows, cols, cfg :
         As for ``_pair_costs``; ``cfg.cost_model == 'learned'``.
-    scorer : gap_bridging.scorer.Scorer
+    scorer : fiddler_crab.bridging.scorer.Scorer
         ``feature_names`` must be an ordered subset of
         ``features.FEATURE_NAMES`` (``features.check_feature_subset``);
         ``cost(X)`` takes ``(n, len(feature_names))`` and returns a finite
@@ -590,7 +590,7 @@ def _pair_costs_learned(ends: List[Endpoint], starts: List[Endpoint], rows: np.n
         If ``scorer`` is None or its feature names are not an ordered subset
         of ``features.FEATURE_NAMES`` (unknown, repeated or permuted names).
     """
-    from gap_bridging import features    # lazy: features builds on this module
+    from fiddler_crab.bridging import features    # lazy: features builds on this module
     if scorer is None:
         raise ValueError("cost_model 'learned' requires a scorer")
     idx = features.check_feature_subset(scorer.feature_names)
@@ -623,7 +623,7 @@ def _pair_costs(ends: List[Endpoint], starts: List[Endpoint], rows: np.ndarray,
         Candidate indices from ``_enumerate_pairs``.
     cfg : BridgeConfig
         Gate model, cost model, gate thresholds and cost weights.
-    scorer : gap_bridging.scorer.Scorer, optional
+    scorer : fiddler_crab.bridging.scorer.Scorer, optional
         Required when ``cfg.cost_model == 'learned'`` (``_pair_costs_learned``);
         ignored otherwise.
 
@@ -1020,9 +1020,9 @@ def link_tracklets(ends: List[Endpoint], starts: List[Endpoint], cfg: BridgeConf
         ``n`` pairs received an audit row, ``m`` pairs inside the time window
         were dropped for body distance ``> R_max`` (``_prune_radius``; always
         0 under linear).
-    scorer : gap_bridging.scorer.Scorer, optional
+    scorer : fiddler_crab.bridging.scorer.Scorer, optional
         Learned scorer for ``cfg.cost_model == 'learned'``; when None it is
-        loaded with ``gap_bridging.scorer.resolve_scorer(cfg)`` (only if the
+        loaded with ``fiddler_crab.bridging.scorer.resolve_scorer(cfg)`` (only if the
         video has candidate pairs). Ignored under ``cost_model == 'hand'``.
 
     Returns
@@ -1070,7 +1070,7 @@ def link_tracklets(ends: List[Endpoint], starts: List[Endpoint], cfg: BridgeConf
     scale = cfg.cost_thresholds()
     if cfg.cost_model == 'learned':
         if scorer is None:
-            from gap_bridging import scorer as scorer_mod    # lazy: loads scikit-learn
+            from fiddler_crab.bridging import scorer as scorer_mod    # lazy: loads scikit-learn
             scorer = scorer_mod.resolve_scorer(cfg)
         dt, cost, gate = _pair_costs(ends, starts, rows, cols, cfg, scorer=scorer)
     else:

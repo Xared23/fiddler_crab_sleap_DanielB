@@ -8,36 +8,36 @@ Subcommands (``run`` is the default, so the v001 invocation still works)::
     # bridge once with the default (v007: learned S1 scorer at p >= 0.5,
     # configs/tracking/gap_bridging_v007.yaml); add
     # --config configs/tracking/gap_bridging_v001.yaml for the v003 hand cost
-    .venv/bin/python scripts/bridge_gaps.py \\
+    crab bridge \\
         --observations demo/crab_cam2_2_middle_300/observations.parquet \\
         --out outputs/gap_bridging/demo_v007
 
     # fit the sqrt gate radius r0 + k sqrt(dt) to measured displacements
-    .venv/bin/python scripts/bridge_gaps.py fit \\
+    crab bridge fit \\
         --observations demo/crab_cam2_2_middle_300/observations.parquet
 
     # sweep the horizon max_gap, with frame-deletion hold-out (plus decoys and
     # flicker singletons) and figures; every planted gap is scored at every horizon
-    .venv/bin/python scripts/bridge_gaps.py sweep \\
+    crab bridge sweep \\
         --observations demo/crab_cam2_2_middle_300/observations.parquet \\
         --out logs/gap_sweep --max-gaps 5,10,15,30,45,60 --holdout --decoys 4 --flicker 2
 
     # pool the hold-out of several sweeps (seeds) and apply the horizon rule
-    .venv/bin/python scripts/bridge_gaps.py pool \\
+    crab bridge pool \\
         --sweeps logs/gap_sweep logs/gap_sweep_seeds/seed_1 --out logs/gap_sweep_seeds
 
     # export interpolated frames as weak labels (fine-tuning candidates)
-    .venv/bin/python scripts/bridge_gaps.py export \\
+    crab bridge export \\
         --bridged outputs/gap_bridging/demo_v001 --out outputs/weak_labels/demo
 
     # v004: train the learned link scorer on the hold-outs of several sweeps (seeds)
-    .venv/bin/python scripts/bridge_gaps.py train \\
+    crab bridge train \\
         --sweeps logs/gap_sweep_v004/current/seed_0 logs/gap_sweep_v004/current/seed_1 \\
         --out configs/tracking/link_scorer_v001.joblib \\
         --write-config configs/tracking/gap_bridging_v004_learned.yaml
 
     # v004: compare variants on the test fold and check the promotion rule
-    .venv/bin/python scripts/bridge_gaps.py compare \\
+    crab bridge compare \\
         --variant current=logs/gap_sweep_v004/current/seed_0,logs/gap_sweep_v004/current/seed_1 \\
         --variant global=logs/gap_sweep_v004/global/seed_0,logs/gap_sweep_v004/global/seed_1 \\
         --out logs/gap_sweep_v004/compare --fold test --through-gap 30
@@ -63,17 +63,16 @@ import math
 from pathlib import Path
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
 # ----- numerics -----
-import numpy as np  # noqa: E402
-import pyarrow.compute as pc  # noqa: E402
-import pyarrow.parquet as pq  # noqa: E402
+import numpy as np
+import pyarrow.compute as pc
+import pyarrow.parquet as pq
 
 # ----- local modules -----
-from gap_bridging import audit, compare, export, fit, holdout, identity, pipeline, tables, train  # noqa: E402
-from gap_bridging.config import BridgeConfig, load_config  # noqa: E402
-from gap_bridging.types import DECISIONS  # noqa: E402
+from fiddler_crab.bridging import audit, compare, export, fit, holdout, identity, pipeline, tables, train
+from fiddler_crab.bridging.config import BridgeConfig, load_config
+from fiddler_crab.bridging.types import DECISIONS
+from fiddler_crab.paths import PROJECT_ROOT
 
 # ============================================================
 # CONSTANTS
@@ -83,7 +82,7 @@ COMMANDS = ('run', 'fit', 'sweep', 'pool', 'export', 'train', 'compare', 'audit'
 # v007 default (2026-11-08): learned S1 at p >= 0.5 retrained on the 2,000-frame demo. Used by
 # `run` and `sweep` when --config is omitted; the v003 hand cost is HAND_CONFIG (the built-in
 # BridgeConfig defaults, which stay the hand cost for library callers and overlays).
-CONFIG_DIR = Path(__file__).resolve().parents[1] / 'configs' / 'tracking'
+CONFIG_DIR = PROJECT_ROOT / 'configs' / 'tracking'
 DEFAULT_CONFIG = CONFIG_DIR / 'gap_bridging_v007.yaml'
 HAND_CONFIG = CONFIG_DIR / 'gap_bridging_v001.yaml'
 DEFAULT_MAX_GAPS = (5, 10, 15, 30, 45, 60)
@@ -156,7 +155,7 @@ def fit_command(observations: Path, max_dt: int = 60, q: float = 0.99, min_sampl
     Returns
     -------
     dict
-        The fit (:func:`gap_bridging.fit.fit_radius`) plus ``quantiles``
+        The fit (:func:`fiddler_crab.bridging.fit.fit_radius`) plus ``quantiles``
         (list of rows) and ``yaml`` (path or None).
     """
     obs = pipeline.read_observations(pipeline.input_files(observations))
@@ -172,7 +171,7 @@ def fit_command(observations: Path, max_dt: int = 60, q: float = 0.99, min_sampl
         write_yaml = Path(write_yaml)
         write_yaml.parent.mkdir(parents=True, exist_ok=True)
         write_yaml.write_text(
-            f"# Gate radius fit (bridge_gaps.py fit): nnls of r0 + k*sqrt(dt) to the q={q:g}\n"
+            f"# Gate radius fit (crab bridge fit): nnls of r0 + k*sqrt(dt) to the q={q:g}\n"
             f"# quantile of net shell displacement, dt 1..{max_dt}, input {observations}.\n"
             f"# rmse {result['rmse']:.2f} px over {result['n_dt']} dt values.\n"
             f"radius_r0_px: {result['radius_r0_px']:.2f}\n"
@@ -256,13 +255,13 @@ def sweep(observations: Path, out: Path, max_gaps: list[int], cfg: BridgeConfig,
     cfg : BridgeConfig
         Base configuration.
     holdout_run : bool
-        Run :func:`gap_bridging.holdout.run_holdout` per horizon with every
+        Run :func:`fiddler_crab.bridging.holdout.run_holdout` per horizon with every
         planted gap length of ``holdout_gaps``, also those longer than the
         horizon: such a plant is scored like any other (recovered only if
         linked, a link from or to its halves is a false link), so a crab gone
         longer than the horizon tests the horizon's precision too.
     holdout_gaps, per_gap, seed, decoys, flicker
-        Hold-out planting parameters (see :func:`gap_bridging.holdout.plant_gaps`).
+        Hold-out planting parameters (see :func:`fiddler_crab.bridging.holdout.plant_gaps`).
     force : bool
         Overwrite existing outputs.
     video : Path, optional
@@ -274,14 +273,14 @@ def sweep(observations: Path, out: Path, max_gaps: list[int], cfg: BridgeConfig,
         Write the figures.
     export_features : bool
         Write ``pair_features.parquet`` in every hold-out's ``bridged/``
-        directory (v004 training input; ``bridge_gaps.py train``); default
+        directory (v004 training input; ``crab bridge train``); default
         True as on the command line (``--no-export-features``). Applies only
         under ``cfg.gate_model == 'sqrt'``: a linear sweep never exports.
     profile : str
         Hold-out planting profile (v005): ``standard`` (halves of tracklets
         of at least 40 frames, at least 3 frames kept per side) or ``short``
         (half lengths drawn from the demo's natural-link mix, tracklets of at
-        least 10 frames); see :class:`gap_bridging.holdout.HalfProfile`.
+        least 10 frames); see :class:`fiddler_crab.bridging.holdout.HalfProfile`.
 
     Returns
     -------
@@ -348,13 +347,13 @@ def pool(sweep_dirs: list[Path], out: Path, rule_precision: float = 1.0,
     """Pool the hold-out of several sweeps and apply the horizon rule.
 
     Reads ``holdout_by_gap.csv`` of every sweep directory, sums the counts
-    (:func:`gap_bridging.holdout.pool_sweeps`), writes ``pooled_by_gap.csv``
+    (:func:`fiddler_crab.bridging.holdout.pool_sweeps`), writes ``pooled_by_gap.csv``
     and ``pooled_by_horizon.csv`` under ``out``, applies
-    :func:`gap_bridging.holdout.apply_rule` (highest horizon with pooled
+    :func:`fiddler_crab.bridging.holdout.apply_rule` (highest horizon with pooled
     precision ``>= rule_precision`` at every planted gap; decoy false links
     and plants beyond the horizon counted) and prints the per-horizon table.
     Raises ValueError when the sweeps' hold-out profiles
-    (:func:`gap_bridging.compare.profile_of`) differ, naming each directory.
+    (:func:`fiddler_crab.bridging.compare.profile_of`) differ, naming each directory.
 
     Returns
     -------
@@ -392,7 +391,7 @@ def pool(sweep_dirs: list[Path], out: Path, rule_precision: float = 1.0,
 def make_figures(observations: Path, out: Path, cfg: BridgeConfig, with_holdout: bool,
                  video: Path | None, bridges_from: int) -> list[Path]:
     """Write the sweep, hold-out, radius-fit and bridge figures under ``out/figures``."""
-    from gap_bridging import figures
+    from fiddler_crab.bridging import figures
     fig_dir = out / FIGURES_DIR
     written = figures.fig_sweep(out / SUMMARY_NAME, fig_dir / 'sweep.pdf')
     runs = sorted((p for p in out.glob('max_gap_*') if (p / tables.COMPLETE_NAME).is_file()),
@@ -429,7 +428,7 @@ def make_figures(observations: Path, out: Path, cfg: BridgeConfig, with_holdout:
 def build_parser() -> argparse.ArgumentParser:
     """Argument parser with the ``run``, ``fit``, ``sweep``, ``pool``, ``export``, ``train``
     and ``compare`` subcommands."""
-    parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0].strip(),
+    parser = argparse.ArgumentParser(prog='crab bridge', description=__doc__.split('\n\n')[0].strip(),
                                      epilog=__doc__.split('\n\n', 1)[1].rsplit('\n\nSam', 1)[0],
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='command', required=True)
@@ -593,7 +592,7 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == 'audit':
             print(audit.summary_line(audit.run_from_args(args)), flush=True)
         elif args.command == 'compare':
-            args.command_line = ' '.join(['bridge_gaps.py'] + (argv if argv is not None
+            args.command_line = ' '.join(['crab bridge'] + (argv if argv is not None
                                                                 else sys.argv[1:]))
             result = compare.main(args)
             for name, variant in result['variants'].items():
@@ -612,7 +611,7 @@ def main(argv: list[str] | None = None) -> int:
                          profile=args.profile)
             print(f"[sweep] wrote {args.out / SUMMARY_NAME} ({len(rows)} horizons)", flush=True)
     except (FileExistsError, FileNotFoundError, ValueError) as error:
-        print(f"bridge_gaps: error: {error}", file=sys.stderr, flush=True)
+        print(f"crab bridge: error: {error}", file=sys.stderr, flush=True)
         return 1
     return 0
 

@@ -38,7 +38,9 @@ v007 configs. It moved here in phase 2 of the 2026-12 reorganization
 
 Some pinned modules are still imported by active code, so they stay in
 `scripts/` until the `fiddler_crab` package has tested copies of them:
-- `pipeline_common.py` (gap bridging);
+- `pipeline_common.py`: since phase 3a gap bridging uses the tested copies in
+  `fiddler_crab.io.receipts` (tests/test_receipts_equivalence.py); it stays for
+  `prediction_finalize.py`, which imports it;
 - `prediction_finalize.py` (the female observation tables);
 - `v008_pilot_runner.py` (v008 predictions);
 - `body_first_tracklets.py` and `legacy_dataset/` (male tracklets).

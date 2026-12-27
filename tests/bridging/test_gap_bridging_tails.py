@@ -15,7 +15,6 @@ Sam
 # ----- standard library -----
 import math
 from pathlib import Path
-import sys
 from typing import Dict, List, Optional, Set, Tuple
 import unittest
 
@@ -25,14 +24,12 @@ import numpy as np
 import pyarrow as pa
 import pyarrow.compute as pc
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import chains, geometry, tails  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging_fixtures import Crab, make_observations, straight_crab  # noqa: E402
+from fiddler_crab.bridging import chains, geometry, tails
+from fiddler_crab.bridging.config import BridgeConfig
+from gap_bridging_fixtures import Crab, make_observations, straight_crab
 
 # ============================================================
 # CONSTANTS

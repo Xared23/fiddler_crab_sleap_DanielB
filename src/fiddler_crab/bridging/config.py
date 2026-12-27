@@ -21,7 +21,7 @@ class BridgeConfig:
     max_gap: int = 30                         # link when 1 <= gap <= max_gap; 0 disables linking.
                                               # v003 rule: highest horizon with pooled hold-out precision
                                               # 1.0 at every planted gap (decoys counted, plants beyond
-                                              # the horizon scored), demo seeds 0-4 (bridge_gaps.py pool)
+                                              # the horizon scored), demo seeds 0-4 (crab bridge pool)
     velocity_window: int = 3                  # steps used for endpoint velocity and node offsets
     max_velocity_px_per_frame: float = 6.0    # clip endpoint speeds (tracker value)
     max_body_displacement_px: float = 12.0    # gate: dist <= this * dt

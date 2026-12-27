@@ -1,30 +1,30 @@
 #!/usr/bin/env python3
 
 """
-Train the learned link scorer from hold-out sweeps (v004, ``bridge_gaps.py train``).
+Train the learned link scorer from hold-out sweeps (v004, ``crab bridge train``).
 
-Data. Every completed ``holdout_<h>/`` of a sweep directory (``bridge_gaps.py
+Data. Every completed ``holdout_<h>/`` of a sweep directory (``crab bridge
 sweep --holdout``; completed means ``holdout_<h>.json`` is present, the file
-:func:`gap_bridging.holdout.run_holdout` writes last) holds the candidate
+:func:`fiddler_crab.bridging.holdout.run_holdout` writes last) holds the candidate
 pairs of the planted run (``bridged/pair_features.parquet``) and the planted
 truth (``holdout_truth.parquet``). The pair features must be the ones of
 that run: ``bridged/GAP_BRIDGING_COMPLETE.json`` must list them with their
 sha256, and their row count must equal ``links.parquet``'s, so a stale file
 of an earlier run is refused. Every hold-out's ``config`` must agree on the
-feature keys (:data:`gap_bridging.features.FEATURE_CONFIG_KEYS`); that subset
+feature keys (:data:`fiddler_crab.bridging.features.FEATURE_CONFIG_KEYS`); that subset
 is stored in the manifest so the scorer refuses a config that would compute
-different features. :func:`gap_bridging.labels.label_pairs` labels each pair
+different features. :func:`fiddler_crab.bridging.labels.label_pairs` labels each pair
 (positive: rejoins a planted gap; negative: touches a planted half but is
 not its partner; unlabelled otherwise, including pairs whose two sides'
 originals fall in different folds) and assigns the train/test fold from the
-originals; :func:`gap_bridging.labels.dedupe_pairs` keeps one row per pair
+originals; :func:`fiddler_crab.bridging.labels.dedupe_pairs` keeps one row per pair
 across the sweep's horizons. Only motion-gated pairs (``gate`` ``''`` or
 ``'max_cost'``, i.e. those the assignment can see) with a label are kept;
 optionally the negatives whose START is a decoy donor are dropped
 (``drop_donor_negatives``).
 
 Model. A ``HistGradientBoostingClassifier`` with the monotonic constraints of
-:data:`gap_bridging.features.MONOTONIC` (P(link) non-increasing in distance,
+:data:`fiddler_crab.bridging.features.MONOTONIC` (P(link) non-increasing in distance,
 error, gap, the cue terms and the hand cost), shallow trees and no early
 stopping. Out-of-fold (OOF) probabilities on the train fold come from
 ``StratifiedGroupKFold`` grouped by the original of the pair's planted side
@@ -34,12 +34,12 @@ labelled pair are in the same train/test fold by construction); a
 calibrator (sigmoid by default, or isotonic) is fitted on them, then the
 classifier is refit on the whole train fold. ``features`` (``--features``,
 v005) restricts the model to an ordered subset of
-:data:`gap_bridging.features.FEATURE_NAMES` (a
-:data:`gap_bridging.features.FEATURE_SETS` key such as ``no_length``, or a
+:data:`fiddler_crab.bridging.features.FEATURE_NAMES` (a
+:data:`fiddler_crab.bridging.features.FEATURE_SETS` key such as ``no_length``, or a
 comma-separated list); the manifest records the resolved names, their
 constraints and the spec (``feature_set``), and inference selects those
 columns by name. The ablation sets are a control for the length confound
-(D-009), not a fix: see :mod:`gap_bridging.features`.
+(D-009), not a fix: see :mod:`fiddler_crab.bridging.features`.
 
 Threshold. The smallest calibrated OOF probability at which the OOF
 precision reaches ``target_precision`` (recall maximal under that
@@ -52,7 +52,7 @@ calibration typically produces it) and a target precision that no OOF
 threshold reaches, unless ``allow_degenerate_threshold``; the manifest
 records ``target_reached`` in ``hyperparameters``.
 
-Outputs: the model and manifest (:func:`gap_bridging.scorer.save_scorer`),
+Outputs: the model and manifest (:func:`fiddler_crab.bridging.scorer.save_scorer`),
 ``<model stem>_metrics.csv`` (per planted gap length, test fold or OOF) and
 optionally the config overlay (``--write-config``).
 
@@ -88,11 +88,12 @@ import pyarrow.parquet as pq
 import yaml
 
 # ----- local modules -----
-from gap_bridging import features, holdout, labels, tables
-from gap_bridging.scorer import (CALIBRATIONS, THRESHOLD_RULES, LinkScorer, ScorerManifest,
-                                 SigmoidCalibrator, calibrated_probability, manifest_path,
-                                 save_scorer)
-from pipeline_common import sha256
+from fiddler_crab.bridging import features, holdout, labels, tables
+from fiddler_crab.bridging.scorer import (CALIBRATIONS, THRESHOLD_RULES, LinkScorer, ScorerManifest,
+                                          SigmoidCalibrator, calibrated_probability, manifest_path,
+                                          save_scorer)
+from fiddler_crab.io.receipts import sha256
+from fiddler_crab.paths import PROJECT_ROOT
 
 # ============================================================
 # CONSTANTS
@@ -102,14 +103,13 @@ from pipeline_common import sha256
 TRAIN_GATES = ('', 'max_cost')
 DONOR_ROLE = 'decoy_donor'
 HOLDOUT_DIR_RE = re.compile(r'^holdout_(\d+)$')
-SWEEP_HINT = ("rerun `bridge_gaps.py sweep --holdout` (pair-feature export is on by "
+SWEEP_HINT = ("rerun `crab bridge sweep --holdout` (pair-feature export is on by "
               "default since v004)")
 METRICS_FIELDS = ('fold', 'gap_frames', 'n', 'n_pos', 'precision', 'recall',
                   'mean_p_pos', 'mean_p_neg')
 THRESHOLD_FLOOR = 1e-12          # learned_min_probability must be in (0, 1]
 OOF_NOTE = ("calibration and threshold use train-fold out-of-fold predictions (slightly "
             "optimistic); promotion uses the test fold through the full pipeline")
-ROOT = Path(__file__).resolve().parents[2]
 LINKS_NAME = 'links.parquet'
 DEGENERATE_HINT = "use --calibration sigmoid or lower --target-precision"
 #: Pipeline threshold rule (v006): the hold-out horizon whose planted scenes feed the curve
@@ -117,7 +117,7 @@ DEGENERATE_HINT = "use --calibration sigmoid or lower --target-precision"
 DEFAULT_CURVE_HORIZON = 30
 DEFAULT_THROUGH_GAP = 30
 DEFAULT_MAX_CANDIDATES = 200
-#: Truth roles that :func:`gap_bridging.holdout.score_links` counts as planted.
+#: Truth roles that :func:`fiddler_crab.bridging.holdout.score_links` counts as planted.
 PLANT_ROLES = ('plant', 'decoy_target')
 
 # ============================================================
@@ -135,11 +135,11 @@ class TrainParams:
     :func:`train_command` save a model whose threshold is 1 or whose target
     precision is unreachable on the OOF predictions (refused otherwise).
     ``features`` is the feature-subset spec
-    (:func:`gap_bridging.features.resolve_feature_set`), kept as given so
+    (:func:`fiddler_crab.bridging.features.resolve_feature_set`), kept as given so
     that ``asdict`` stays JSON-ready; :attr:`feature_names` resolves it.
     ``threshold_rule`` (v006) selects how the threshold is chosen:
     ``'pair_oof'`` (:func:`choose_threshold` on the OOF pair predictions,
-    the v004 rule) or ``'pipeline'`` (:mod:`gap_bridging.threshold`: the
+    the v004 rule) or ``'pipeline'`` (:mod:`fiddler_crab.bridging.threshold`: the
     smallest candidate above which the full linker makes no false link on
     the train-fold plants of each sweep's ``holdout_<curve_horizon>`` run at
     every gap through ``through_gap``, with the dummy probability tied to the
@@ -198,7 +198,7 @@ def holdout_dirs(sweep_dir: Path) -> List[Tuple[int, Path]]:
     """``(horizon, dir)`` of the completed ``holdout_<h>/`` runs of a sweep, by horizon.
 
     A directory counts when it contains ``holdout_<h>.json`` (written last by
-    :func:`gap_bridging.holdout.run_holdout`); this is the only completeness
+    :func:`fiddler_crab.bridging.holdout.run_holdout`); this is the only completeness
     criterion of a hold-out run. Its pair features are then verified against
     the bridged run's marker (:func:`read_pair_features`).
     """
@@ -263,7 +263,7 @@ def read_pair_features(run_dir: Path) -> pa.Table:
 
 
 def read_feature_config(run_dir: Path) -> dict:
-    """The feature keys (:func:`gap_bridging.features.feature_config`) of a hold-out run.
+    """The feature keys (:func:`fiddler_crab.bridging.features.feature_config`) of a hold-out run.
 
     Read from the ``config`` of ``holdout_<h>.json``.
 
@@ -320,20 +320,20 @@ def collect_training_rows(sweep_dirs: Sequence[Path], salt: str = labels.DEFAULT
     Parameters
     ----------
     sweep_dirs : sequence of Path
-        Sweep directories (``bridge_gaps.py sweep --holdout``), e.g. one per seed.
+        Sweep directories (``crab bridge sweep --holdout``), e.g. one per seed.
     salt, test_fraction
-        Fold assignment (:func:`gap_bridging.labels.fold_of`).
+        Fold assignment (:func:`fiddler_crab.bridging.labels.fold_of`).
     drop_donor_negatives : bool
         Drop negatives whose START half is a decoy donor.
 
     Returns
     -------
     table : pa.Table
-        :data:`gap_bridging.labels.LABELLED_SCHEMA` plus a string column
+        :data:`fiddler_crab.bridging.labels.LABELLED_SCHEMA` plus a string column
         ``sweep`` (the sweep directory); labels 0 and 1 only.
     feature_cfg : dict
         The feature keys of the hold-out configs
-        (:func:`gap_bridging.features.feature_config`), equal across every
+        (:func:`fiddler_crab.bridging.features.feature_config`), equal across every
         sweep and horizon.
 
     Raises
@@ -403,7 +403,7 @@ def split_folds(table: pa.Table, names: Sequence[str] = features.FEATURE_NAMES
                 ) -> Dict[str, Tuple[np.ndarray, np.ndarray, np.ndarray]]:
     """``fold -> (X, y, groups)`` for ``'train'``, ``'test'`` and any other fold present.
 
-    ``X`` is ``(n, len(names))`` from :func:`gap_bridging.features.feature_matrix`
+    ``X`` is ``(n, len(names))`` from :func:`fiddler_crab.bridging.features.feature_matrix`
     (columns ``names``, an ordered subset of ``FEATURE_NAMES``), ``y`` the int
     labels and ``groups`` the CV groups (:func:`_groups`: the original of the
     planted side). A fold with no rows gives empty arrays.
@@ -528,7 +528,7 @@ def fit_scorer(X: np.ndarray, y: np.ndarray, groups: np.ndarray, params: TrainPa
     hgb
         Classifier refit on all rows.
     calibrator
-        ``IsotonicRegression`` or :class:`gap_bridging.scorer.SigmoidCalibrator`
+        ``IsotonicRegression`` or :class:`fiddler_crab.bridging.scorer.SigmoidCalibrator`
         fitted on the raw OOF probabilities.
     p_oof : np.ndarray
         ``(n,)`` calibrated OOF probabilities.
@@ -702,7 +702,7 @@ def table_sha256(table: pa.Table) -> str:
 def git_commit() -> str:
     """``git rev-parse HEAD`` of the repository, or ``''``."""
     try:
-        result = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True,
+        result = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=PROJECT_ROOT, capture_output=True,
                                 text=True, timeout=10, check=True)
     except (OSError, subprocess.SubprocessError):
         return ''
@@ -750,7 +750,7 @@ def write_overlay(config_path: Path, model_path: Path, threshold: float, created
         values['learned_unmatched_probability'] = float(unmatched_probability)
     else:
         values.pop('learned_unmatched_probability', None)
-    header = (f"# Written by `bridge_gaps.py train` on {created}: learned link scorer overlay; "
+    header = (f"# Written by `crab bridge train` on {created}: learned link scorer overlay; "
               f"scorer_path is relative to this file.\n")
     config_path.parent.mkdir(parents=True, exist_ok=True)
     config_path.write_text(header + yaml.safe_dump(values, sort_keys=False))
@@ -762,7 +762,7 @@ def write_overlay(config_path: Path, model_path: Path, threshold: float, created
 
 PIPELINE_NOTE = ("calibration uses train-fold out-of-fold predictions; the threshold is the "
                  "pipeline rule's choice on train-fold plants, each linked by the CV fold model "
-                 "that never saw it (gap_bridging.threshold); target_reached describes the "
+                 "that never saw it (fiddler_crab.bridging.threshold); target_reached describes the "
                  "pair-level rule; promotion uses the test fold through the full pipeline")
 
 
@@ -776,7 +776,7 @@ def _curve_run(sweep_dir: Path, horizon: int) -> Path:
 
 
 def _n_plants(truth: pa.Table) -> int:
-    """Rows :func:`gap_bridging.holdout.score_links` counts as planted (all rows without ``role``)."""
+    """Rows :func:`fiddler_crab.bridging.holdout.score_links` counts as planted (all rows without ``role``)."""
     if 'role' not in truth.schema.names:
         return int(truth.num_rows)
     return int(pc.sum(pc.is_in(truth['role'], value_set=pa.array(PLANT_ROLES))).as_py() or 0)
@@ -826,11 +826,11 @@ def train_command(sweeps: Sequence[Path], out: Path, params: TrainParams = Train
         The saved manifest. The threshold is clipped into ``[1e-12, 1]``
         (the range ``learned_min_probability`` accepts). Under
         ``params.threshold_rule == 'pipeline'`` it is the pipeline curve's
-        choice (:func:`gap_bridging.threshold.choose_pipeline_threshold`
+        choice (:func:`fiddler_crab.bridging.threshold.choose_pipeline_threshold`
         over the train-fold plants of each sweep's
         ``holdout_<curve_horizon>`` run), the pair-level value is kept as
         ``pair_threshold``, the curve is written beside the model
-        (:func:`gap_bridging.threshold.write_curve`) and summarised in
+        (:func:`fiddler_crab.bridging.threshold.write_curve`) and summarised in
         ``threshold_summary``; ``feature_config``
         holds the hold-outs' feature keys, ``feature_names`` and
         ``monotonic_cst`` the resolved subset, ``feature_set`` the spec,
@@ -852,7 +852,7 @@ def train_command(sweeps: Sequence[Path], out: Path, params: TrainParams = Train
         is ``>= 1`` (every accepted pair would cost 0) or the target
         precision is not reached on the OOF predictions; under the
         ``pipeline`` rule, if no candidate qualifies
-        (:func:`gap_bridging.threshold.choose_pipeline_threshold`). Nothing
+        (:func:`fiddler_crab.bridging.threshold.choose_pipeline_threshold`). Nothing
         is written then.
     """
     import sklearn
@@ -862,7 +862,7 @@ def train_command(sweeps: Sequence[Path], out: Path, params: TrainParams = Train
     csv_path = metrics_csv_path(out)
     outputs = [out, manifest_path(out), csv_path]
     pipeline_rule = params.threshold_rule == 'pipeline'
-    from gap_bridging import threshold as threshold_mod
+    from fiddler_crab.bridging import threshold as threshold_mod
     stale_curves = [p for p in threshold_mod.curve_paths(out) if p.exists()]
     if pipeline_rule:
         outputs.extend(threshold_mod.curve_paths(out))
@@ -976,7 +976,7 @@ def train_command(sweeps: Sequence[Path], out: Path, params: TrainParams = Train
 
 
 # ============================================================
-# COMMAND LINE (for bridge_gaps.py)
+# COMMAND LINE (for crab bridge)
 # ============================================================
 
 

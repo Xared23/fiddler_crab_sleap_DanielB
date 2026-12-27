@@ -24,7 +24,6 @@ Sam
 from dataclasses import replace
 from pathlib import Path
 import re
-import sys
 from typing import Dict, List, Tuple
 import unittest
 
@@ -34,17 +33,15 @@ import numpy as np
 import pyarrow as pa
 import pyarrow.compute as pc
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import geometry, holdout, labels  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.features import FEATURE_NAMES, PAIR_FEATURES_SCHEMA, pair_feature_table  # noqa: E402
-from gap_bridging.labels import (LABELLED_SCHEMA, dedupe_pairs, fold_of,  # noqa: E402
-                                 label_pairs, truth_folds)
-from gap_bridging_fixtures import DEFAULT_OFFSETS, make_observations, straight_crab  # noqa: E402
+from fiddler_crab.bridging import geometry, holdout, labels
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.features import FEATURE_NAMES, PAIR_FEATURES_SCHEMA, pair_feature_table
+from fiddler_crab.bridging.labels import (LABELLED_SCHEMA, dedupe_pairs, fold_of,
+                                          label_pairs, truth_folds)
+from gap_bridging_fixtures import DEFAULT_OFFSETS, make_observations, straight_crab
 
 # ============================================================
 # CONSTANTS

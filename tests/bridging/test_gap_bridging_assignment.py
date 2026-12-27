@@ -33,14 +33,13 @@ from unittest import mock
 from hypothesis import example, given, settings, strategies as st
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import candidates, features, geometry  # noqa: E402
-from gap_bridging.candidates import link_tracklets  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging.types import DECISIONS, SHOULDER, Endpoint  # noqa: E402
+from fiddler_crab.bridging import candidates, features, geometry
+from fiddler_crab.bridging.candidates import link_tracklets
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.types import DECISIONS, SHOULDER, Endpoint
 
 # ============================================================
 # CONSTANTS
@@ -629,8 +628,8 @@ class LearnedCostTests(unittest.TestCase):
         resolved = HandScorer()
         fake = mock.MagicMock()
         fake.resolve_scorer.return_value = resolved
-        with mock.patch.dict(sys.modules, {'gap_bridging.scorer': fake}), \
-                mock.patch('gap_bridging.scorer', fake, create=True), \
+        with mock.patch.dict(sys.modules, {'fiddler_crab.bridging.scorer': fake}), \
+                mock.patch('fiddler_crab.bridging.scorer', fake, create=True), \
                 mock.patch.object(features, 'pair_features', side_effect=hand_pair_features):
             links, _ = link_tracklets(*lone_pair(), self.learned())
         fake.resolve_scorer.assert_called_once()

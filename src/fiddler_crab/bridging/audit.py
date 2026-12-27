@@ -15,7 +15,7 @@ tracklet's first observed frames, with both tracklets drawn.
 ``audit_command`` ties these together and writes
 ``<out>_gained_p<k>.png``, ``<out>_lost_p<k>.png`` and ``<out>.csv``.
 
-Plotting and video decoding (matplotlib, cv2, :mod:`gap_bridging.figures`)
+Plotting and video decoding (matplotlib, cv2, :mod:`fiddler_crab.bridging.figures`)
 are imported inside the rendering function, so the tabular helpers need
 neither.
 
@@ -69,7 +69,7 @@ def linked_pairs(links: pa.Table) -> set[tuple[str, str]]:
     Parameters
     ----------
     links : pa.Table
-        A ``links.parquet`` table (:data:`gap_bridging.tables.LINKS_SCHEMA`).
+        A ``links.parquet`` table (:data:`fiddler_crab.bridging.tables.LINKS_SCHEMA`).
 
     Returns
     -------
@@ -256,7 +256,7 @@ def fig_link_audit(obs: pa.Table, video_path: Path, rows: list[dict], out: Path,
         Output stem; pages are written as ``<stem>_p<k>.png`` (300 dpi).
     frame_offset : int, optional
         ``frame - video frame index``; default
-        :func:`gap_bridging.figures._frame_offset` (from ``demo_frame``, else 0).
+        :func:`fiddler_crab.bridging.figures._frame_offset` (from ``demo_frame``, else 0).
     frames_per_row : int
         Panels per link, odd and ``>= 3``: ``(frames_per_row - 1) / 2``
         observed frames of each tracklet around one gap-midpoint panel.
@@ -290,7 +290,7 @@ def fig_link_audit(obs: pa.Table, video_path: Path, rows: list[dict], out: Path,
     import cv2
     import matplotlib.pyplot as plt
     from matplotlib.lines import Line2D
-    from gap_bridging import figures
+    from fiddler_crab.bridging import figures
 
     offset = figures._frame_offset(obs) if frame_offset is None else int(frame_offset)
     k = (frames_per_row - 1) // 2

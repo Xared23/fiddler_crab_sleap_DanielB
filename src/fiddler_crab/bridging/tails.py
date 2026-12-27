@@ -72,10 +72,10 @@ import pyarrow as pa
 import pyarrow.compute as pc
 
 # ----- local modules -----
-from gap_bridging.config import BridgeConfig
-from gap_bridging.geometry import fill_confidence
-from gap_bridging.recover import Candidate, candidate_index
-from gap_bridging.types import Endpoint
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.bridging.geometry import fill_confidence
+from fiddler_crab.bridging.recover import Candidate, candidate_index
+from fiddler_crab.bridging.types import Endpoint
 
 # ============================================================
 # CONSTANTS

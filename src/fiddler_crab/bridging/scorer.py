@@ -4,30 +4,30 @@
 Learned link scorer: model file, manifest and the ``Scorer`` protocol (v004).
 
 A scorer is a scikit-learn ``HistGradientBoostingClassifier`` on the pair
-features of :mod:`gap_bridging.features` followed by a probability
+features of :mod:`fiddler_crab.bridging.features` followed by a probability
 calibrator (isotonic or Platt/sigmoid) fitted on out-of-fold predictions
-(:mod:`gap_bridging.train`). ``LinkScorer.cost`` returns ``-log p`` for the
-assignment in :func:`gap_bridging.candidates.link_tracklets`.
+(:mod:`fiddler_crab.bridging.train`). ``LinkScorer.cost`` returns ``-log p`` for the
+assignment in :func:`fiddler_crab.bridging.candidates.link_tracklets`.
 
 On disk a scorer is two files: ``<name>.joblib`` (``{'hgb', 'calibrator'}``)
 and the manifest ``<name>.json`` (:class:`ScorerManifest`: scikit-learn
 version, feature names, monotonic constraints, hyperparameters, threshold,
 training-data hash, metrics, the feature-relevant config keys and the
 feature-set spec). The feature names are an ordered subset of
-:data:`gap_bridging.features.FEATURE_NAMES` (all 28 unless the scorer was
+:data:`fiddler_crab.bridging.features.FEATURE_NAMES` (all 28 unless the scorer was
 trained on a v005 ablation set); inference selects those columns by name.
 ``load_scorer`` refuses a model whose scikit-learn version differs from the
 running code, since pickled estimators are not portable across versions, or
 whose feature names are not an ordered subset of the running code's;
 ``resolve_scorer`` (and ``load_scorer`` given a config) also refuses a
-config whose feature keys (:data:`gap_bridging.features.FEATURE_CONFIG_KEYS`)
+config whose feature keys (:data:`fiddler_crab.bridging.features.FEATURE_CONFIG_KEYS`)
 differ from the ones the training features were computed with. A manifest
 without ``feature_config`` (written before that check existed) is accepted
 with a printed warning.
 
 scikit-learn and joblib are imported lazily: importing this module (as the
 pipeline does) does not import them until a model is fitted or loaded.
-:mod:`gap_bridging.features` is imported lazily too, so that
+:mod:`fiddler_crab.bridging.features` is imported lazily too, so that
 ``candidates`` may import this module without a cycle.
 
 Sam
@@ -41,18 +41,20 @@ Sam
 # ----- standard library -----
 from __future__ import annotations
 
+import contextlib
 from dataclasses import dataclass, field, fields
 import functools
 import json
 import math
 from pathlib import Path
-from typing import Any, Optional, Protocol, Tuple
+import sys
+from typing import Any, Iterator, Optional, Protocol, Tuple
 
 # ----- numerics -----
 import numpy as np
 
 # ----- local modules -----
-from gap_bridging.config import BridgeConfig
+from fiddler_crab.bridging.config import BridgeConfig
 
 # ============================================================
 # CONSTANTS
@@ -62,9 +64,12 @@ from gap_bridging.config import BridgeConfig
 P_FLOOR = 1e-12
 CALIBRATIONS = ('isotonic', 'sigmoid')
 #: How a manifest's threshold was chosen (v006): pair-level OOF precision or the
-#: pipeline curve on train-fold plants (:mod:`gap_bridging.threshold`).
+#: pipeline curve on train-fold plants (:mod:`fiddler_crab.bridging.threshold`).
 THRESHOLD_RULES = ('pair_oof', 'pipeline')
-TRAIN_HINT = "run `bridge_gaps.py train` to fit one"
+TRAIN_HINT = "run `crab bridge train` to fit one"
+#: Module paths of this package before the 2026-12 move into ``fiddler_crab``; the
+#: committed ``.joblib`` scorers pickle ``SigmoidCalibrator`` under the second (D-023).
+LEGACY_MODULES = ('gap_bridging', 'gap_bridging.scorer')
 #: Tuple-valued manifest fields (lists in JSON).
 _TUPLE_FIELDS = ('feature_names', 'monotonic_cst', 'sweeps')
 #: Dict-valued manifest fields whose non-finite floats are written as null.
@@ -121,22 +126,22 @@ class ScorerManifest:
     are pair-level metrics on the held-out test fold (``{}`` when there is
     none); the promotion decision uses the test fold through the full
     pipeline (hold-out sweep with ``cost_model: learned``), not these.
-    ``feature_config`` is :func:`gap_bridging.features.feature_config` of
+    ``feature_config`` is :func:`fiddler_crab.bridging.features.feature_config` of
     the hold-out configs the training features came from (``{}`` for a
     manifest written before it was recorded). ``feature_set`` is the
-    training ``--features`` spec (a :data:`gap_bridging.features.FEATURE_SETS`
+    training ``--features`` spec (a :data:`fiddler_crab.bridging.features.FEATURE_SETS`
     key or a comma-separated list; ``'all'`` for a manifest written before
     v005); ``feature_names`` is what it resolved to. ``training_profile`` is
     the hold-out profile of the training sweeps
-    (:data:`gap_bridging.holdout.PROFILES`; ``'standard'`` for a manifest
+    (:data:`fiddler_crab.bridging.holdout.PROFILES`; ``'standard'`` for a manifest
     written before it was recorded). ``threshold_rule`` (v006) is how
     ``threshold`` was chosen: ``'pair_oof'`` (pair-level out-of-fold
-    precision, :func:`gap_bridging.train.choose_threshold`; the value for a
+    precision, :func:`fiddler_crab.bridging.train.choose_threshold`; the value for a
     manifest written before v006) or ``'pipeline'`` (after assignment on
-    train-fold plants, :mod:`gap_bridging.threshold`); ``pair_threshold`` is
+    train-fold plants, :mod:`fiddler_crab.bridging.threshold`); ``pair_threshold`` is
     the pair-level value in either case (``None`` before v006) and
     ``threshold_summary`` the pipeline curve summary
-    (:func:`gap_bridging.threshold.summary`; ``{}`` under ``'pair_oof'``).
+    (:func:`fiddler_crab.bridging.threshold.summary`; ``{}`` under ``'pair_oof'``).
     """
     sklearn_version: str
     feature_names: Tuple[str, ...]
@@ -292,7 +297,7 @@ class LinkScorer:
     @property
     def column_indices(self) -> Tuple[int, ...]:
         """Indices of :attr:`feature_names` in ``features.FEATURE_NAMES`` (increasing)."""
-        from gap_bridging import features      # lazy: see check_feature_config
+        from fiddler_crab.bridging import features      # lazy: see check_feature_config
 
         return features.check_feature_subset(self.feature_names)
 
@@ -388,7 +393,7 @@ def check_feature_config(manifest: ScorerManifest, cfg: BridgeConfig, path: Path
         message lists each differing key with both values. A manifest
         without ``feature_config`` only prints a warning (once per path).
     """
-    from gap_bridging import features      # lazy: features may import candidates, which imports this
+    from fiddler_crab.bridging import features      # lazy: features may import candidates, which imports this
 
     if not manifest.feature_config:
         _warn_no_feature_config(str(path))
@@ -444,12 +449,12 @@ def load_scorer(path: Path, cfg: Optional[BridgeConfig] = None) -> LinkScorer:
     manifest = ScorerManifest.from_json(json.loads(meta.read_text()))
     import sklearn
 
-    from gap_bridging import features      # lazy: features may import candidates, which imports this
+    from fiddler_crab.bridging import features      # lazy: features may import candidates, which imports this
 
     if sklearn.__version__ != manifest.sklearn_version:
         raise ScorerVersionError(
             f"scorer {path} was trained with scikit-learn {manifest.sklearn_version} but "
-            f"{sklearn.__version__} is installed; retrain it with `bridge_gaps.py train`")
+            f"{sklearn.__version__} is installed; retrain it with `crab bridge train`")
     try:
         features.check_feature_subset(manifest.feature_names)
     except ValueError as exc:
@@ -469,13 +474,38 @@ def load_scorer(path: Path, cfg: Optional[BridgeConfig] = None) -> LinkScorer:
         check_feature_config(manifest, cfg, path)
     import joblib
 
-    payload = joblib.load(path)
+    with legacy_module_names():
+        payload = joblib.load(path)
     assert set(payload) == {'hgb', 'calibrator'}, f"unexpected model payload keys {sorted(payload)}"
     n_in = getattr(payload['hgb'], 'n_features_in_', len(manifest.feature_names))
     if n_in != len(manifest.feature_names):
         raise ValueError(f"scorer {path}: the model takes {n_in} features but the manifest "
                          f"lists {len(manifest.feature_names)}; retrain it")
     return LinkScorer(payload['hgb'], payload['calibrator'], manifest)
+
+
+@contextlib.contextmanager
+def legacy_module_names() -> Iterator[None]:
+    """Resolve :data:`LEGACY_MODULES` to this package while a pickle is read (D-023).
+
+    Scorers saved before the move pickle ``gap_bridging.scorer.SigmoidCalibrator``;
+    the files are hash-pinned by their manifests, so they are read under an alias
+    instead of re-saved. Only names not already imported are added, and they are
+    removed on exit.
+    """
+    import fiddler_crab.bridging as package
+
+    targets = dict(zip(LEGACY_MODULES, (package, sys.modules[__name__])))
+    added = [name for name in LEGACY_MODULES if name not in sys.modules]
+    for name in added:
+        sys.modules[name] = targets[name]
+    try:
+        yield
+    finally:
+        for name in added:
+            if sys.modules.get(name) is targets[name]:
+                del sys.modules[name]
+    assert all(sys.modules.get(n) is not targets[n] for n in added), added
 
 
 @functools.lru_cache(maxsize=4)

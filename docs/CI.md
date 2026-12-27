@@ -16,16 +16,17 @@ A newer push to the same branch cancels the run in progress.
 |---|---|---|
 | `lint` | `ruff check .` | any finding |
 | `types` | `mypy` on `src/fiddler_crab` | any error |
-| `tests` (Python 3.11, 3.12, 3.13) | `pytest -n auto -m "not data and not gpu and not golden"` with coverage; Hypothesis profile `ci` | any failure |
+| `tests` (Python 3.11, 3.12, 3.13) | `pytest -n auto -m "not data and not gpu and not golden"` with coverage; Hypothesis profile `ci` | any failure; coverage of `fiddler_crab` below the floor |
 | `golden` | `pytest -m golden`: the 300-frame demo bridging result (822 links, 359 trajectories) and, from phase 3, legacy equivalence | any drift |
 | `receipts` | `crab verify` | a pinned file changed, moved without a `legacy/PATHMAP.json` entry, or a new pin is missing from `legacy/PINS.json` |
 | `hygiene` | `tools/check_hygiene.py` | a file over 1 MB added outside `tests/fixtures/`; a relative Markdown link that reaches neither a tracked file nor ignored data; a runnable file hard-coding the original owner's root outside `legacy/` |
 
 The `tests` job installs Ubuntu's `ffmpeg`, so the demo chunk test runs there
 (it skips on Della login nodes; DEFECTS.md D-021). The coverage report from
-Python 3.13 is kept as an artifact for 14 days. A coverage floor is set after
-phase 3, once the active code lives in the package, at the measured value
-minus 2 points.
+Python 3.13 is kept as an artifact for 14 days. The coverage floor
+(`fail_under` in `[tool.coverage.report]`, pyproject.toml) is 92 %: the 94 %
+measured when gap bridging moved into the package (phase 3a), minus 2 points.
+Raise it as coverage grows; do not lower it to make a PR pass.
 
 ## What CI does not check
 

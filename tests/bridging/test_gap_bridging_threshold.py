@@ -23,7 +23,6 @@ import dataclasses
 import json
 import math
 from pathlib import Path
-import sys
 import tempfile
 import time
 from typing import Dict, List, Sequence, Tuple
@@ -37,14 +36,12 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-from gap_bridging import features, holdout, labels, pipeline, threshold  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging_fixtures import Crab, make_observations, straight_crab  # noqa: E402
+from fiddler_crab.bridging import features, holdout, labels, pipeline, threshold
+from fiddler_crab.bridging.config import BridgeConfig
+from gap_bridging_fixtures import Crab, make_observations, straight_crab
 
 # ============================================================
 # CONSTANTS
@@ -653,7 +650,7 @@ class TestScenes(unittest.TestCase):
                      'v005 short hold-out run or S1 scorer not present')
 class TestDemoSmoke(unittest.TestCase):
     def test_curve_point_on_real_run(self) -> None:
-        from gap_bridging import scorer as scorer_mod
+        from fiddler_crab.bridging import scorer as scorer_mod
         scene = threshold.load_scene(DEMO_RUN)
         model = scorer_mod.load_scorer(DEMO_SCORER, scene.cfg)
         started = time.perf_counter()

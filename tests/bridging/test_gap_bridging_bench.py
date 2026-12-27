@@ -15,7 +15,6 @@ Sam
 import csv
 import math
 from pathlib import Path
-import sys
 import tempfile
 import unittest
 from unittest import mock
@@ -27,15 +26,13 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-sys.path.insert(0, str(ROOT / 'tests'))
+ROOT = Path(__file__).resolve().parents[2]
 
 # ----- local modules -----
-import bench_gap_bridging as bench  # noqa: E402
-from gap_bridging import holdout, pipeline  # noqa: E402
-from gap_bridging.config import BridgeConfig  # noqa: E402
-from gap_bridging_fixtures import make_observations, straight_crab  # noqa: E402
+import bench_gap_bridging as bench
+from fiddler_crab.bridging import holdout, pipeline
+from fiddler_crab.bridging.config import BridgeConfig
+from gap_bridging_fixtures import make_observations, straight_crab
 
 # ============================================================
 # CONSTANTS

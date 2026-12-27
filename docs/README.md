@@ -74,7 +74,8 @@ agent/tool configuration are deliberately excluded from this reorganization.
   (recovered or interpolated fills, full link audit); validated on the 300- and
   2,000-frame demo clips only. Default since v007: the learned link scorer S1 at
   p ≥ 0.5 (`configs/tracking/gap_bridging_v007.yaml`); the v003 hand cost is
-  `--config configs/tracking/gap_bridging_v001.yaml`. See the
+  `--config configs/tracking/gap_bridging_v001.yaml`. Run it as `crab bridge`
+  (code in `src/fiddler_crab/bridging/`). See the
   [scaling study](gap_bridging_v007_scaling.md).
 
 ## Preliminary male-only analyses

@@ -7,7 +7,7 @@ Input tracklets come from ``scripts/female_gap_obs.py``: each is one unbroken
 run of real detections in a pilot track, so the pilot's own links are the
 pairs (run r, run r+1) of the same track. A pilot link of at most 10 missing
 frames is a straight-line fill; a longer one is a burrow join. This script
-reads one or more ``bridge_gaps.py run`` output folders and counts, per run:
+reads one or more ``crab bridge run`` output folders and counts, per run:
 
 - **pilot links reproduced**: gap bridging linked the same two runs;
 - **pilot links contradicted**: gap bridging linked either run to another;
@@ -16,7 +16,7 @@ reads one or more ``bridge_gaps.py run`` output folders and counts, per run:
   split by gap length and by the two tracks' pilot flags.
 
 The pilot is not ground truth; agreement shows where the two linkers differ,
-and the planted hold-out (``bridge_gaps.py sweep``) measures which is right.
+and the planted hold-out (``crab bridge sweep``) measures which is right.
 
 Sam Dawley
 12/2026
@@ -114,7 +114,7 @@ def agreement(tl: pd.DataFrame, links: pd.DataFrame) -> Dict:
 
 
 def load_links(run_dir: Path) -> pd.DataFrame:
-    """Linked rows of a ``bridge_gaps.py run`` output folder."""
+    """Linked rows of a ``crab bridge run`` output folder."""
     path = run_dir / "links.parquet"
     assert path.is_file(), f"no links.parquet in {run_dir}"
     t = pq.read_table(path, columns=["tracklet_a", "tracklet_b", "gap_frames", "decision"]).to_pandas()
@@ -145,7 +145,7 @@ if __name__ == "__main__":
     parser.add_argument("--tracklets", type=Path, required=True,
                         help="tracklets.csv from female_gap_obs.py")
     parser.add_argument("--run", action="append", nargs=2, metavar=("LABEL", "DIR"), required=True,
-                        help="a bridge_gaps.py run output folder (repeatable)")
+                        help="a `crab bridge run` output folder (repeatable)")
     parser.add_argument("--out", type=Path, required=True, help="output JSON")
 
     args = parser.parse_args()

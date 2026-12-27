@@ -4,19 +4,19 @@
 Compare linker variants on the hold-out of their horizon sweeps, by fold (v004).
 
 A variant is a list of sweep directories (one per seed) written by
-``bridge_gaps.py sweep --holdout``. ``fold_scores`` re-scores one
+``crab bridge sweep --holdout``. ``fold_scores`` re-scores one
 ``holdout_<h>/`` directory on the planted tracklets of one fold
-(:func:`gap_bridging.labels.truth_folds`, keyed on the ORIGINAL tracklet id),
+(:func:`fiddler_crab.bridging.labels.truth_folds`, keyed on the ORIGINAL tracklet id),
 so a learned scorer trained on the ``train`` fold is judged on ``test``
 plants only; ``fold='all'`` reproduces the sweep's ``holdout_by_gap.csv``.
 Each truth row is kept by its own fold; decoy donors need no special rule,
-since :func:`gap_bridging.holdout.score_links` skips them and reads the donor
+since :func:`fiddler_crab.bridging.holdout.score_links` skips them and reads the donor
 from its target's ``partner_id``. ``compare_variants`` first checks that all
 variants were scored on the same plants (same sweep count, same horizons,
 identical ``holdout_truth.parquet`` per sweep index and horizon), then pools
 every variant's seeds
-(:func:`gap_bridging.holdout.pool_sweeps`), applies the horizon rule
-(:func:`gap_bridging.holdout.apply_rule`) and checks each variant against a
+(:func:`fiddler_crab.bridging.holdout.pool_sweeps`), applies the horizon rule
+(:func:`fiddler_crab.bridging.holdout.apply_rule`) and checks each variant against a
 baseline (``promotion_check``: precision 1 and no recall loss at every planted
 gap up to ``through_gap``). ``write_comparison`` writes the CSVs, the JSON
 verdicts and a Markdown report.
@@ -48,8 +48,8 @@ import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
 # ----- local modules -----
-from gap_bridging import holdout, labels
-from gap_bridging.labels import DEFAULT_SALT, DEFAULT_TEST_FRACTION
+from fiddler_crab.bridging import holdout, labels
+from fiddler_crab.bridging.labels import DEFAULT_SALT, DEFAULT_TEST_FRACTION
 
 # ============================================================
 # CONSTANTS
@@ -58,10 +58,10 @@ from gap_bridging.labels import DEFAULT_SALT, DEFAULT_TEST_FRACTION
 FOLD_CHOICES = ('test', 'train', 'all')
 DEFAULT_THROUGH_GAP = 30
 FALLBACK_HORIZON = 30
-SWEEP_SUMMARY_NAME = 'sweep_summary.csv'   # bridge_gaps.SUMMARY_NAME (no import: cycle)
+SWEEP_SUMMARY_NAME = 'sweep_summary.csv'   # cli.SUMMARY_NAME (no import: cycle)
 DEMO_FAIL = 'demo:links'
 HOLDOUT_DIR = re.compile(r'^holdout_(\d+)$')
-# Same columns as bridge_gaps.BY_GAP_COLUMNS / POOLED_*_COLUMNS (bridge_gaps imports
+# Same columns as cli.BY_GAP_COLUMNS / POOLED_*_COLUMNS (cli imports
 # this package, so the tuples are repeated here; a test checks they agree).
 BY_GAP_COLUMNS = ('max_gap', 'gap', 'planted', 'recovered', 'false_link', 'missed', 'recall',
                   'precision', 'decoy_planted', 'decoy_recovered', 'decoy_false_link',
@@ -102,7 +102,7 @@ def _horizon(holdout_dir: Path) -> int:
 def _keep_fold(truth: pa.Table, fold: str) -> pa.Table:
     """Truth rows whose own ``fold`` (of their ``original_id``) is ``fold``.
 
-    Decoy donors get no special treatment: :func:`gap_bridging.holdout.score_links`
+    Decoy donors get no special treatment: :func:`fiddler_crab.bridging.holdout.score_links`
     skips ``decoy_donor`` rows and takes the donor from the target row's
     ``partner_id``, so whether a donor row is kept never changes a score.
     """
@@ -113,8 +113,8 @@ def holdout_dirs(sweep_dir: Path) -> list[tuple[int, Path]]:
     """``(horizon, dir)`` of the completed ``holdout_<h>/`` runs of a sweep, by horizon.
 
     A directory counts when it holds ``holdout_<h>.json`` (written last by
-    :func:`gap_bridging.holdout.run_holdout`; the criterion of
-    :func:`gap_bridging.train.holdout_dirs`), the truth table and the bridged
+    :func:`fiddler_crab.bridging.holdout.run_holdout`; the criterion of
+    :func:`fiddler_crab.bridging.train.holdout_dirs`), the truth table and the bridged
     links and observations.
     """
     sweep_dir = Path(sweep_dir)
@@ -130,7 +130,7 @@ def holdout_dirs(sweep_dir: Path) -> list[tuple[int, Path]]:
 
 
 def _by_gap_row(max_gap: int, score: dict) -> dict:
-    """One ``holdout_by_gap.csv`` row (as ``bridge_gaps.sweep`` writes it) from a scores row."""
+    """One ``holdout_by_gap.csv`` row (as ``cli.sweep`` writes it) from a scores row."""
     counted = [c for c in BY_GAP_COLUMNS if c not in ('max_gap', 'gap', 'recall', 'precision')]
     row = {'max_gap': int(max_gap), 'gap': int(score['gap_frames']),
            **{k: int(score[k]) for k in counted}}
@@ -146,13 +146,13 @@ def fold_scores(holdout_dir: Path, fold: str, salt: str = DEFAULT_SALT,
     Parameters
     ----------
     holdout_dir : Path
-        Output of :func:`gap_bridging.holdout.run_holdout` (``holdout_<h>.json``,
+        Output of :func:`fiddler_crab.bridging.holdout.run_holdout` (``holdout_<h>.json``,
         ``holdout_truth.parquet``, ``bridged/links.parquet`` and
         ``bridged/observations.parquet``).
     fold : str
         ``'test'``, ``'train'`` or ``'all'`` (every truth row; no fold lookup).
     salt, test_fraction
-        Passed to :func:`gap_bridging.labels.truth_folds`.
+        Passed to :func:`fiddler_crab.bridging.labels.truth_folds`.
 
     Returns
     -------
@@ -225,7 +225,7 @@ def _sorted_truth(path: Path) -> pa.Table:
 def _comparable_truths(a: pa.Table, b: pa.Table, where: str) -> tuple[pa.Table, pa.Table]:
     """Two truth tables reduced to their shared columns, rows sorted.
 
-    Always the nine :data:`gap_bridging.holdout.TRUTH_V004_NAMES` and
+    Always the nine :data:`fiddler_crab.bridging.holdout.TRUTH_V004_NAMES` and
     ``profile`` (a table written before v005 has none and counts as
     ``'standard'``); ``category``, ``left_frames`` and ``right_frames`` only
     when both tables have them. So a v004 truth equals a v005 ``'standard'``
@@ -341,7 +341,7 @@ def promotion_check(current_by_gap: Sequence[dict], candidate_by_gap: Sequence[d
     Parameters
     ----------
     current_by_gap, candidate_by_gap : sequence of dict
-        Pooled per-gap rows (:func:`gap_bridging.holdout.pool_sweeps`) of the
+        Pooled per-gap rows (:func:`fiddler_crab.bridging.holdout.pool_sweeps`) of the
         current linker and the candidate: ``max_gap``, ``gap``, ``precision``,
         ``recall``.
     horizon : int
@@ -404,7 +404,7 @@ def compare_variants(variants: Mapping[str, Sequence[Path]], fold: str = 'test',
     through_gap : int
         Largest planted gap of the promotion check.
     rule_precision : float
-        Precision floor of :func:`gap_bridging.holdout.apply_rule`.
+        Precision floor of :func:`fiddler_crab.bridging.holdout.apply_rule`.
     baseline : str, optional
         Variant every other is checked against (default the first). The
         check runs at the baseline's chosen horizon, or at

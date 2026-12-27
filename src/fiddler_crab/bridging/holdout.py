@@ -24,10 +24,10 @@ planted halves match the side lengths of natural links (DEFECTS.md D-009).
 truth: per gap length, how many planted pairs were re-linked (recovered), how
 many planted halves were linked to something else (false_link) and how many
 were left alone (missed), plus the decoy and flicker outcomes.
-``run_holdout`` plants, runs :func:`gap_bridging.pipeline.run` and writes the
+``run_holdout`` plants, runs :func:`fiddler_crab.bridging.pipeline.run` and writes the
 scores. ``pool_sweeps`` sums the per-gap counts of several sweeps (seeds) and
 ``apply_rule`` picks the highest horizon whose pooled precision meets a floor
-at every planted gap (``bridge_gaps.py pool``).
+at every planted gap (``crab bridge pool``).
 
 All table work is pyarrow; rows and columns not touched by planting are kept
 byte-identical.
@@ -57,8 +57,8 @@ import pyarrow.parquet as pq
 from scipy.stats import beta
 
 # ----- local modules -----
-from gap_bridging import geometry, pipeline
-from gap_bridging.config import BridgeConfig
+from fiddler_crab.bridging import geometry, pipeline
+from fiddler_crab.bridging.config import BridgeConfig
 
 # ============================================================
 # CONSTANTS
@@ -1262,7 +1262,7 @@ def precision_lower_bound(successes: int, trials: int, level: float = POOL_LEVEL
 
 
 def read_by_gap(path: Path) -> List[dict]:
-    """Rows of a ``holdout_by_gap.csv`` (``bridge_gaps.py sweep``), counts as int."""
+    """Rows of a ``holdout_by_gap.csv`` (``crab bridge sweep``), counts as int."""
     with open(path, newline='') as handle:
         rows = list(csv.DictReader(handle))
     for row in rows:
