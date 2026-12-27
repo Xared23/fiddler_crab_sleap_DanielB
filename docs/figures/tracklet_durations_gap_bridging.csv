@@ -1,0 +1,9 @@
+panel,series,n_tracks,detections,median_span,weighted_median_span,share_detections_ge_300
+"Males, Cam 2_2",before,6718,242962,2.0,711.0,0.7067
+"Males, Cam 2_2",after,1604,242962,17.0,1067.0,0.864
+"Females, Cam 2_2",before,8395,234837,4.0,311.0,0.506
+"Females, Cam 2_2",after,1239,234837,55.0,888.0,0.8081
+"Females, Cam 2_2",pilot,1259,234837,48.0,900.0,0.8005
+"Females, Cam 2_3",before,7845,275758,4.0,461.0,0.5964
+"Females, Cam 2_3",after,1349,275758,54.0,887.0,0.8252
+"Females, Cam 2_3",pilot,1331,275758,45.0,1053.0,0.8246
