@@ -5,6 +5,18 @@ The project-root and dataset-root README entry points are short navigation
 pointers, not duplicate copies of the notes. Dependency documentation and hidden
 agent/tool configuration are deliberately excluded from this reorganization.
 
+## The pipeline: how it fits together and how to work on it
+
+- **[Architecture](ARCHITECTURE.md)**: the stages (predict, tracklets, gap bridging,
+  vision-model check, analysis), what each reads and writes, run files and
+  `crab run`, stage receipts, and the package layout.
+- **[Contributing](CONTRIBUTING.md)**: branches and pull requests into `sam`,
+  hand-offs, local checks, adding a stage, and what never to do.
+- **[Data policy](DATA.md)**: where outputs live, what git tracks (nothing new over 1 MB),
+  and how a reported result keeps its receipts.
+- [Frozen code (`legacy/`)](../legacy/README.md): code that produced committed
+  results, and the package copies that replace it.
+
 ## Active data, archive, and collaborator demo
 
 - **[Current data inventory, v004 archive, 300-frame demo and Git diagnosis](demo/PREPARATION.md)**
@@ -51,7 +63,8 @@ agent/tool configuration are deliberately excluded from this reorganization.
   (`jobs/female_gap_bridging_v001.slurm`); durations before and after:
   `crab analyze durations` ([figure](figures/tracklet_durations_gap_bridging.png)).
 - [A vision-model pass that stays independent of the female labels](handoff_v008/VLM_PLAN.md); step 1, the
-  [blind human labelling sample](../checks/female_blind_labels_v001/INSTRUCTIONS.md) — `crab review blind-sample`.
+  [blind human labelling sample](../checks/female_blind_labels_v001/INSTRUCTIONS.md) — `crab review blind-sample`;
+  the interface, calls and scoring — `crab vlm call`, `crab vlm score` (stub model only).
 
 ## New-model predictions and optional experimental tracking
 

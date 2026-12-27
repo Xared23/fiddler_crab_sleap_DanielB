@@ -9,7 +9,8 @@
 ## Outputs
 
 - [ ] No pipeline output changes (refactor, docs, tests).
-- [ ] Outputs change: attach before/after numbers or the receipt diff, and say which runs must be redone.
+- [ ] Outputs change: attach before/after numbers or the receipt diff (`STAGE_COMPLETE.json` of the
+      `crab run` stages affected), and say which runs must be redone.
 
 ## Checks
 
