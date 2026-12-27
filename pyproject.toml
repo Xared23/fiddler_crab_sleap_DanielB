@@ -120,20 +120,23 @@ warn_unused_ignores = true
 warn_redundant_casts = true
 ignore_missing_imports = true
 
-# Moved in phase 3a from scripts/gap_bridging without edits beyond imports; they
-# carry type errors from before the package existed (mostly pandas-stubs
-# arithmetic in audit.py and Optional arguments in holdout.py). Remove a module
-# from this list when it is cleaned; new modules are never added.
+# Moved from scripts/ (phase 3a: gap_bridging; 3b: female_gap_link,
+# female_identity_sheets) without edits beyond imports; they carry type errors
+# from before the package existed (mostly pandas-stubs scalar unions and
+# arithmetic, e.g. in audit.py, and Optional arguments in holdout.py). Remove a
+# module from this list when it is cleaned; new modules are never added.
 [[tool.mypy.overrides]]
 module = [
     "fiddler_crab.bridging.audit",
     "fiddler_crab.bridging.candidates",
     "fiddler_crab.bridging.cli",
     "fiddler_crab.bridging.compare",
+    "fiddler_crab.bridging.female_link",
     "fiddler_crab.bridging.figures",
     "fiddler_crab.bridging.holdout",
     "fiddler_crab.bridging.labels",
     "fiddler_crab.bridging.train",
+    "fiddler_crab.review.identity_sheets",
 ]
 ignore_errors = true
 

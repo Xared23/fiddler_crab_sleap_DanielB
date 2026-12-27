@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Tests for scripts/female_gap_obs.py and scripts/female_gap_bridge_eval.py.
+Tests for fiddler_crab.tracklets.female_obs and fiddler_crab.analysis.female_agreement.
 
 Sam Dawley
 12/2026
@@ -12,7 +12,6 @@ Sam Dawley
 # ============================================================
 
 # ----- standard library -----
-import sys
 from pathlib import Path
 from typing import List
 
@@ -21,16 +20,17 @@ import numpy as np
 import pandas as pd
 
 # ----- testing -----
+import pytest
 from hypothesis import given, settings
 from hypothesis import strategies as st
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-import female_gap_bridge_eval as ev  # noqa: E402
-import female_gap_obs as fo  # noqa: E402
-from fiddler_crab.bridging import geometry  # noqa: E402
-from fiddler_crab.bridging.config import BridgeConfig  # noqa: E402
+from fiddler_crab.analysis import female_agreement as ev
+from fiddler_crab.bridging import geometry
+from fiddler_crab.bridging.config import BridgeConfig
+from fiddler_crab.io.schema import OBS_SCHEMA
+from fiddler_crab.paths import PROJECT_ROOT
+from fiddler_crab.tracklets import female_obs as fo
 
 # ============================================================
 # HELPERS
@@ -172,3 +172,63 @@ def test_agreement_empty_links_leave_everything_open():
     res = ev.agreement(tl, pd.DataFrame({"tracklet_a": [], "tracklet_b": []}))
     assert res["fill"]["open"] == 1 and res["burrow"]["open"] == 1
     assert res["new"]["links"] == 0
+
+# ============================================================
+# PILOT FOLDER I/O (tests/fixtures/female_cam2_3_20400_20600)
+# ============================================================
+
+FIXTURE = PROJECT_ROOT / "tests/fixtures/female_cam2_3_20400_20600"
+
+
+def test_load_window_keeps_real_points_in_the_window() -> None:
+    """Only real points inside [f0, f1) are kept, each with a run id; tracks are all listed."""
+    real, tracks = fo.load_window(FIXTURE, 20440, 20520)
+    assert len(real) > 0 and real["frame"].between(20440, 20519).all()
+    assert (real["kind"] == "real").all() and (real["run"] >= 0).all()
+    assert set(real["track"]) <= set(tracks["track"])
+    with pytest.raises(AssertionError):
+        fo.load_window(FIXTURE, 20500, 20500)
+
+
+def test_load_raw_covers_every_frame_and_needs_its_chunks() -> None:
+    """Raw detections exist on every window frame; a window past the slice has no chunk."""
+    raw = fo.load_raw(FIXTURE, 20410, 20450)                 # spans two chunks
+    assert raw["frame"].min() == 20410 and raw["frame"].max() == 20449
+    assert raw["frame"].nunique() == 40 and np.isfinite(raw[["x", "y", "score"]]).all().all()
+    with pytest.raises(FileNotFoundError):
+        fo.load_raw(FIXTURE, 20600, 20640)
+
+
+def test_observation_table_on_the_fixture_follows_the_schema() -> None:
+    """Every raw row becomes one observation; accepted rows are exactly the tracked ones."""
+    real, tracks = fo.load_window(FIXTURE, 20400, 20480)
+    raw = fo.mark_tracked(fo.load_raw(FIXTURE, 20400, 20480), real)
+    table = fo.observation_table("Crab_Cam_2_3", raw, real)
+    assert table.schema.equals(OBS_SCHEMA) and table.num_rows == len(raw)
+    accepted = table.column("accepted_for_tracking").to_pylist()
+    assert sum(accepted) == len(real) == int((raw["point"] >= 0).sum())
+
+
+def write_run(run_dir: Path, decisions: List[str]) -> None:
+    """A minimal `crab bridge run` folder: links with ``decisions`` and two trajectories."""
+    run_dir.mkdir(parents=True)
+    n = len(decisions)
+    pd.DataFrame({"tracklet_a": [f"a{i}" for i in range(n)], "tracklet_b": [f"b{i}" for i in range(n)],
+                  "gap_frames": list(range(1, n + 1)), "decision": decisions}).to_parquet(run_dir / "links.parquet")
+    pd.DataFrame({"n_tracklets": [2, 1], "trajectory_status": ["bridged", "single"]}).to_parquet(
+        run_dir / "trajectories.parquet")
+
+
+def test_load_links_keeps_linked_rows_and_counts_trajectories(tmp_path: Path) -> None:
+    """Only `linked` decisions are links; trajectory statuses are counted."""
+    write_run(tmp_path / "run", ["linked", "rejected_cost", "linked"])
+    links = ev.load_links(tmp_path / "run")
+    assert links["tracklet_a"].tolist() == ["a0", "a2"]
+    assert ev.trajectory_counts(tmp_path / "run") == {"trajectories": 2,
+                                                       "status": {"bridged": 1, "single": 1}}
+    write_run(tmp_path / "none", ["rejected_cost"])
+    with pytest.raises(AssertionError, match="no linked rows"):
+        ev.load_links(tmp_path / "none")
+    with pytest.raises(AssertionError, match="no links.parquet"):
+        ev.load_links(tmp_path)
+

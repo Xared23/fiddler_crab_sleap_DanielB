@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Tests for scripts/female_identity_sheets.py (gap finding and sampling; no video).
+Tests for fiddler_crab.review.identity_sheets (gap finding and sampling; no video).
 
 Sam Dawley
 12/2026
@@ -12,7 +12,6 @@ Sam Dawley
 # ============================================================
 
 # ----- standard library -----
-import sys
 from pathlib import Path
 from typing import List
 
@@ -22,13 +21,11 @@ import pandas as pd
 import pytest
 
 # ----- testing -----
-from hypothesis import given, settings
+from hypothesis import example, given, settings
 from hypothesis import strategies as st
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-import female_identity_sheets as s  # noqa: E402
+from fiddler_crab.review import identity_sheets as s
 
 # ============================================================
 # HELPERS
@@ -117,3 +114,65 @@ def test_tile_frames_brackets_the_gap(f0, gap):
 def test_tile_frames_refuses_no_gap():
     with pytest.raises(AssertionError):
         s.tile_frames(10, 11)
+
+# ============================================================
+# VIDEO AND DRAWING
+# ============================================================
+
+
+def test_decode_frames_returns_exact_frames(grey_video: Path, frame_index) -> None:
+    """Scattered and repeated requests each decode the frame they name."""
+    want = [150, 0, 13, 12, 199, 13]
+    got = s.decode_frames(grey_video, want)
+    assert sorted(got) == sorted(set(want))
+    assert all(frame_index(rgb) == f for f, rgb in got.items())
+
+
+@settings(max_examples=60, deadline=None)
+@given(cx=st.floats(-100, 200), cy=st.floats(-100, 150))
+@example(cx=-90.0, cy=-90.0)
+def test_draw_tile_marks_only_inside(cx: float, cy: float) -> None:
+    """The tile is CROP * SCALE square; a mark at the centre is drawn, one far away is not."""
+    rgb = np.zeros((64, 96, 3), np.uint8)
+    side = s.CROP * s.SCALE
+    plain = s.draw_tile(rgb, (cx, cy), [], "")
+    marked = s.draw_tile(rgb, (cx, cy), [(cx, cy, "real"), (cx + 10 ** 4, cy, "other")], "")
+    assert plain.shape == marked.shape == (side, side, 3)
+    red = (marked[..., 2] == 255) & (marked[..., 1] == 0) & (marked[..., 0] == 0)
+    assert red.any() and not ((plain[..., 2] == 255) & (plain[..., 1] == 0)).any()
+
+
+def test_event_row_one_tile_per_frame_and_absent_label() -> None:
+    """A gap row has one tile per tile_frames entry; frames without the track still render."""
+    ev = pd.Series({"track": 1, "f0": 40, "f1": 52, "x0": 30.0, "y0": 20.0})
+    frames = s.tile_frames(40, 52)
+    points = pd.DataFrame({"track": [1] * 3 + [2], "frame": [frames[0], 40, 52, 40],
+                           "x": [30.0, 31.0, 35.0, 60.0], "y": [20.0, 21.0, 22.0, 10.0],
+                           "kind": ["real", "real", "interp", "real"]})
+    imgs = {f: np.full((64, 96, 3), 90, np.uint8) for f in frames}
+    tiles = s.event_row(ev, points, imgs)
+    assert len(tiles) == len(frames)
+    assert all(x.shape == (s.CROP * s.SCALE,) * 2 + (3,) for x in tiles)
+
+
+def test_write_sheet_size(tmp_path: Path) -> None:
+    """Rows of different length are padded to the widest, beside a 300 px label column."""
+    import cv2
+
+    side = s.CROP * s.SCALE
+    tile = np.zeros((side, side, 3), np.uint8)
+    s.write_sheet(tmp_path / "sheet.jpg", [[tile] * 3, [tile]], ["a\nb", "c"])
+    img = cv2.imread(str(tmp_path / "sheet.jpg"))
+    assert img.shape == (2 * (side + 4), 300 + 3 * (side + 4), 3)
+    with pytest.raises(AssertionError):
+        s.write_sheet(tmp_path / "bad.jpg", [[tile]], [])
+
+
+@pytest.mark.parametrize("centre", [(-90.0, -90.0), (300.0, 20.0), (40.0, 500.0)])
+def test_regression_D026_draw_tile_centre_off_the_frame(centre) -> None:
+    """A centre more than half a crop outside the frame gives an all-padding tile, not a crash."""
+    side = s.CROP * s.SCALE
+    tile = s.draw_tile(np.full((64, 96, 3), 200, np.uint8), centre, [], "")
+    assert tile.shape == (side, side, 3)
+    assert (tile[: side - 30] == 40).all()          # padding grey above the label line
+

@@ -257,8 +257,12 @@ def load_json(path: Path, default: object) -> object:
 def scan(root: Path, pathmap: Dict[str, str]) -> Lock:
     """Lockfile content derived from every receipt on disk."""
     tracked = tracked_files(root)
-    receipts = sorted(p for p in tracked if is_receipt(p) and (root / p).is_file())
+    # The lockfile is derived from the receipts, so it must not count as one:
+    # it would vouch for its own pins after their real receipts are gone (D-025).
+    receipts = sorted(p for p in tracked
+                      if is_receipt(p) and p != LOCK_PATH and (root / p).is_file())
     assert receipts, "no receipts on disk"
+    assert LOCK_PATH not in receipts
     digests: Dict[str, str] = {}
     recorded: Dict[str, Set[str]] = {}
     lock = Lock()

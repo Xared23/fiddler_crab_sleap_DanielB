@@ -168,7 +168,8 @@ def draw_tile(rgb: np.ndarray, centre: Tuple[float, float], marks: List[Tuple[fl
     x0, y0 = int(round(centre[0])) - CROP // 2, int(round(centre[1])) - CROP // 2
     c = np.full((CROP, CROP, 3), 40, np.uint8)
     sx0, sy0, sx1, sy1 = max(x0, 0), max(y0, 0), min(x0 + CROP, w), min(y0 + CROP, h)
-    c[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0] = rgb[sy0:sy1, sx0:sx1]
+    if sx1 > sx0 and sy1 > sy0:         # no overlap: keep the padding (D-026)
+        c[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0] = rgb[sy0:sy1, sx0:sx1]
     t = cv2.cvtColor(cv2.resize(c, (CROP * SCALE, CROP * SCALE), interpolation=cv2.INTER_CUBIC),
                      cv2.COLOR_RGB2BGR)
     for x, y, kind in marks:
@@ -223,7 +224,7 @@ def write_sheet(path: Path, rows: List[List[np.ndarray]], labels: List[str]) -> 
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser = argparse.ArgumentParser(prog="crab review identity-sheets", description=__doc__.split("\n\n")[0])
 
     # ----- required -----
     parser.add_argument("--pilot", type=Path, required=True, help="folder with tracks.csv, track_points.csv.gz")

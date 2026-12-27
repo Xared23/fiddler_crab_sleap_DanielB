@@ -18,7 +18,7 @@ uv sync --extra train          # project + dev tools (pytest, ruff, mypy, ...) +
 | Check | Command | Time |
 |---|---|---|
 | Lint | `.venv/bin/ruff check .` | 1 s |
-| Types | `.venv/bin/mypy` (checks `src/fiddler_crab`; modules moved in phase 3a are listed in `[[tool.mypy.overrides]]` until cleaned) | 10 s |
+| Types | `.venv/bin/mypy` (checks `src/fiddler_crab`; modules moved with pre-existing errors are listed in `[[tool.mypy.overrides]]` until cleaned) | 10 s |
 | Tests, as in CI | `.venv/bin/python -m pytest -n 4 -m "not data and not gpu"` | about 1 min |
 | Coverage, as in CI | add `--cov` to the test command (fails below the 92 % floor) | about 1 min |
 | Golden outputs | `.venv/bin/python -m pytest -m golden` | about 1 min |
@@ -34,8 +34,10 @@ process over about 25 CPU-minutes gets killed.
 Registered in `pyproject.toml` and enforced with `--strict-markers`:
 
 - `slow`: more than a few seconds; still runs in CI.
-- `golden`: pins reference outputs (the 300-frame demo bridging result, and
-  from phase 3 the legacy-equivalence checks). It has its own CI job.
+- `golden`: pins reference outputs: the 300-frame male demo bridging result,
+  the female path on the 200-frame pilot slice (`tests/bridging/test_female_golden.py`),
+  and the copies of pinned code (`tests/test_receipts_equivalence.py`,
+  `tests/test_schema_equivalence.py`). It has its own CI job.
 - `data(*paths)`: needs project-relative files a CI checkout does not have.
   `@pytest.mark.data("crab_vids/Crab_Cam_2_3.mp4")` skips the test when the
   file is absent. With `CRAB_REQUIRE_DATA=1` the skip becomes a failure, so a
@@ -62,6 +64,9 @@ which cannot be edited:
 - Test inputs: synthetic generators (`tests/bridging/gap_bridging_fixtures.py`), the
   tracked 300-frame demo (`demo/crab_cam2_2_middle_300/observations.parquet`),
   or small files under `tests/fixtures/` (git-tracked, under 10 MB in total).
+  `tests/fixtures/female_cam2_3_20400_20600/` (1.4 MB) is frames 20400–20600 of
+  the Cam 2_3 v008 female pilot, cut by `tools/make_female_fixture.py`, which
+  records its sources' sha256 in `SOURCE.json` and rebuilds it byte for byte.
 
 ## Lint rules
 

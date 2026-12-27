@@ -6,167 +6,167 @@
       "docs/handoff_v008/SHA256SUMS"
     ],
     [
-      "configs/prediction/grace_tests_1000_v001.json",
+      "legacy/configs/prediction/grace_tests_1000_v001.json",
       "6af36d0ac3fcecacd39c12cf0413c0fc07ed865dcd2da7439ccc30690b5c1c2a",
       "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
     ],
     [
-      "configs/prediction/threshold_tests_200_v001.json",
+      "legacy/configs/prediction/threshold_tests_200_v001.json",
       "5c5939717eef182e55fc74c4cbe399c57c3f9cbf3e74eefec97c1d03c8f5590d",
       "predictions/test_runs/threshold_261015_2000_15641165/RUN_MANIFEST.json"
     ],
     [
-      "della_centered_instance_config_dan_v004.yaml",
-      "18dbdad3e8abc085ebb05e8c297ba62ed3a762ff4ae6606b1b8d3bad65b9ae1b",
-      "data/labels/v007_19f/manifest.json"
-    ],
-    [
-      "della_centroid_config_dan_v004.yaml",
-      "26be5fc88ead2fa26290c9c7fe4a837ffcfec3f3f7e1e15661bd06ade220bcdb",
-      "data/labels/v007_19f/manifest.json"
-    ],
-    [
-      "jobs/predict_grace_tests.sh",
+      "legacy/jobs/predict_grace_tests.sh",
       "5b4d4c80d138f7bf945a85c8058a6db515471e055f461be1e15393c3b9387985",
       "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
     ],
     [
-      "jobs/predict_threshold_tests.sh",
+      "legacy/jobs/predict_threshold_tests.sh",
       "cfdf4cc784b18157191285ce129ef65ba5992e1ac8e5acefb2292fdcfeb16c27",
       "predictions/test_runs/threshold_261015_2000_15641165/RUN_MANIFEST.json"
     ],
     [
-      "scripts/gputest_predict.py",
+      "legacy/root/della_centered_instance_config_dan_v004.yaml",
+      "18dbdad3e8abc085ebb05e8c297ba62ed3a762ff4ae6606b1b8d3bad65b9ae1b",
+      "data/labels/v007_19f/manifest.json"
+    ],
+    [
+      "legacy/root/della_centroid_config_dan_v004.yaml",
+      "26be5fc88ead2fa26290c9c7fe4a837ffcfec3f3f7e1e15661bd06ade220bcdb",
+      "data/labels/v007_19f/manifest.json"
+    ],
+    [
+      "legacy/scripts/gputest_predict.py",
       "42e1c48fd69e645683b437f260e23ca16e0efef0eeaf54da5639b1ba8d729892",
       "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json"
     ],
     [
-      "scripts/gputest_predict.py",
+      "legacy/scripts/gputest_predict.py",
       "42e1c48fd69e645683b437f260e23ca16e0efef0eeaf54da5639b1ba8d729892",
       "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json"
     ],
     [
-      "scripts/gputest_predict.py",
+      "legacy/scripts/gputest_predict.py",
       "42e1c48fd69e645683b437f260e23ca16e0efef0eeaf54da5639b1ba8d729892",
       "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
     ],
     [
-      "scripts/grace_prediction_tests.py",
+      "legacy/scripts/grace_prediction_tests.py",
       "1b250fc12b1df10a540e2295b87cd77668833133ea6a5d51cb8517e29564390f",
       "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
     ],
     [
-      "scripts/threshold_prediction_tests.py",
+      "legacy/scripts/threshold_prediction_tests.py",
       "81bd3547c0dc515ffc80a909db36495dcfaaa7808df16abd9660ea03c0b3967e",
       "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
     ],
     [
-      "scripts/threshold_prediction_tests.py",
+      "legacy/scripts/threshold_prediction_tests.py",
       "965236ffc847b4c2e38ebf43a53cb2911ce073141ef307bf34bf8c49a851a121",
       "predictions/test_runs/threshold_261015_2000_15641165/RUN_MANIFEST.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "checks/v007_19f/PREFLIGHT_COMPLETE.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "checks/v007_19f/milestones_75_100/APPROVED.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/centered/manifest.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/centroid/checkpoint_extension_active.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/centroid/manifest.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/centroid/milestones/epoch_0075/manifest.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/centroid/milestones/epoch_0100/manifest.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/pauses/step_00021212/centered_best/manifest.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/pauses/step_00021212/centroid_best/manifest.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json"
     ],
     [
-      "scripts/train_versioned.py",
+      "legacy/scripts/train_versioned.py",
       "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674",
       "models/v007_19f/pauses/step_00021212/centroid_latest/manifest.json"
     ],
     [
-      "tests/test_grace_prediction_tests.py",
+      "legacy/tests/test_grace_prediction_tests.py",
       "4ad89b391622fa53dd692f5cdd377559f6d0fdf861ecc64bc140ec15c2a6a6d1",
       "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
     ],
     [
-      "tests/test_prediction_run.py",
+      "legacy/tests/test_prediction_run.py",
       "1c24a917d2d73448e74106aed55dd92d5448bfa89f5a9c7f685e786544a8e5f1",
       "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json"
     ],
     [
-      "tests/test_prediction_run.py",
+      "legacy/tests/test_prediction_run.py",
       "1c24a917d2d73448e74106aed55dd92d5448bfa89f5a9c7f685e786544a8e5f1",
       "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json"
     ],
     [
-      "tests/test_prediction_run.py",
+      "legacy/tests/test_prediction_run.py",
       "1c24a917d2d73448e74106aed55dd92d5448bfa89f5a9c7f685e786544a8e5f1",
       "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
     ],
     [
-      "tests/test_threshold_prediction_tests.py",
+      "legacy/tests/test_threshold_prediction_tests.py",
       "37eac089a3e3ecf0e79c647e05e6f218f4705cb3f965c0c87608d23d350faa33",
       "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
     ],
     [
-      "tests/test_threshold_prediction_tests.py",
+      "legacy/tests/test_threshold_prediction_tests.py",
       "37eac089a3e3ecf0e79c647e05e6f218f4705cb3f965c0c87608d23d350faa33",
       "predictions/test_runs/threshold_261015_2000_15641165/RUN_MANIFEST.json"
     ]
@@ -174,22 +174,19 @@
   "pinned": {
     "analyses/crab_counts_v001/crab_counts_over_time.ipynb": {
       "receipts": [
-        "analyses/crab_counts_v001/run_15635974/COMPLETE.json",
-        "legacy/PINS.json"
+        "analyses/crab_counts_v001/run_15635974/COMPLETE.json"
       ],
       "sha256": "02840e357ef0adeb1b5bfac8f94f7a22033bbc0569d4b3d810df4eb64438a558"
     },
     "analyses/crab_counts_v001/execute_notebook.py": {
       "receipts": [
-        "analyses/crab_counts_v001/run_15635974/COMPLETE.json",
-        "legacy/PINS.json"
+        "analyses/crab_counts_v001/run_15635974/COMPLETE.json"
       ],
       "sha256": "158b4b5eed01f37a4332e6ddeaecb7663b3909d4cbac3d1f880df36eebfc367d"
     },
     "analyses/crab_counts_v001/run.sh": {
       "receipts": [
-        "analyses/crab_counts_v001/run_15635974/COMPLETE.json",
-        "legacy/PINS.json"
+        "analyses/crab_counts_v001/run_15635974/COMPLETE.json"
       ],
       "sha256": "f1146d1c344d81ea2eb5d9c134278bb3d7fa77153f58da116dafbdd6a5afb867"
     },
@@ -328,29 +325,25 @@
     "analyses/male_particle_eda_v001/analysis.py": {
       "receipts": [
         "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json",
-        "analyses/male_particle_eda_v001/run_15600144/provenance.json",
-        "legacy/PINS.json"
+        "analyses/male_particle_eda_v001/run_15600144/provenance.json"
       ],
       "sha256": "ec4908b98c734143019469f0b8d6b1191167200b070b07a902b5960e8caa4c18"
     },
     "analyses/male_particle_eda_v001/finalize_report.py": {
       "receipts": [
-        "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json",
-        "legacy/PINS.json"
+        "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json"
       ],
       "sha256": "35afe1e9b0c3c364790cb4d00d7eec818a1f07c6b43988654a514035460c6c82"
     },
     "analyses/male_particle_eda_v001/finalize_report.sh": {
       "receipts": [
-        "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json",
-        "legacy/PINS.json"
+        "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json"
       ],
       "sha256": "7729d5fe2f5a614b0e6dfb99be264407b236486609f0488379939525c138bd27"
     },
     "analyses/male_particle_eda_v001/report.py": {
       "receipts": [
-        "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json",
-        "legacy/PINS.json"
+        "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json"
       ],
       "sha256": "d611f064d79b20be00c4f0837de9278a9180b2a322f6056505b747e778d18d0b"
     },
@@ -525,8 +518,7 @@
     "analyses/male_particle_eda_v001/run.sh": {
       "receipts": [
         "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json",
-        "analyses/male_particle_eda_v001/run_15600144/provenance.json",
-        "legacy/PINS.json"
+        "analyses/male_particle_eda_v001/run_15600144/provenance.json"
       ],
       "sha256": "e325fb1bd55207b12075a59dd6a47b527106db890487f15143f359a88621611b"
     },
@@ -1001,8 +993,7 @@
     "analyses/male_particle_eda_v001/test_analysis.py": {
       "receipts": [
         "analyses/male_particle_eda_v001/report_15600418/COMPLETE.json",
-        "analyses/male_particle_eda_v001/run_15600144/provenance.json",
-        "legacy/PINS.json"
+        "analyses/male_particle_eda_v001/run_15600144/provenance.json"
       ],
       "sha256": "23918123a568b55a5b10ef1beddbfb5e1610b3b792f5246f264176887a933a99"
     },
@@ -1270,11 +1261,16 @@
       ],
       "sha256": "353c0621b122b0227b5b02f1a8f996760a53e342f52c5c9bc45fd221013ddeb3"
     },
+    "checks/female_temporal_v008_cam2_3_full/tracks.csv": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "002b94e133eefd29e49018c317d7fe12fd2573d49b1ee133d86f1ea99781d16c"
+    },
     "checks/female_temporal_v008_cam2_3_pilot_window/burrows_overlay_zoom.jpg": {
       "receipts": [
         "docs/handoff_v008/SHA256SUMS",
-        "docs/handoff_v008/SHA256SUMS.repo",
-        "legacy/PINS.json"
+        "docs/handoff_v008/SHA256SUMS.repo"
       ],
       "sha256": "78b361cb3c69543ccf9397f458012a08bc52199cf218d1e8ff3b984e27c89b36"
     },
@@ -1284,7 +1280,6 @@
         "checks/v007_19f/milestones_75_100/INSTALLED.json",
         "checks/v007_19f/milestones_75_100/tests.json",
         "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
-        "legacy/PINS.json",
         "models/v007_19f/centroid/checkpoint_extension_active.json",
         "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
         "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
@@ -1298,7 +1293,6 @@
       "receipts": [
         "checks/v007_19f/PREFLIGHT_COMPLETE.json",
         "checks/v007_19f/milestones_75_100/APPROVED.json",
-        "legacy/PINS.json",
         "models/v007_19f/centered/manifest.json",
         "models/v007_19f/centroid/checkpoint_extension_active.json",
         "models/v007_19f/centroid/manifest.json",
@@ -1315,16 +1309,6 @@
       ],
       "sha256": "a64c125505f65cb2ce2c958d4b87271572265915f265926fe7fc8719d99be674"
     },
-    "configs/prediction/v007_best_body_first_v001.json": {
-      "receipts": [
-        "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
-        "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
-        "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json",
-        "predictions/test_runs/threshold_261015_2000_15641165/RUN_MANIFEST.json",
-        "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
-      ],
-      "sha256": "a199c3242db91518ed50a2df87adca462fe6106b37ad3b82b8a2da185d907737"
-    },
     "configs/tracking/body_first_v001.yaml": {
       "receipts": [
         "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
@@ -1334,31 +1318,6 @@
         "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
       ],
       "sha256": "ceac2f7f59d387cca49178b466f7200d8def8cd3827863460c180127cbb342d0"
-    },
-    "configs/v007_19f/centered.yaml": {
-      "receipts": [
-        "data/labels/v007_19f/DATASET_COMPLETE.json"
-      ],
-      "sha256": "d946bc5d9f99d959eb9719c3be60c0ff5a4c9ce79bfb54a3088c049d894974a3"
-    },
-    "configs/v007_19f/centroid.yaml": {
-      "receipts": [
-        "data/labels/v007_19f/DATASET_COMPLETE.json"
-      ],
-      "sha256": "425162140b28a9c0f741d248d488cdc1d74b04c991d662463780f8d68fd62713"
-    },
-    "configs/v007_19f/run.yaml": {
-      "receipts": [
-        "checks/v007_19f/PREFLIGHT_COMPLETE.json",
-        "checks/v007_19f/milestones_75_100/APPROVED.json",
-        "models/v007_19f/centroid/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
-        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json"
-      ],
-      "sha256": "cc88bf6d9cead370c4809bfe187dfbfe8a06dd245aabdc300cc732eb679ae8ef"
     },
     "data/labels/burrows/BurrowLabels3.slp": {
       "receipts": [
@@ -1704,15 +1663,177 @@
       ],
       "sha256": "dbfab43b4311bb53df21a8de40ff856bcc25ba2165ceb4d5a35a82a02a6a30d0"
     },
-    "jobs/replace_crab_demo_2000.sh": {
+    "legacy/configs/prediction/v007_best_body_first_v001.json": {
+      "receipts": [
+        "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
+        "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
+        "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json",
+        "predictions/test_runs/threshold_261015_2000_15641165/RUN_MANIFEST.json",
+        "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
+      ],
+      "sha256": "a199c3242db91518ed50a2df87adca462fe6106b37ad3b82b8a2da185d907737"
+    },
+    "legacy/configs/v007_19f/centered.yaml": {
+      "receipts": [
+        "data/labels/v007_19f/DATASET_COMPLETE.json"
+      ],
+      "sha256": "d946bc5d9f99d959eb9719c3be60c0ff5a4c9ce79bfb54a3088c049d894974a3"
+    },
+    "legacy/configs/v007_19f/centroid.yaml": {
+      "receipts": [
+        "data/labels/v007_19f/DATASET_COMPLETE.json"
+      ],
+      "sha256": "425162140b28a9c0f741d248d488cdc1d74b04c991d662463780f8d68fd62713"
+    },
+    "legacy/configs/v007_19f/run.yaml": {
+      "receipts": [
+        "checks/v007_19f/PREFLIGHT_COMPLETE.json",
+        "checks/v007_19f/milestones_75_100/APPROVED.json",
+        "models/v007_19f/centroid/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
+        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json"
+      ],
+      "sha256": "cc88bf6d9cead370c4809bfe187dfbfe8a06dd245aabdc300cc732eb679ae8ef"
+    },
+    "legacy/jobs/replace_crab_demo_2000.sh": {
       "receipts": [
         "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
       ],
       "sha256": "8b6e4a8e88b97781b37fcd473ed5c93489b9b931ed3d0232405edcd574f32167"
     },
+    "legacy/scripts/chunk_crab_demo.py": {
+      "receipts": [
+        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
+      ],
+      "sha256": "ef9c5849965d27b3cf274fbfc0a927af90226ba1420f4a3bf328059bbd6af5a1"
+    },
+    "legacy/scripts/gputest_train.py": {
+      "receipts": [
+        "checks/v007_19f/PREFLIGHT_COMPLETE.json",
+        "checks/v007_19f/milestones_75_100/APPROVED.json",
+        "checks/v007_19f/milestones_75_100/tests.json",
+        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
+        "models/v007_19f/centered/manifest.json",
+        "models/v007_19f/centroid/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/manifest.json",
+        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0075/manifest.json",
+        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0100/manifest.json",
+        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
+        "models/v007_19f/pauses/step_00021212/centered_best/manifest.json",
+        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/centroid_best/manifest.json",
+        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/centroid_latest/manifest.json"
+      ],
+      "sha256": "9c6ff986179475b2292f99bebfcf3d8f7fdcd4976ca1cf8a4f82e9f8d0133d56"
+    },
+    "legacy/scripts/grace_tracklets.py": {
+      "receipts": [
+        "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
+      ],
+      "sha256": "eb3bcc67aebf72a38f2207494725b881c3e74be72fc002356649b870c95cae56"
+    },
+    "legacy/scripts/milestone_checkpoints.py": {
+      "receipts": [
+        "checks/v007_19f/milestones_75_100/APPROVED.json",
+        "checks/v007_19f/milestones_75_100/tests.json",
+        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
+        "models/v007_19f/centroid/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
+        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json"
+      ],
+      "sha256": "735ffae91de2ae502238d88c833b2c0a42cb1c49853628c81353b7f926113170"
+    },
+    "legacy/scripts/prediction_run.py": {
+      "receipts": [
+        "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
+        "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
+        "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
+      ],
+      "sha256": "e3bebb8061aed99ae782f6595d7062665e0e2b54e4473eb25a32b5a9b5edaa0d"
+    },
+    "legacy/scripts/prepare_crab_demo.py": {
+      "receipts": [
+        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
+      ],
+      "sha256": "7e5e660353f919b923568eee2538c0208638e4ca45a8ac650272e567b4387228"
+    },
+    "legacy/scripts/publish_existing_crab_demo.py": {
+      "receipts": [
+        "demo/crab_cam2_2_middle_300/DEMO_COMPLETE.json"
+      ],
+      "sha256": "7a1cca7d5366629f0bedac02a0ff1cc4868a980bf7f511a79e81f64b18f73abd"
+    },
+    "legacy/scripts/replace_crab_demo_2000.py": {
+      "receipts": [
+        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
+      ],
+      "sha256": "8ada103a5aa92b698dcb0c15de2dfef624141c8769de5f4cad33d4f631c62241"
+    },
+    "legacy/scripts/train_versioned.py": {
+      "receipts": [
+        "checks/v007_19f/milestones_75_100/APPROVED.json",
+        "checks/v007_19f/milestones_75_100/tests.json",
+        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
+        "models/v007_19f/centroid/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
+        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json"
+      ],
+      "sha256": "0f447b1d0be3a296969dbff0eaae55bb89dd6fd5760406bf713ce78337e8fd60"
+    },
+    "legacy/scripts/train_versioned_chain.sh": {
+      "receipts": [
+        "checks/v007_19f/PREFLIGHT_COMPLETE.json",
+        "checks/v007_19f/milestones_75_100/APPROVED.json",
+        "checks/v007_19f/milestones_75_100/tests.json",
+        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
+        "models/v007_19f/centered/manifest.json",
+        "models/v007_19f/centroid/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/manifest.json",
+        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0075/manifest.json",
+        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
+        "models/v007_19f/centroid/milestones/epoch_0100/manifest.json",
+        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
+        "models/v007_19f/pauses/step_00021212/centered_best/manifest.json",
+        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/centroid_best/manifest.json",
+        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json",
+        "models/v007_19f/pauses/step_00021212/centroid_latest/manifest.json"
+      ],
+      "sha256": "60c8dc0292dbdcd97b01bb68ecc02b324d088afb169daa7f09b1e96b1f7a9ffb"
+    },
+    "legacy/tests/test_crab_demo.py": {
+      "receipts": [
+        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
+      ],
+      "sha256": "ca46b87a7ae50295fdc1ef5f6de2a125040ea5fe16fba99a7552a69ec74b25c0"
+    },
+    "legacy/tests/test_crab_demo_chunks.py": {
+      "receipts": [
+        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
+      ],
+      "sha256": "7897f2d8af1e9d76be1f4838dab491a85067a524a727dbe09e58be890cb40790"
+    },
+    "legacy/tests/test_milestone_checkpoints.py": {
+      "receipts": [
+        "checks/v007_19f/milestones_75_100/tests.json"
+      ],
+      "sha256": "a981d5c47c3735e8c40890572687404fb5865dd9580ded6e8c33480ff1b55605"
+    },
     "models/v007_19f/centered/initial_config.yaml": {
       "receipts": [
-        "legacy/PINS.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json"
       ],
       "sha256": "42b6192779d396ede9e5d39cbdbbe2254d707653e4aef97d727035c23fda6928"
@@ -1721,7 +1842,6 @@
       "receipts": [
         "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
         "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
-        "legacy/PINS.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
         "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json",
         "predictions/test_runs/threshold_261015_2000_15641165/RUN_MANIFEST.json",
@@ -1731,14 +1851,12 @@
     },
     "models/v007_19f/centered/training_log.csv": {
       "receipts": [
-        "legacy/PINS.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json"
       ],
       "sha256": "50cefc62e525e79477fefff9f1374e7be952ba7926717f5f587ea9980f07e9d7"
     },
     "models/v007_19f/centroid/initial_config.yaml": {
       "receipts": [
-        "legacy/PINS.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json"
       ],
       "sha256": "a373dc39d8eba3120e22da01ffa4a22c137c62d8571521e9c7a5ee9fa1f98668"
@@ -1747,7 +1865,6 @@
       "receipts": [
         "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
         "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
-        "legacy/PINS.json",
         "models/v007_19f/centroid/milestones/epoch_0075/snapshot.json",
         "models/v007_19f/centroid/milestones/epoch_0100/snapshot.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
@@ -1761,7 +1878,6 @@
       "receipts": [
         "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
         "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
-        "legacy/PINS.json",
         "models/v007_19f/centroid/milestones/epoch_0075/snapshot.json",
         "models/v007_19f/centroid/milestones/epoch_0100/snapshot.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
@@ -1775,7 +1891,6 @@
       "receipts": [
         "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
         "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
-        "legacy/PINS.json",
         "models/v007_19f/centroid/milestones/epoch_0075/snapshot.json",
         "models/v007_19f/centroid/milestones/epoch_0100/snapshot.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
@@ -1787,7 +1902,6 @@
     },
     "models/v007_19f/centroid/training_log.csv": {
       "receipts": [
-        "legacy/PINS.json",
         "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json"
       ],
       "sha256": "5ae3e6e1d5fa1714d398896605dc5dcd4c45e8789f0e7e6f3696b1655b9ebed0"
@@ -2272,40 +2386,6 @@
       ],
       "sha256": "35d859cb43975dc589e3fd6cc9f1507bcbb99a31e8ec16546bde04bbbe743371"
     },
-    "scripts/chunk_crab_demo.py": {
-      "receipts": [
-        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
-      ],
-      "sha256": "ef9c5849965d27b3cf274fbfc0a927af90226ba1420f4a3bf328059bbd6af5a1"
-    },
-    "scripts/gputest_train.py": {
-      "receipts": [
-        "checks/v007_19f/PREFLIGHT_COMPLETE.json",
-        "checks/v007_19f/milestones_75_100/APPROVED.json",
-        "checks/v007_19f/milestones_75_100/tests.json",
-        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
-        "models/v007_19f/centered/manifest.json",
-        "models/v007_19f/centroid/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/manifest.json",
-        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0075/manifest.json",
-        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0100/manifest.json",
-        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
-        "models/v007_19f/pauses/step_00021212/centered_best/manifest.json",
-        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/centroid_best/manifest.json",
-        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/centroid_latest/manifest.json"
-      ],
-      "sha256": "9c6ff986179475b2292f99bebfcf3d8f7fdcd4976ca1cf8a4f82e9f8d0133d56"
-    },
-    "scripts/grace_tracklets.py": {
-      "receipts": [
-        "predictions/test_runs/grace_261015_2124_15646126/RUN_MANIFEST.json"
-      ],
-      "sha256": "eb3bcc67aebf72a38f2207494725b881c3e74be72fc002356649b870c95cae56"
-    },
     "scripts/legacy_dataset/tracklets.py": {
       "receipts": [
         "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
@@ -2315,20 +2395,6 @@
         "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
       ],
       "sha256": "41a4a4b5bb565b712fb93a57ad5be216d726ab92543a7f7ce0447b100df290b0"
-    },
-    "scripts/milestone_checkpoints.py": {
-      "receipts": [
-        "checks/v007_19f/milestones_75_100/APPROVED.json",
-        "checks/v007_19f/milestones_75_100/tests.json",
-        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
-        "models/v007_19f/centroid/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
-        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json"
-      ],
-      "sha256": "735ffae91de2ae502238d88c833b2c0a42cb1c49853628c81353b7f926113170"
     },
     "scripts/pipeline_common.py": {
       "receipts": [
@@ -2363,68 +2429,6 @@
         "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
       ],
       "sha256": "8e5fdd927efafca9bdca5605186fb2f1b8061db633e8dc4486207fc42bde610f"
-    },
-    "scripts/prediction_run.py": {
-      "receipts": [
-        "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
-        "checks/v007_best_body_first_v001/attempt_15527306/INPUTS.json",
-        "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
-      ],
-      "sha256": "e3bebb8061aed99ae782f6595d7062665e0e2b54e4473eb25a32b5a9b5edaa0d"
-    },
-    "scripts/prepare_crab_demo.py": {
-      "receipts": [
-        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
-      ],
-      "sha256": "7e5e660353f919b923568eee2538c0208638e4ca45a8ac650272e567b4387228"
-    },
-    "scripts/publish_existing_crab_demo.py": {
-      "receipts": [
-        "demo/crab_cam2_2_middle_300/DEMO_COMPLETE.json"
-      ],
-      "sha256": "7a1cca7d5366629f0bedac02a0ff1cc4868a980bf7f511a79e81f64b18f73abd"
-    },
-    "scripts/replace_crab_demo_2000.py": {
-      "receipts": [
-        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
-      ],
-      "sha256": "8ada103a5aa92b698dcb0c15de2dfef624141c8769de5f4cad33d4f631c62241"
-    },
-    "scripts/train_versioned.py": {
-      "receipts": [
-        "checks/v007_19f/milestones_75_100/APPROVED.json",
-        "checks/v007_19f/milestones_75_100/tests.json",
-        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
-        "models/v007_19f/centroid/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
-        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json"
-      ],
-      "sha256": "0f447b1d0be3a296969dbff0eaae55bb89dd6fd5760406bf713ce78337e8fd60"
-    },
-    "scripts/train_versioned_chain.sh": {
-      "receipts": [
-        "checks/v007_19f/PREFLIGHT_COMPLETE.json",
-        "checks/v007_19f/milestones_75_100/APPROVED.json",
-        "checks/v007_19f/milestones_75_100/tests.json",
-        "checks/v007_19f/pause_15256499/RESUME_CHECK.json",
-        "models/v007_19f/centered/manifest.json",
-        "models/v007_19f/centroid/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/manifest.json",
-        "models/v007_19f/centroid/milestones/epoch_0075/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0075/manifest.json",
-        "models/v007_19f/centroid/milestones/epoch_0100/checkpoint_extension_active.json",
-        "models/v007_19f/centroid/milestones/epoch_0100/manifest.json",
-        "models/v007_19f/pauses/step_00021212/PAUSE_COMPLETE.json",
-        "models/v007_19f/pauses/step_00021212/centered_best/manifest.json",
-        "models/v007_19f/pauses/step_00021212/centroid_best/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/centroid_best/manifest.json",
-        "models/v007_19f/pauses/step_00021212/centroid_latest/checkpoint_extension_active.json",
-        "models/v007_19f/pauses/step_00021212/centroid_latest/manifest.json"
-      ],
-      "sha256": "60c8dc0292dbdcd97b01bb68ecc02b324d088afb169daa7f09b1e96b1f7a9ffb"
     },
     "scripts/v008_pilot_runner.py": {
       "receipts": [
@@ -2463,6 +2467,48 @@
       ],
       "sha256": "fecf1effd81dcc0d8681c59322f7b52b8e046296a8484d07138d145db51fda2a"
     },
+    "tests/fixtures/female_cam2_3_20400_20600/predict_chunks/020400.npz": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "464828cc0121434aa87591469993783c5a89ff1d3eb7477395932f3658acea56"
+    },
+    "tests/fixtures/female_cam2_3_20400_20600/predict_chunks/020440.npz": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "40a1d31d2daef58ea1d1fbd9bf41c5bbf13a4c87e1f1d8b25842bb3c3d0d1198"
+    },
+    "tests/fixtures/female_cam2_3_20400_20600/predict_chunks/020480.npz": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "7de5a2ff591c6eb2f7de0e56d4b33b8a4ee41f1f50d7ca09ca6a1f157718cd61"
+    },
+    "tests/fixtures/female_cam2_3_20400_20600/predict_chunks/020520.npz": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "4f9bc29f7e01df0b9fc11954c452b57487c3268e60ca23ea716b69967a79adbd"
+    },
+    "tests/fixtures/female_cam2_3_20400_20600/predict_chunks/020560.npz": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "c358d6c6d59d62578e7c06ea89deba0a5bba8953129d34b55ff6794b6f84698d"
+    },
+    "tests/fixtures/female_cam2_3_20400_20600/track_points.csv.gz": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "c448e60c17d3c9dbd388383481fd735b8837c78ffde2a259cc33fcbd9ccdbcb1"
+    },
+    "tests/fixtures/female_cam2_3_20400_20600/tracks.csv": {
+      "receipts": [
+        "tests/fixtures/female_cam2_3_20400_20600/SOURCE.json"
+      ],
+      "sha256": "c29ec6fb682014568935d1235194a16b8a90a2865210a20c60d3a812d63d7bd9"
+    },
     "tests/test_body_first_tracklets.py": {
       "receipts": [
         "checks/v007_best_body_first_v001/PREFLIGHT_COMPLETE.json",
@@ -2472,24 +2518,6 @@
         "predictions/v007_best_body_first_v001/RUN_MANIFEST.json"
       ],
       "sha256": "f1a9db386569fb7826bd306c780249155a584fa0750afe589c27a67d3f297ea8"
-    },
-    "tests/test_crab_demo.py": {
-      "receipts": [
-        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
-      ],
-      "sha256": "ca46b87a7ae50295fdc1ef5f6de2a125040ea5fe16fba99a7552a69ec74b25c0"
-    },
-    "tests/test_crab_demo_chunks.py": {
-      "receipts": [
-        "demo/crab_cam2_2_middle_2000/DEMO_COMPLETE.json"
-      ],
-      "sha256": "7897f2d8af1e9d76be1f4838dab491a85067a524a727dbe09e58be890cb40790"
-    },
-    "tests/test_milestone_checkpoints.py": {
-      "receipts": [
-        "checks/v007_19f/milestones_75_100/tests.json"
-      ],
-      "sha256": "a981d5c47c3735e8c40890572687404fb5865dd9580ded6e8c33480ff1b55605"
     }
   }
 }

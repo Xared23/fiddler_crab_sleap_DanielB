@@ -196,3 +196,33 @@ def test_repository_lockfile_is_current() -> None:
     pathmap = rc.load_json(root / rc.PATHMAP_PATH, {})
     assert isinstance(pathmap, dict)
     assert rc.verify(root, lock, pathmap) == []
+
+
+def commit_lock(root: Path, lock: rc.Lock) -> None:
+    """Write ``lock`` as the project's lockfile and stage it, as a commit would."""
+    rc.atomic_json(root / rc.LOCK_PATH, lock.to_json())
+    subprocess.run(["git", "-C", str(root), "add", "-A"], check=True)
+    assert (root / rc.LOCK_PATH).is_file()
+
+
+def test_regression_D025_scan_ignores_its_own_lockfile(tmp_path: Path) -> None:
+    """A committed lockfile is not a receipt: rescanning gives the same lock (idempotent)."""
+    root = make_project(tmp_path)
+    first = rc.scan(root, {})
+    commit_lock(root, first)
+    again = rc.scan(root, {})
+    assert again == first
+    assert all(rc.LOCK_PATH not in rs for _, rs in again.pinned.values())
+
+
+def test_regression_D025_pin_lapses_when_its_receipt_goes(tmp_path: Path) -> None:
+    """Deleting the only receipt of a pin removes the pin; the lockfile cannot keep it alive."""
+    root = make_project(tmp_path)
+    commit_lock(root, rc.scan(root, {}))
+    subprocess.run(["git", "-C", str(root), "rm", "-q", "-f", "runs/a/COMPLETE.json"], check=True)
+    (root / "runs/b").mkdir()
+    (root / "runs/b/COMPLETE.json").write_text(json.dumps({"other.txt": "0" * 64}))
+    subprocess.run(["git", "-C", str(root), "add", "-A"], check=True)
+    lock = rc.scan(root, {})
+    assert "scripts/run.py" not in lock.pinned
+    assert lock.historical == set()

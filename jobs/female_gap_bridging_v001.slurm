@@ -2,7 +2,7 @@
 # Gap bridging (`crab bridge`, built for males) on female pilot tracklets, v001.
 # Window: frames 20400-22400 of Crab_Cam_2_2 and Crab_Cam_2_3 (2,000 frames, the size of the
 # male W2000 demo); tracklets = unbroken runs of real detections in pilot tracks
-# (scripts/female_gap_obs.py). Hold-out settings = male W2000 (34 plants, 17 decoys,
+# (crab tracklets female-obs). Hold-out settings = male W2000 (34 plants, 17 decoys,
 # 8 flicker per gap; --profile short; seeds 0-4; horizons 5..60).
 # Stages (submit from the repository root, in order, each after the previous finishes):
 #   prep                 single:     observation tables, gate fit, variant configs
@@ -30,7 +30,6 @@ ROOT=${SLURM_SUBMIT_DIR:?submit from the repository root}
 cd "$ROOT"
 [ -x .venv/bin/python ] && [ -x .venv/bin/crab ] || { echo "not the repository root: $ROOT" >&2; exit 2; }
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1
-PY=.venv/bin/python
 CRAB=.venv/bin/crab
 R=logs/female_gap_bridging_v001
 CAMS=(Crab_Cam_2_2 Crab_Cam_2_3)
@@ -70,7 +69,7 @@ case $STAGE in
 prep)
     for C in "${CAMS[@]}"; do
         mkdir -p $R/input/$C $R/configs/$C
-        $PY scripts/female_gap_obs.py --pilot "checks/female_temporal_v008_cam${C#Crab_Cam_}_full" \
+        $CRAB tracklets female-obs --pilot "checks/female_temporal_v008_cam${C#Crab_Cam_}_full" \
             --video "$C" --frames $F0 $F1 --out $R/input/$C 2>&1 | tail -1 || true
         [ -f $R/input/$C/observations.parquet ] || { echo "no input for $C" >&2; exit 1; }
         $CRAB bridge fit --observations $R/input/$C/observations.parquet \
@@ -108,7 +107,7 @@ finalize)
             $CRAB bridge compare "${VARS[@]}" --fold $F --through-gap 30 \
                 --out $R/compare/$C/$F --force > $R/compare/${C}_$F.log 2>&1
         done
-        $PY scripts/female_gap_bridge_eval.py --tracklets $R/input/$C/tracklets.csv "${RUNS[@]}" \
+        $CRAB analyze female-agreement --tracklets $R/input/$C/tracklets.csv "${RUNS[@]}" \
             --out $R/agreement/$C.json > $R/agreement/$C.log 2>&1
     done
     echo finalized ;;

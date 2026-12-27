@@ -41,13 +41,17 @@ agent/tool configuration are deliberately excluded from this reorganization.
 - **[Gap bridging vs the female pilot: where they agree, conflict, and how to combine them](handoff_v008/GAP_BRIDGING_VS_PILOT.md)**
 - [Reproducing and scaling the pilot](handoff_v008/PILOT_REPRODUCTION.md)
   — `scripts/v008_pilot_runner.py` runs the frozen `pilot.py` on v008 predictions made here.
-- Checks: [identity across gaps](../checks/female_identity_check_v001/README.md) (direction 3),
+- Checks: [identity across gaps](../checks/female_identity_check_v001/README.md) (direction 3;
+  `crab review identity-sheets`),
   [burrow labels vs both videos](../checks/burrow_alignment_v001/README.md).
 - [Female gap linking (11–30 frame joins after the pilot) and its planted hold-out](../checks/female_gap_link_v001/README.md)
+  — `crab bridge female-link`.
 - [Gap bridging (male tool, learned S1) run on female tracklets, with its hold-out](../checks/female_gap_bridging_v001/README.md)
-  — `scripts/female_gap_link.py`.
+  — `crab tracklets female-obs`, `crab bridge`, `crab analyze female-agreement`
+  (`jobs/female_gap_bridging_v001.slurm`); durations before and after:
+  `crab analyze durations` ([figure](figures/tracklet_durations_gap_bridging.png)).
 - [A vision-model pass that stays independent of the female labels](handoff_v008/VLM_PLAN.md); step 1, the
-  [blind human labelling sample](../checks/female_blind_labels_v001/INSTRUCTIONS.md) — `scripts/female_blind_sample.py`.
+  [blind human labelling sample](../checks/female_blind_labels_v001/INSTRUCTIONS.md) — `crab review blind-sample`.
 
 ## New-model predictions and optional experimental tracking
 

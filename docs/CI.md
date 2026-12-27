@@ -17,7 +17,7 @@ A newer push to the same branch cancels the run in progress.
 | `lint` | `ruff check .` | any finding |
 | `types` | `mypy` on `src/fiddler_crab` | any error |
 | `tests` (Python 3.11, 3.12, 3.13) | `pytest -n auto -m "not data and not gpu and not golden"` with coverage; Hypothesis profile `ci` | any failure; coverage of `fiddler_crab` below the floor |
-| `golden` | `pytest -m golden`: the 300-frame demo bridging result (822 links, 359 trajectories) and, from phase 3, legacy equivalence | any drift |
+| `golden` | `pytest -m golden`: the 300-frame demo bridging result (822 links, 359 trajectories), the female path on the 200-frame pilot slice (observations, S1 bridging, pilot agreement, female-link), and equivalence of the package's copies with pinned code | any drift |
 | `receipts` | `crab verify` | a pinned file changed, moved without a `legacy/PATHMAP.json` entry, or a new pin is missing from `legacy/PINS.json` |
 | `hygiene` | `tools/check_hygiene.py` | a file over 1 MB added outside `tests/fixtures/`; a relative Markdown link that reaches neither a tracked file nor ignored data; a runnable file hard-coding the original owner's root outside `legacy/` |
 

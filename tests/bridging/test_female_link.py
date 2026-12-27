@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Tests for scripts/female_gap_link.py (gate, candidates, assignment, chains, fill, hold-out).
+Tests for fiddler_crab.bridging.female_link (gate, candidates, assignment, chains, fill, hold-out).
 
 Sam Dawley
 12/2026
@@ -13,7 +13,7 @@ Sam Dawley
 
 # ----- standard library -----
 import itertools
-import sys
+import json
 from pathlib import Path
 from typing import List, Tuple
 
@@ -26,9 +26,8 @@ from hypothesis import given, settings
 from hypothesis import strategies as st
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-import female_gap_link as g  # noqa: E402
+from fiddler_crab.bridging import female_link as g
+from fiddler_crab.paths import PROJECT_ROOT
 
 # ============================================================
 # HELPERS
@@ -253,3 +252,19 @@ def test_hard_plant_cuts_at_the_largest_jump(xs, gap):
         return
     want = max(abs(xs[c + gap + 1] - xs[c]) for c in cuts)
     assert plants.iloc[0]["jump_px"] == want
+
+
+def test_run_on_the_fixture_writes_every_table(tmp_path: Path) -> None:
+    """One seed on the 200-frame slice: all tables written, links one-to-one and 11-30 frames."""
+    fixture = PROJECT_ROOT / "tests/fixtures/female_cam2_3_20400_20600"
+    lines: List[str] = []
+    summary = g.run(fixture, tmp_path, [0], 6, 3, g.MARGIN, False, lines.append)
+    assert {p.name for p in tmp_path.iterdir()} == {"SUMMARY.json", "links.csv", "chains.csv", "holdout.csv",
+                                                   "holdout_pooled.csv", "link_points.csv.gz"}
+    assert json.loads((tmp_path / "SUMMARY.json").read_text())["whole_video"] == summary["whole_video"]
+    links = pd.read_csv(tmp_path / "links.csv")
+    ok = links[links["status"] == "linked"]
+    assert ok["a"].is_unique and ok["b"].is_unique
+    assert ok["missing"].between(g.PILOT_GAP_MAX + 1, g.STAGES[-1]).all()
+    assert summary["whole_video"]["links"] == len(ok) and lines and lines[0].startswith("gate r0=")
+

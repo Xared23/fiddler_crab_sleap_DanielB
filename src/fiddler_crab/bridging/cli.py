@@ -42,6 +42,11 @@ Subcommands (``run`` is the default, so the v001 invocation still works)::
         --variant global=logs/gap_sweep_v004/global/seed_0,logs/gap_sweep_v004/global/seed_1 \\
         --out logs/gap_sweep_v004/compare --fold test --through-gap 30
 
+    # females: join pilot tracks across 11-30 frame gaps (its own parser,
+    # fiddler_crab.bridging.female_link; `crab bridge female-link -h`)
+    crab bridge female-link \\
+        --pilot checks/female_temporal_v008_cam2_3_full --out checks/female_gap_link_v001/Crab_Cam_2_3
+
 See docs/GAP_BRIDGING.md for the method and output schema.
 
 Sam

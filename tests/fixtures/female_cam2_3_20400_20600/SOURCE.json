@@ -1,0 +1,27 @@
+{
+ "pilot": "checks/female_temporal_v008_cam2_3_full",
+ "frames": [
+  20400,
+  20600
+ ],
+ "tracks": 274,
+ "made_by": "tools/make_female_fixture.py",
+ "sources": {
+  "checks/female_temporal_v008_cam2_3_full/tracks.csv": "002b94e133eefd29e49018c317d7fe12fd2573d49b1ee133d86f1ea99781d16c",
+  "checks/female_temporal_v008_cam2_3_full/track_points.csv.gz": "00c3915a1711a22790497c3fcbc9cb53d1fb2f432a286e8e29831bfa79d32f43",
+  "checks/female_temporal_v008_cam2_3_full/predict_chunks/020400.npz": "2324795dea680b775400730bffbfb383ba90493de83034e76b8307aeebbc1979",
+  "checks/female_temporal_v008_cam2_3_full/predict_chunks/020440.npz": "1cf7cf87a4748fb9373ba2ee85a9aa16694b2df2547a0e73fe623b3f204b4d44",
+  "checks/female_temporal_v008_cam2_3_full/predict_chunks/020480.npz": "8bc47dabc9dddd62dd9d586ffb7a0631f5150f8436909cac587dab01b231b1f1",
+  "checks/female_temporal_v008_cam2_3_full/predict_chunks/020520.npz": "ad111d35be7fdc89541a9dbd1cca5ef0662f8cfaacce18647d38a8054eb6906a",
+  "checks/female_temporal_v008_cam2_3_full/predict_chunks/020560.npz": "e6c0c5bcde91cb0c7f2bb68c4180f4287f9fe4f7e1afd80181d2792ba5baa471"
+ },
+ "outputs": {
+  "tracks.csv": "c29ec6fb682014568935d1235194a16b8a90a2865210a20c60d3a812d63d7bd9",
+  "track_points.csv.gz": "c448e60c17d3c9dbd388383481fd735b8837c78ffde2a259cc33fcbd9ccdbcb1",
+  "predict_chunks/020400.npz": "464828cc0121434aa87591469993783c5a89ff1d3eb7477395932f3658acea56",
+  "predict_chunks/020440.npz": "40a1d31d2daef58ea1d1fbd9bf41c5bbf13a4c87e1f1d8b25842bb3c3d0d1198",
+  "predict_chunks/020480.npz": "7de5a2ff591c6eb2f7de0e56d4b33b8a4ee41f1f50d7ca09ca6a1f157718cd61",
+  "predict_chunks/020520.npz": "4f9bc29f7e01df0b9fc11954c452b57487c3268e60ca23ea716b69967a79adbd",
+  "predict_chunks/020560.npz": "c358d6c6d59d62578e7c06ea89deba0a5bba8953129d34b55ff6794b6f84698d"
+ }
+}

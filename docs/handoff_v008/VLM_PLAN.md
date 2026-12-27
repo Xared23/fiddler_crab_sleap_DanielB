@@ -15,7 +15,8 @@ check of the VLM must rest on human labels that no VLM has touched.
 ## Steps
 
 1. **Blind human labels first** (built: `checks/female_blind_labels_v001/`,
-   `scripts/female_blind_sample.py`).
+   `crab review blind-sample`, `src/fiddler_crab/review/blind_sample.py`; until
+   2026-12-27 `scripts/female_blind_sample.py`).
    - 50 tracks per group per camera (`male_overlap`, `motionless`, `weak`, and
      `unflagged` as a control), spread over 5 time bins: 400 tracks.
    - The unflagged control measures what the flags miss.
