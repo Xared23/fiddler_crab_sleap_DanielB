@@ -1,10 +1,23 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
 [project]
 name = "fiddler-crab-sleap"
-version = "0.1.0"
-description = "SLEAP remapping and training jobs for fiddler crab pose tracking."
+dynamic = ["version"]
+description = "Fiddler crab pose tracking: SLEAP predictions, tracklets, score-based gap bridging, vision-model checks."
+readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [
     "sleap-io[all]>=0.9.2,<0.10",
+    # Direct imports of the active pipeline (previously only transitive).
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "scipy>=1.13",
+    "pyyaml>=6",
+    "matplotlib>=3.8",
+    "joblib>=1.4",
     # v004 gap bridging: learned link scorer (HistGradientBoosting) loaded at run time.
     "scikit-learn>=1.5,<2",
 ]
@@ -14,15 +27,32 @@ dependencies = [
 train = [
     "sleap-nn>=0.3.0,<0.4",
 ]
-# Test tooling for the gap-bridging suite (unit, integration, property tests).
+
+[project.scripts]
+crab = "fiddler_crab.cli:main"
+
+[dependency-groups]
+# Test and quality tooling (uv sync installs this group by default).
 dev = [
     "pytest>=8,<10",
+    "pytest-xdist>=3.5",
+    "pytest-cov>=5",
     "hypothesis>=6.100,<7",
-    "flake8>=7,<8",
+    "ruff>=0.8",
+    "mypy>=1.13",
+    "pandas-stubs",
+    "types-PyYAML",
+    "pre-commit>=4",
 ]
 
+[tool.hatch.version]
+path = "src/fiddler_crab/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fiddler_crab"]
+
 [tool.uv]
-package = false
+package = true
 
 # Della A100s: pull CUDA 12.8 PyTorch wheels when the train extra is installed.
 [[tool.uv.index]]
@@ -38,13 +68,24 @@ torchvision = [
     { index = "pytorch-cu128", marker = "sys_platform == 'linux'" },
 ]
 
-# Near-mirror of .flake8 for anyone who prefers ruff (E112/E113 are preview-only there).
+# ============================================================
+# LINT (ruff replaces .flake8; see docs/TESTING.md)
+# ============================================================
+# Defect classes everywhere (F, E9, E101 as before) plus three safe bug rules
+# (B006/B008 mutable or call defaults, B904 raise-from). UP and I are not
+# enabled: UP rewrites typing.Dict/List, which the house style requires, and I
+# would reorder the banner-grouped imports in every file.
+# Files pinned by sha256 in run receipts (legacy/PINS.json) cannot be edited,
+# so they carry per-file ignores for any rule they break; provenance snapshots
+# under */source/ and run receipts are excluded entirely.
+
 [tool.ruff]
 line-length = 120
+target-version = "py311"
 extend-exclude = ["logs", "predictions", "**/source/**"]
 
 [tool.ruff.lint]
-select = ["F", "E9", "E101"]
+select = ["F", "E9", "E101", "B006", "B008", "B904"]
 
 [tool.ruff.lint.per-file-ignores]
 "scripts/body_first_tracklets.py" = ["F401"]
@@ -56,4 +97,60 @@ select = ["F", "E9", "E101"]
 "scripts/prepare_crab_demo.py" = ["F401"]
 "scripts/replace_crab_demo_2000.py" = ["F401"]
 "tests/test_crab_demo.py" = ["F401"]
+# Analysis scripts are recorded by sha256 in their run receipts (COMPLETE.json).
 "analyses/**" = ["F401", "F811"]
+
+# No formatter gate: ruff format conflicts with the python-pro house style
+# (blank line after `if __name__ == "__main__":`, banner spacing). Layout
+# follows the house template; ruff enforces defects only.
+
+# ============================================================
+# TYPES
+# ============================================================
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src/fiddler_crab"]
+check_untyped_defs = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+ignore_missing_imports = true
+
+# ============================================================
+# TESTS
+# ============================================================
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers", "-ra"]
+markers = [
+    "slow: takes more than a few seconds; still runs in CI",
+    "golden: pins reference outputs (demo_300 bridging, legacy equivalence); its own CI job",
+    "data: needs videos, models or predictions that are not in a CI checkout",
+    "gpu: needs a CUDA GPU (Della only)",
+]
+
+[tool.coverage.run]
+source = ["fiddler_crab"]
+branch = true
+
+# ============================================================
+# HYGIENE (tools/check_hygiene.py, run in CI)
+# ============================================================
+
+[tool.crab.hygiene]
+max_added_bytes = 1_000_000
+# Files allowed above the limit: small committed test fixtures and trained scorers.
+large_file_allow = ["tests/fixtures/**", "configs/tracking/*.joblib", "uv.lock"]
+# Link targets that are neither tracked nor ignored but documented as absent:
+# the legacy dataset config lives only in the original owner's tree
+# (docs/datasets/legacy_native_tracklets_v001/README.md).
+link_allow = ["datasets/legacy_native_tracklets_v001/config/*"]
+# Runnable files allowed to name the original owner's root: frozen legacy code,
+# run outputs and provenance copies, and the receipt resolver that maps it.
+foreign_root_allow = [
+    "legacy/**", "analyses/**", "checks/**", "models/**", "demo/**", "predictions/**", "*/source/**",
+    "src/fiddler_crab/io/receipts.py", "tools/check_hygiene.py",
+    # Until phase 2 of the reorganization moves them into legacy/:
+    "jobs/*.sh", "scripts/*.sh", "*.sh", "della_*.yaml", "configs/v007_19f/*.yaml",
+]
