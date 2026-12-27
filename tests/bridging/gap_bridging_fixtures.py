@@ -2,7 +2,7 @@
 
 A ``Crab`` is a ground-truth trajectory; ``make_observations`` renders crabs
 into the published observation schema (core columns of
-scripts/prediction_finalize.py OBS_SCHEMA plus centroid/time columns), splits
+fiddler_crab.io.schema OBS_SCHEMA plus centroid/time columns), splits
 each crab into one tracklet per contiguous observed run (exactly what the
 adjacent-frame tracker produces when frames are missing) and can plant
 rejected detections at chosen frames.

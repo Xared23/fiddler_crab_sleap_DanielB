@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Tests for scripts/v008_pilot_runner.py (no GPU: sleap-nn outputs are faked).
+Tests for fiddler_crab.predict.v008 and tracklets.female_pilot (no GPU: sleap-nn outputs are faked).
 
 Sam Dawley
 12/2026
@@ -27,9 +27,9 @@ from hypothesis import example, given, settings
 from hypothesis import strategies as st
 
 # ----- local modules -----
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-import v008_pilot_runner as r  # noqa: E402
+from fiddler_crab.paths import PROJECT_ROOT as ROOT
+from fiddler_crab.predict import v008 as r
+from fiddler_crab.tracklets import female_pilot as fp
 
 # ============================================================
 # HELPERS
@@ -208,11 +208,11 @@ def test_handoff_tracker_tests_pass_on_the_frozen_pilot():
 
 
 def test_configure_pilot_sets_window_and_refuses_outside_answer_key(tmp_path):
-    p = r.load_pilot()
+    p = fp.load_pilot()
     video = ROOT / "crab_vids/Crab_Cam_2_3.mp4"
     if not video.is_file():
         pytest.skip("full video not in this checkout")
-    r.configure_pilot(p, tmp_path, video, 0, 600, [300])
+    fp.configure_pilot(p, tmp_path, video, 0, 600, [300])
     assert (p.START, p.STOP, p.AK_FRAMES, p.VIDEO_KEY) == (0, 600, (300,), "Crab_Cam_2_3")
     with pytest.raises(AssertionError):
-        r.configure_pilot(p, tmp_path, video, 0, 600, [600])
+        fp.configure_pilot(p, tmp_path, video, 0, 600, [600])

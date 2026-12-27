@@ -9,18 +9,22 @@ Subcommands so far::
     crab verify --update   # rewrite the lockfile after adding receipts on purpose
     crab bridge run ...    # score-based gap bridging (run, fit, sweep, pool,
                            # export, train, compare, audit); `crab bridge -h`
+    crab predict v008 ...                 # GPU: v008 inference in resumable chunks
+    crab tracklets male ...               # body-first male tracklets from a .slp
+    crab tracklets female-pilot ...       # the frozen female pilot on v008 chunks
     crab bridge female-link ...           # female pilot joins over 11-30 frames
     crab tracklets female-obs ...         # female pilot -> observation table
     crab analyze female-agreement ...     # bridging links vs the pilot's links
     crab analyze durations ...            # tracklet-duration figure and CSV
     crab review blind-sample ...          # blind labelling strips (needs video)
     crab review identity-sheets ...       # identity-across-gaps sheets (needs video)
+    crab review burrows ...               # burrow labels vs a video over time (needs video)
 
 The two-word commands run their module as ``__main__``, so each keeps its own
 argparse block and ``python -m <module>`` works the same way.
 
-Stage subcommands (predict, vlm, run) are added as their code moves into the
-package; see docs/ARCHITECTURE.md.
+Stage subcommands (vlm, run) are added as their code moves into the package;
+see docs/ARCHITECTURE.md.
 
 Sam Dawley
 12/2026
@@ -89,6 +93,12 @@ PASSTHROUGH: Dict[str, str] = {"bridge": "fiddler_crab.bridging.cli"}
 # Two-word commands whose module is a script: (group, name) -> (module, help).
 # Matched before PASSTHROUGH, so `crab bridge female-link` is not a bridge run.
 SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
+    ("predict", "v008"): ("fiddler_crab.predict.v008",
+                          "GPU: v008 inference of one sex over a window, in resumable chunks"),
+    ("tracklets", "male"): ("fiddler_crab.tracklets.male",
+                            "body-first male tracklets from a raw .predictions.slp"),
+    ("tracklets", "female-pilot"): ("fiddler_crab.tracklets.female_pilot",
+                                    "the frozen female pilot's track stage on v008 chunks"),
     ("tracklets", "female-obs"): ("fiddler_crab.tracklets.female_obs",
                                   "female pilot tracks as a gap-bridging observation table"),
     ("bridge", "female-link"): ("fiddler_crab.bridging.female_link",
@@ -101,6 +111,8 @@ SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
                                  "blind, stratified labelling strips of female tracks"),
     ("review", "identity-sheets"): ("fiddler_crab.review.identity_sheets",
                                     "sheets checking that a track keeps one crab across gaps"),
+    ("review", "burrows"): ("fiddler_crab.review.burrow_alignment",
+                            "burrow labels vs a video at several times (the pilot's own check)"),
 }
 
 

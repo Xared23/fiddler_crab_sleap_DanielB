@@ -66,7 +66,7 @@ def sha256(path: Path) -> str:
     """SHA-256 hex digest of a file, read in 8 MiB blocks.
 
     Raises FileNotFoundError for a missing path or a directory, as the pinned
-    ``scripts/pipeline_common.sha256`` does (callers catch it to report a
+    ``legacy/scripts/pipeline_common.sha256`` does (callers catch it to report a
     missing input).
     """
     if not path.is_file():

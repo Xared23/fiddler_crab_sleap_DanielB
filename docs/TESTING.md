@@ -36,8 +36,11 @@ Registered in `pyproject.toml` and enforced with `--strict-markers`:
 - `slow`: more than a few seconds; still runs in CI.
 - `golden`: pins reference outputs: the 300-frame male demo bridging result,
   the female path on the 200-frame pilot slice (`tests/bridging/test_female_golden.py`),
-  and the copies of pinned code (`tests/test_receipts_equivalence.py`,
-  `tests/test_schema_equivalence.py`). It has its own CI job.
+  and the copies of pinned code, each run against the frozen original in
+  `legacy/scripts/` (loaded by `tests/frozen.py`): `tests/test_receipts_equivalence.py`,
+  `tests/test_schema_equivalence.py`, `tests/tracklets/test_body_first_equivalence.py`,
+  `tests/tracklets/test_male_equivalence.py` and
+  `tests/predict/test_v008_equivalence.py`. It has its own CI job.
 - `data(*paths)`: needs project-relative files a CI checkout does not have.
   `@pytest.mark.data("crab_vids/Crab_Cam_2_3.mp4")` skips the test when the
   file is absent. With `CRAB_REQUIRE_DATA=1` the skip becomes a failure, so a
@@ -62,7 +65,8 @@ which cannot be edited:
   `test_regression_D###_<slug>` that fails before the fix.
 - Never compare floats with `==`; use `numpy.testing` or `pytest.approx`.
 - Test inputs: synthetic generators (`tests/bridging/gap_bridging_fixtures.py`), the
-  tracked 300-frame demo (`demo/crab_cam2_2_middle_300/observations.parquet`),
+  tracked 300-frame demo (`demo/crab_cam2_2_middle_300/observations.parquet`,
+  and its raw `.predictions.slp` for the male tracker),
   or small files under `tests/fixtures/` (git-tracked, under 10 MB in total).
   `tests/fixtures/female_cam2_3_20400_20600/` (1.4 MB) is frames 20400–20600 of
   the Cam 2_3 v008 female pilot, cut by `tools/make_female_fixture.py`, which

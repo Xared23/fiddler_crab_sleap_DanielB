@@ -12,11 +12,16 @@ in this repository. It addresses three hand-off directions:
 
 ## How it runs
 
-`scripts/v008_pilot_runner.py` keeps
-`checks/female_temporal_pilot_v002/source/pilot.py` frozen. It supplies only the
-pieces the pilot's docstring says must be replaced:
+`crab predict v008` (`fiddler_crab.predict.v008`) and `crab tracklets
+female-pilot` (`fiddler_crab.tracklets.female_pilot`) keep
+`checks/female_temporal_pilot_v002/source/pilot.py` frozen; the loader refuses
+it unless its sha256 matches `docs/handoff_v008/SHA256SUMS.repo`. Together they
+supply only the pieces the pilot's docstring says must be replaced. (Until phase
+3c of the reorganization this was one script, `scripts/v008_pilot_runner.py`,
+now frozen in `legacy/scripts/`; chunk folders it wrote resume under the new
+command.)
 
-| Pilot dependency | Supplied by the runner |
+| Pilot dependency | Supplied by |
 |---|---|
 | `v008_pipeline.p_model` | `models/v008/<sex>/<centroid, centered>` |
 | `v008_pipeline.outputs_to_arrays` | `outputs_to_arrays`: one row per valid centroid slot, with `frame, slot, kp, kp_scores, cen, cv, instance_score` |
@@ -40,8 +45,10 @@ STAGE=track sbatch jobs/v008_pilot_cpu.slurm --video crab_vids/Crab_Cam_2_3.mp4 
   --female-chunks predictions/v008_cam2_3/female_t005 --male-chunks predictions/v008_cam2_3/male_t020
 ```
 
-Tests: `tests/test_v008_pilot_runner.py`. These include the hand-off's own
-`test_tracker.py`, run against the frozen copy.
+Tests: `tests/predict/test_v008.py`, which includes the hand-off's own
+`test_tracker.py` run against the frozen copy, and
+`tests/predict/test_v008_equivalence.py` (the package against the frozen
+runner).
 
 ## Smoke test (frames 20910–20949, one A100 80 GB)
 

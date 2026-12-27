@@ -21,13 +21,12 @@ Sam Dawley
 # ----- standard library -----
 import argparse
 import json
-import sys
 from pathlib import Path
 from typing import Dict, List
 
 # ----- local modules -----
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import v008_pilot_runner as runner  # noqa: E402
+from fiddler_crab.predict.v008 import KEYFRAME, video_frames
+from fiddler_crab.tracklets.female_pilot import configure_pilot, load_pilot
 
 # ============================================================
 # CORE
@@ -51,15 +50,15 @@ def check_times(video: Path, frames: List[int], out: Path) -> List[Dict]:
     List[Dict]
         One record per window: the pilot's alignment info plus ``frame``.
     """
-    n = runner.video_frames(video)
-    assert frames and all(f % runner.KEYFRAME == 0 and 0 <= f <= n - 60 for f in frames), frames
-    p = runner.load_pilot()
+    n = video_frames(video)
+    assert frames and all(f % KEYFRAME == 0 and 0 <= f <= n - 60 for f in frames), frames
+    p = load_pilot()
     reader = p.Frames(video)
     rows = []
     for f in frames:
         d = out / f"f{f:06d}"
         d.mkdir(parents=True, exist_ok=True)
-        runner.configure_pilot(p, d, video, f, f + 60, [])
+        configure_pilot(p, d, video, f, f + 60, [])
         _, info = p.burrow_alignment(reader)
         rows.append({"frame": f, **info})
         print(f, info["v001_rejected_shift_px"], round(info["z_score_vs_all_shifts"], 1),
@@ -73,7 +72,7 @@ def check_times(video: Path, frames: List[int], out: Path) -> List[Dict]:
 
 if __name__ == "__main__":
 
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser = argparse.ArgumentParser(prog="crab review burrows", description=__doc__.split("\n\n")[0])
 
     # ----- required -----
     parser.add_argument("--video", type=Path, required=True)

@@ -21,7 +21,7 @@ the hand cost unless they say otherwise.
 
 ## Purpose
 
-The body-first tracker (`scripts/body_first_tracklets.py`) links detections only
+The body-first tracker (`fiddler_crab.tracklets.body_first`) links detections only
 between adjacent frames. When SLEAP misses a crab at frame i+1, or the tracker
 rejects that detection, the identity ends at frame i and a new tracklet starts at
 i+2 or later. As a result, tracklet lengths in the published dataframe vary

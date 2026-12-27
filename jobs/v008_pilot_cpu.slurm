@@ -1,8 +1,8 @@
 #!/bin/bash
 # CPU stages of the v008 female pilot work (docs/handoff_v008/PILOT_REPRODUCTION.md):
-#   STAGE=track:      scripts/v008_pilot_runner.py track   (the frozen pilot's track stage)
+#   STAGE=track:      crab tracklets female-pilot          (the frozen pilot's track stage)
 #   STAGE=identity:   crab review identity-sheets          (direction 3 picture sheets)
-#   STAGE=burrows:    scripts/burrow_alignment_check.py    (burrow labels vs a video over time)
+#   STAGE=burrows:    crab review burrows                  (burrow labels vs a video over time)
 #   STAGE=gaplink:    crab bridge female-link              (11-30 frame joins + planted hold-out)
 #   STAGE=blind:      crab review blind-sample             (blind labelling strips; ~1 h per video)
 # Arguments after the stage's command are passed through. Submit from the repository root:
@@ -22,17 +22,16 @@
 set -euo pipefail
 ROOT="${SLURM_SUBMIT_DIR:-$(pwd)}"
 cd "$ROOT"
-PYTHON="$ROOT/.venv/bin/python"
 CRAB="$ROOT/.venv/bin/crab"
 case "${STAGE:?set STAGE=track, identity, burrows, gaplink or blind}" in
-    track)    CMD=("$PYTHON" scripts/v008_pilot_runner.py track) ;;
+    track)    CMD=("$CRAB" tracklets female-pilot) ;;
     identity) CMD=("$CRAB" review identity-sheets) ;;
-    burrows)  CMD=("$PYTHON" scripts/burrow_alignment_check.py) ;;
+    burrows)  CMD=("$CRAB" review burrows) ;;
     gaplink)  CMD=("$CRAB" bridge female-link) ;;
     blind)    CMD=("$CRAB" review blind-sample) ;;
     *) echo "ERROR: unknown STAGE=$STAGE" >&2; exit 1 ;;
 esac
-[[ -x "$PYTHON" && -x "$CRAB" && -f scripts/v008_pilot_runner.py ]] || { echo "ERROR: submit from the repository root" >&2; exit 1; }
+[[ -x "$CRAB" ]] || { echo "ERROR: submit from the repository root" >&2; exit 1; }
 export PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
 export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 export MPLCONFIGDIR="${TMPDIR:-/tmp}/mpl_v008_${SLURM_JOB_ID:-local}"
