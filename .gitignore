@@ -78,3 +78,6 @@ coverage.xml
 # Pipeline outputs (crab run). New outputs live on /scratch with a manifest;
 # only manifests, summaries and small fixtures are tracked (docs/DATA.md).
 /outputs/
+
+# Local experiments and their figures; never versioned or pushed.
+/experiments/
