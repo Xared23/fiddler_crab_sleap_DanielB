@@ -7,7 +7,9 @@ The hand-off plan asks for "a combination of human and VLM checking" of flagged
 female tracks. The two full-video pilot runs flag 4,357 tracks for review
 (2,027 on Cam 2_2 and 2,330 on Cam 2_3). That is too many for a person.
 
-**The risk.** A VLM made most of the female training labels (hand-off README).
+**The risk.** A VLM made most of the female training labels (hand-off README;
+details in [TRAINING_LABELS.md](TRAINING_LABELS.md)). It was Claude, model and
+prompt unknown, so a Claude-based check may be the labelling model itself.
 If a VLM also checks the tracks, its systematic mistakes get confirmed instead
 of caught. Examples are calling mud, shells or burrow rims crabs. So every
 check of the VLM must rest on human labels that no VLM has touched.

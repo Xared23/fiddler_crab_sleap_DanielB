@@ -50,6 +50,8 @@ agent/tool configuration are deliberately excluded from this reorganization.
   `checks/female_temporal_pilot_v002/`.
 - The collaborator's notes, unedited: [models](handoff_v008/README.md),
   [plan for female tracks](handoff_v008/PLAN.md), [how to check it](handoff_v008/CHECKING.md).
+- [How the v008 training labels were made](handoff_v008/TRAINING_LABELS.md): female labels
+  from two hand frames plus a Claude VLM (model, prompt and code unknown); male labels revised by a VLM.
 - **[Gap bridging vs the female pilot: where they agree, conflict, and how to combine them](handoff_v008/GAP_BRIDGING_VS_PILOT.md)**
 - [Reproducing and scaling the pilot](handoff_v008/PILOT_REPRODUCTION.md)
   — `crab predict v008` and `crab tracklets female-pilot` run the frozen `pilot.py` on v008 predictions made here.
