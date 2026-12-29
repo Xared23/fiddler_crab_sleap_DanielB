@@ -67,6 +67,10 @@ which cannot be edited:
 - Tests live in one folder per package part (`tests/bridging/`, `tests/pipeline/`,
   `tests/vlm/`, ...). Tests that decode video use the synthetic stripe video of
   `tests/video_fixtures.py` (imported by that folder's `conftest.py`).
+- Frozen analysis code outside `legacy/` (`analyses/*/`) is tested by loading the
+  pinned file by path from `tests/analysis/`, e.g. `test_particle_eda_estimators.py`
+  for the male EDA's correlation estimators. Its defects stay unfixed in the pinned
+  file and are marked `xfail(strict=True)` with their DEFECTS.md number.
 - `crab run` is tested end to end on committed inputs only
   (`tests/pipeline/test_runner.py`): the male run file on the 300-frame demo,
   and the female chain on the pilot fixture.

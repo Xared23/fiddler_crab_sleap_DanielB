@@ -260,3 +260,43 @@
 - **Regression test:** tests/review/test_identity_sheets.py::test_regression_D026_draw_tile_centre_off_the_frame, and the property test test_draw_tile_marks_only_inside (with the repro as an `@example`)
 - **Fix:** copy the region only when the crop overlaps the frame, as `blind_sample.crop` does
 
+
+## D-027 — the male EDA's correlation estimators are tested only under Slurm, and not the lines the run used
+- **Found:** 2026-12-28, audit of the correlation-function code (`analyses/male_particle_eda_v001/`)
+- **Status:** fixed (new CI suite; the pinned files are unchanged)
+- **Where:** analyses/male_particle_eda_v001/test_analysis.py (asserts `SLURM_JOB_ID` at import; outside `testpaths`), and analysis.py `tests()`, `spatial()`, `motion()`
+- **Symptom:** no CI job or local `pytest` run exercises any estimator. The pinned g(r) and time-mixed controls re-implement the normalizations that sit inline in `spatial()` (`analysis.py:257-258`; `tests()` also re-implements the translation weights), and the velocity autocorrelation in `motion()` (`analysis.py:188-198`) and the nearest-other distance of the speed table (`analysis.py:297`) have no test at all
+- **Repro:** change `g = corrected/(ntotal*np.pi...` to `2*ntotal`, or `vt` to an overlapping window: all 16 pinned tests and `tests()` still pass
+- **Impact:** none found in the October run (the new end-to-end tests pass on the pinned code), but a wrong normalization would not have been caught
+- **Regression test:** tests/analysis/test_particle_eda_estimators.py (sections 6 and 7 call `spatial` and `motion` on synthetic patterns with known answers; 7 seeded mutations of the estimators, including both repros, each fail at least one test)
+- **Fix:** the new module loads the pinned `analysis.py` by path and runs in the CI `test` job
+
+## D-028 — `acf` can return correlations larger than one
+- **Found:** 2026-12-28, audit of the correlation-function code
+- **Status:** open (pinned file; fix in any port)
+- **Where:** analyses/male_particle_eda_v001/analysis.py:85-92 (`acf`)
+- **Symptom:** the lag-k covariance is averaged over T-k terms but the variance over T, so the estimate is not bounded by one and the ACF is not positive semi-definite
+- **Repro:** `acf(np.r_[10, np.zeros(8), 10.], 9)[-1] == 4.0`
+- **Impact:** negligible in the report: lags stop at 120 of 960 sampled frames, so the two normalizations differ by at most 14%, and the plotted curves are smooth and below one. It matters for short series or lags near T
+- **Regression test:** tests/analysis/test_particle_eda_estimators.py::test_regression_D028_acf_bounded_by_one (strict xfail until fixed)
+- **Fix:** none in the pinned file. A port should divide both by T (the standard biased estimator) or both by T-k and say so
+
+## D-029 — the minute-block bootstrap has a 28-frame seventeenth block
+- **Found:** 2026-12-28, audit of the correlation-function code
+- **Status:** open (pinned file; fix in any port)
+- **Where:** analyses/male_particle_eda_v001/analysis.py:95-102 (`bootstrap_mean`)
+- **Symptom:** 28,800 frames at 1001/30000 s are 16.02 minutes; `np.minimum(minute, 16)` makes 16 blocks of ~1,798 frames and one of 28, and the resampler draws all 17 with equal probability
+- **Repro:** `np.bincount(np.minimum((np.arange(28800) * 1001 / 30000 / 60).astype(int), 16))[-1] == 28`
+- **Impact:** small: a draw of the sliver adds almost no weight, so the effective block count is ~16 and the MSD intervals are slightly wide. With 300 draws, the 2.5% and 97.5% quantiles also carry Monte Carlo noise
+- **Regression test:** tests/analysis/test_particle_eda_estimators.py::test_regression_D029_blocks_are_whole_minutes (strict xfail until fixed)
+- **Fix:** none in the pinned file. A port should fold the remainder into block 15 (`np.minimum(minute, 15)`) or draw blocks with probability proportional to length
+
+## D-030 — importing the male EDA changes global matplotlib settings
+- **Found:** 2026-12-28, writing CI tests for the correlation-function code
+- **Status:** open (worked around)
+- **Where:** analyses/male_particle_eda_v001/analysis.py:10-11, 25-26 (`matplotlib.use('Agg')` and `plt.rcParams.update` at import)
+- **Symptom:** after the import, `axes.spines.top/right`, `figure.dpi` and the backend are changed for every later figure in the same process
+- **Repro:** compare `dict(matplotlib.rcParams)` before and after `exec_module` of the file
+- **Impact:** none on the October run (a standalone process). In a shared test process it would restyle other tests' figures
+- **Regression test:** none (the loader in tests/analysis/test_particle_eda_estimators.py imports inside `matplotlib.rc_context()`)
+- **Fix:** none in the pinned file. A port should set the style inside its plotting functions

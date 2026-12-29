@@ -51,6 +51,19 @@ AR(1), cell-mean invariance, constant-value bootstrap, rotation invariance, and
 invalid inputs. Full input artifact checksums and per-frame count reconciliation
 are required. Track displacement ceilings and PDF counts are asserted.
 
+Those tests run only under Slurm. The CI suite for these estimators is
+[`tests/analysis/test_particle_eda_estimators.py`](../../tests/analysis/test_particle_eda_estimators.py).
+It loads the pinned `analysis.py` by path and adds property tests of each
+estimator. It also runs `spatial` and `motion` end to end on synthetic patterns
+with known g(r), time-mixed ratio and velocity autocorrelation. Two of those
+patterns reproduce the biases noted above: the time-mixed baseline pairs a
+sedentary animal with itself, and back-to-back velocity intervals that share an
+endpoint give a VACF of -1/2 from position noise alone. The 2026-12 audit
+found no error that changes the report's numbers. Two minor ones are logged:
+DEFECTS.md D-028 (`acf` is not bounded by one; at the report's lags the effect
+is at most 14% and no plotted value exceeds one) and D-029 (a 28-frame last
+block in the MSD bootstrap, which widens its intervals slightly).
+
 All controls are computational; identities remain experimentally assigned and
 not ground-truth validated. No diffusion coefficient, social force, burrow
 location, female interaction or true abundance is estimated.
