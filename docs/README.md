@@ -68,6 +68,11 @@ agent/tool configuration are deliberately excluded from this reorganization.
   cameras with the v008 models: `crab run configs/pipeline/v008_both_sexes_w20400_v001.yaml`, then
   `crab analyze track-figures` (durations, tracks on the video, timelines, what bridging joined;
   PNGs and a summary CSV in the git-ignored run folder).
+- Male and female correlation functions on the same window, with male-female cross terms,
+  female/male ratios and 95% bands: `crab analyze correlations configs/pipeline/v008_both_sexes_w20400_v001.yaml
+  --out DIR`, then `crab analyze correlation-figures DIR`. A port of the
+  [October male EDA](analyses/male_particle_eda_v001.md) estimators, with D-028, D-029 and D-031 fixed;
+  what each band means is in the module docstring of `src/fiddler_crab/analysis/correlations.py`.
 - [A vision-model pass that stays independent of the female labels](handoff_v008/VLM_PLAN.md); step 1, the
   [blind human labelling sample](../checks/female_blind_labels_v001/INSTRUCTIONS.md) — `crab review blind-sample`;
   the interface, calls and scoring — `crab vlm call`, `crab vlm score` (stub model only).

@@ -39,7 +39,7 @@ One YAML file per run in `configs/pipeline/`. The format is documented in
 | `demo300_male_v001.yaml` | male path on the committed 300-frame demo | nothing outside git (CI runs it) |
 | `v008_cam2_3_w20400_v001.yaml` | female path on Cam 2_3 frames 20400–24000, reusing the full-video v008 chunks | the video and `predictions/v008_cam2_3/` |
 | `female_blind_vlm_stub_v001.yaml` | VLM calls and scoring on the 400 blind strips, stub model | the sample folder (labels and key are in git) |
-| `v008_both_sexes_w20400_v001.yaml` | both sexes on frames 20400–22399 of both cameras: female pilot tracks (full-video runs, sliced) and v008 males, each bridged with S1; input of `crab analyze track-figures` | the v008 chunks and full-video pilot runs |
+| `v008_both_sexes_w20400_v001.yaml` | both sexes on frames 20400–22399 of both cameras: female pilot tracks (full-video runs, sliced) and v008 males, each bridged with S1; input of `crab analyze track-figures` and `crab analyze correlations` | the v008 chunks and full-video pilot runs |
 
 Outputs go to `<output_root>/<camera>/<stage>/` and `<output_root>/_run/<stage>/`
 for stages that span cameras. `RUN.json` at the root names the run that owns
@@ -139,7 +139,7 @@ src/fiddler_crab/
   predict/v008.py   v008 top-down inference in chunks; chunk loading; pilot input tables
   tracklets/        body_first (tracker), male (.slp -> tables), male_v008 (chunks -> tables), female_pilot, female_obs
   bridging/         score-based gap bridging: candidates, features, scorer, hold-out, compare, export, ...
-  analysis/         female_agreement, durations, track_figures
+  analysis/         female_agreement, durations, track_figures, correlations, correlation_figures
   review/           blind_sample, identity_sheets, burrow_alignment
   vlm/              interface, calls, stub, strips, agreement
   pipeline/         config (run files), stages (what each runs), receipts, runner, cli (`crab run`)

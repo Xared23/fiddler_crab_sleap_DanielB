@@ -63,6 +63,10 @@ found no error that changes the report's numbers. Two minor ones are logged:
 DEFECTS.md D-028 (`acf` is not bounded by one; at the report's lags the effect
 is at most 14% and no plotted value exceeds one) and D-029 (a 28-frame last
 block in the MSD bootstrap, which widens its intervals slightly).
+The port of these estimators, `crab analyze correlations`
+(`src/fiddler_crab/analysis/correlations.py`), fixes both. It also leaves self-pairs out
+of the time-mixed baseline (D-031), the bias flagged above. On the v008 window
+(frames 20400-22399) that raised the same-sex R at 50-100 px from 0.71-0.82 to 0.85-0.94.
 
 All controls are computational; identities remain experimentally assigned and
 not ground-truth validated. No diffusion coefficient, social force, burrow

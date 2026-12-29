@@ -17,6 +17,8 @@ Subcommands so far::
     crab tracklets female-obs ...         # female pilot -> observation table
     crab analyze female-agreement ...     # bridging links vs the pilot's links
     crab analyze durations ...            # tracklet-duration figure and CSV
+    crab analyze correlations RUN ...     # male/female correlation functions, with bands
+    crab analyze correlation-figures DIR  # figures of those curves
     crab review blind-sample ...          # blind labelling strips (needs video)
     crab review identity-sheets ...       # identity-across-gaps sheets (needs video)
     crab review burrows ...               # burrow labels vs a video over time (needs video)
@@ -113,6 +115,10 @@ SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
                                "tracklet durations before and after gap bridging (figure)"),
     ("analyze", "track-figures"): ("fiddler_crab.analysis.track_figures",
                                    "male vs female tracks before and after bridging, from a crab run (figures)"),
+    ("analyze", "correlations"): ("fiddler_crab.analysis.correlations",
+                                  "male and female correlation functions, cross terms and ratios, with bands"),
+    ("analyze", "correlation-figures"): ("fiddler_crab.analysis.correlation_figures",
+                                         "figures of `crab analyze correlations` output"),
     ("review", "blind-sample"): ("fiddler_crab.review.blind_sample",
                                  "blind, stratified labelling strips of female tracks"),
     ("review", "identity-sheets"): ("fiddler_crab.review.identity_sheets",

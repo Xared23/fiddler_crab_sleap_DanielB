@@ -273,7 +273,7 @@
 
 ## D-028 — `acf` can return correlations larger than one
 - **Found:** 2026-12-28, audit of the correlation-function code
-- **Status:** open (pinned file; fix in any port)
+- **Status:** open in the pinned file; fixed in the port `src/fiddler_crab/analysis/correlations.py` (2026-12-28; regression test `tests/analysis/test_correlations.py::test_regression_D028_acf_bounded_by_one`)
 - **Where:** analyses/male_particle_eda_v001/analysis.py:85-92 (`acf`)
 - **Symptom:** the lag-k covariance is averaged over T-k terms but the variance over T, so the estimate is not bounded by one and the ACF is not positive semi-definite
 - **Repro:** `acf(np.r_[10, np.zeros(8), 10.], 9)[-1] == 4.0`
@@ -283,7 +283,7 @@
 
 ## D-029 — the minute-block bootstrap has a 28-frame seventeenth block
 - **Found:** 2026-12-28, audit of the correlation-function code
-- **Status:** open (pinned file; fix in any port)
+- **Status:** open in the pinned file; fixed in the port `src/fiddler_crab/analysis/correlations.py` (2026-12-28; regression test `tests/analysis/test_correlations.py::test_regression_D029_blocks_are_equal`)
 - **Where:** analyses/male_particle_eda_v001/analysis.py:95-102 (`bootstrap_mean`)
 - **Symptom:** 28,800 frames at 1001/30000 s are 16.02 minutes; `np.minimum(minute, 16)` makes 16 blocks of ~1,798 frames and one of 28, and the resampler draws all 17 with equal probability
 - **Repro:** `np.bincount(np.minimum((np.arange(28800) * 1001 / 30000 / 60).astype(int), 16))[-1] == 28`
@@ -300,3 +300,23 @@
 - **Impact:** none on the October run (a standalone process). In a shared test process it would restyle other tests' figures
 - **Regression test:** none (the loader in tests/analysis/test_particle_eda_estimators.py imports inside `matplotlib.rc_context()`)
 - **Fix:** none in the pinned file. A port should set the style inside its plotting functions
+
+## D-031 — the time-mixed baseline pairs a crab with itself
+- **Found:** 2026-12-28, male/female correlation comparison (`crab analyze correlations`)
+- **Status:** open in the pinned file (disclosed in its report); fixed in the port
+- **Where:** analyses/male_particle_eda_v001/analysis.py `spatial()` (time-mixed pairs), and the first draft of `spatial_stats` in src/fiddler_crab/analysis/correlations.py
+- **Symptom:** the baseline pairs every crab at t with every crab at t + 10-30 s, the crab itself included. A sedentary crab adds a pair at r ~ 0 to the baseline but never to the same-time histogram, so R(r) is pushed below one out to the displacement scale (rms ~ 40-60 px at 10 s here), which reads as short-range avoidance
+- **Repro:** crabs that never move: R(r < 100 px) is well below 1 with self-pairs and exactly 1 without
+- **Impact:** on the v008 window the same-sex R averaged over 50-100 px rose from 0.71-0.82 to 0.85-0.94 (both sexes, both cameras) once self-pairs were left out; the report already warns that its time-mixed reference "includes persistent self positions"
+- **Regression test:** tests/analysis/test_correlations.py::test_regression_D031_mixed_baseline_leaves_out_self_pairs, ::test_regression_D031_sedentary_crabs_give_r_of_one_not_below
+- **Fix:** `mixed_histogram` drops pairs with one trajectory id from the within-sex baseline and from its pair total. A crab whose trajectory broke can still meet itself under another id
+
+## D-032 — alpha2 is NaN for tiny but non-zero displacements
+- **Found:** 2026-12-28, CI Hypothesis profile on tests/analysis/test_correlations.py
+- **Status:** fixed in the port; open in the pinned file (analyses/male_particle_eda_v001/analysis.py `displacement_stats`, same arithmetic)
+- **Where:** src/fiddler_crab/analysis/correlations.py `displacement_moments`
+- **Symptom:** `mean(r2**2) / (2 * msd**2)` underflows to 0/0 when steps are ~1e-160 px, giving NaN and a RuntimeWarning although MSD > 0
+- **Repro:** `displacement_moments(np.full((2, 2), 1e-160))[1]` is NaN
+- **Impact:** none on real data (steps are 0 or far above 1e-150 px); it surfaced as a test warning
+- **Regression test:** tests/analysis/test_correlations.py::test_regression_D032_alpha2_survives_tiny_displacements
+- **Fix:** scale by the MSD before squaring: `mean((r2 / msd)**2) / 2 - 1`
