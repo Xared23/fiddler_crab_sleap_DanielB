@@ -196,23 +196,36 @@ def _bridge_inputs(cfg: Path) -> Tuple[Tuple[str, Path], ...]:
 
 
 def male_steps(config: RunConfig, cam: Camera) -> List[Step]:
-    """male_tracklets -> male_bridge, from the camera's raw ``.predictions.slp``."""
+    """male_tracklets -> male_bridge.
+
+    Tracklets come from the camera's raw ``.predictions.slp`` (v007) when it
+    names one, otherwise from the window's v008 male chunks.
+    """
     s, cid = config.stages, cam.video_id
     steps: List[Step] = []
     tracks_dir = step_dir(config, cid, "male_tracklets")
     if "male_tracklets" in s:
-        assert cam.male_predictions is not None and cam.size is not None, \
-            f"camera {cid}: male_tracklets needs `male_predictions` and `size`"
+        assert cam.size is not None, f"camera {cid}: male_tracklets needs `size`"
         tracker = project_path(s["male_tracklets"].get("config", DEFAULT_TRACKER))
-        argv = ["tracklets", "male", "--predictions", _p(cam.male_predictions), "--out", _p(tracks_dir),
-                "--width", str(cam.size[0]), "--height", str(cam.size[1]), "--video-id", cid,
-                "--config", _p(tracker), "--dataset-id", config.run_id]
-        inputs = [("predictions", cam.male_predictions), ("tracker_config", tracker)]
+        common = ["--out", _p(tracks_dir), "--width", str(cam.size[0]), "--height", str(cam.size[1]),
+                  "--video-id", cid, "--config", _p(tracker), "--dataset-id", config.run_id]
+        inputs: List[Tuple[str, Path]] = [("tracker_config", tracker)]
+        needs: Tuple[str, ...] = ()
+        if cam.male_predictions is not None:
+            argv = ["tracklets", "male", "--predictions", _p(cam.male_predictions), *common]
+            inputs.append(("predictions", cam.male_predictions))
+            code: Tuple[str, ...] = ("tracklets/male.py", "tracklets/body_first.py", "io")
+        else:
+            chunks = cam.male_chunks or step_dir(config, cid, "predict_male")
+            argv = ["tracklets", "male-v008", "--chunks", _p(chunks), "--start", str(cam.frames[0]),
+                    "--stop", str(cam.frames[1]), *common]
+            needs = (f"{cid}/predict_male",)
+            code = ("tracklets/male_v008.py", "tracklets/male.py", "tracklets/body_first.py", "predict", "io")
         if cam.water_regions is not None:
             argv += ["--water-regions", _p(cam.water_regions)]
             inputs.append(("water_regions", cam.water_regions))
-        steps.append(Step("male_tracklets", cid, tracks_dir, tuple(argv), inputs=tuple(inputs),
-                          code=("tracklets/male.py", "tracklets/body_first.py", "io")))
+        steps.append(Step("male_tracklets", cid, tracks_dir, tuple(argv), needs=needs, inputs=tuple(inputs),
+                          code=code))
     if "male_bridge" in s:
         cfg = project_path(s["male_bridge"].get("config", DEFAULT_BRIDGE))
         folder = step_dir(config, cid, "male_bridge")

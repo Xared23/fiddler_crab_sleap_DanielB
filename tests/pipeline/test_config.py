@@ -107,3 +107,14 @@ def test_committed_run_files_parse_and_plan(path: Path) -> None:
     assert config.output_root == PROJECT_ROOT / "outputs" / config.run_id
     steps = plan(config)
     assert steps and all(s.directory.is_relative_to(config.output_root) for s in steps)
+
+
+def test_male_tracklets_read_v008_chunks_without_an_slp() -> None:
+    raw = {"run_id": "v", "cameras": {"Cam_A": {"frames": [40, 120], "size": [100, 50],
+                                                "male_chunks": "predictions/x/male_t020"}},
+           "stages": {"male_tracklets": {}, "male_bridge": {}}}
+    steps = {s.key: s for s in plan(parse_run(raw))}
+    step = steps["Cam_A/male_tracklets"]
+    assert step.argv is not None and step.argv[:2] == ("tracklets", "male-v008")
+    assert step.argv[step.argv.index("--start") + 1] == "40" and step.needs == ("Cam_A/predict_male",)
+    assert "Cam_A/predict_male" in steps and "tracklets/male_v008.py" in step.code

@@ -99,6 +99,8 @@ SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
                           "GPU: v008 inference of one sex over a window, in resumable chunks"),
     ("tracklets", "male"): ("fiddler_crab.tracklets.male",
                             "body-first male tracklets from a raw .predictions.slp"),
+    ("tracklets", "male-v008"): ("fiddler_crab.tracklets.male_v008",
+                                 "body-first male tracklets from a window of v008 male chunks"),
     ("tracklets", "female-pilot"): ("fiddler_crab.tracklets.female_pilot",
                                     "the frozen female pilot's track stage on v008 chunks"),
     ("tracklets", "female-obs"): ("fiddler_crab.tracklets.female_obs",
