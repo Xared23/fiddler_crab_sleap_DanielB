@@ -81,7 +81,7 @@ committed before the [data policy](docs/DATA.md).
 | `crab predict` | v008 SLEAP inference over a window, in resumable 40-frame chunks (GPU) |
 | `crab tracklets` | male tracklets (`male`, `male-v008`), the female pilot (`female-pilot`), female observation tables (`female-obs`) |
 | `crab bridge` | gap bridging: `run`, plus fitting, sweeps and comparisons of the scorer |
-| `crab analyze` | durations, female agreement with the pilot, track figures |
+| `crab analyze` | durations, female agreement with the pilot, track figures, male/female correlation functions and their figures |
 | `crab review` | blind labelling strips, identity sheets and burrow overlays for people to check |
 | `crab vlm` | vision-model calls and their scoring (stub model only) |
 | `crab verify` | checks every pinned file against its recorded sha256 |
@@ -96,7 +96,7 @@ settings. The format is in [Architecture](docs/ARCHITECTURE.md#run-files).
 |---|---|---|
 | `demo300_male_v001.yaml` | male path on the 300-frame demo | nothing |
 | `v008_cam2_3_w20400_v001.yaml` | female path on Cam 2_3, frames 20400–24000 | the video and v008 female and male chunks |
-| `v008_both_sexes_w20400_v001.yaml` | both sexes on both cameras, frames 20400–22399; feeds `crab analyze track-figures` | the v008 chunks and full-video pilot runs |
+| `v008_both_sexes_w20400_v001.yaml` | both sexes on both cameras, frames 20400–22399; feeds `crab analyze track-figures` and `crab analyze correlations` | the v008 chunks and full-video pilot runs |
 | `female_blind_vlm_stub_v001.yaml` | vision-model calls and scoring with the stub model | the blind-sample strips |
 
 Videos (`crab_vids/`), model checkpoints (`models/**/*.ckpt`) and predictions
