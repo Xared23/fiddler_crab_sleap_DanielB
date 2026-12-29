@@ -62,6 +62,10 @@ agent/tool configuration are deliberately excluded from this reorganization.
   — `crab tracklets female-obs`, `crab bridge`, `crab analyze female-agreement`
   (`jobs/female_gap_bridging_v001.slurm`); durations before and after:
   `crab analyze durations` ([figure](figures/tracklet_durations_gap_bridging.png)).
+- Males vs females, before vs after S1 bridging, on the same frames (20400–22399) of both
+  cameras with the v008 models: `crab run configs/pipeline/v008_both_sexes_w20400_v001.yaml`, then
+  `crab analyze track-figures` (durations, tracks on the video, timelines, what bridging joined;
+  PNGs and a summary CSV in the git-ignored run folder).
 - [A vision-model pass that stays independent of the female labels](handoff_v008/VLM_PLAN.md); step 1, the
   [blind human labelling sample](../checks/female_blind_labels_v001/INSTRUCTIONS.md) — `crab review blind-sample`;
   the interface, calls and scoring — `crab vlm call`, `crab vlm score` (stub model only).

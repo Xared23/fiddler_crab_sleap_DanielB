@@ -10,7 +10,7 @@ The shared pipeline turns video into crab tracks, in five stages:
 video ──> predict v008 ──┬── female chunks ──> female_pilot ──> female_obs ──> female_bridge ──> female_agreement
           (40-frame npz) └── male chunks ────┘ (frozen pilot)   (obs table)    (learned S1)     (vs pilot links)
 
-raw v007 .predictions.slp ──────────────────> male_tracklets ──> male_bridge
+raw v007 .predictions.slp, or male chunks ───> male_tracklets ──> male_bridge
                                                (body-first)       (learned S1)
 
 blind-sample strips + human labels ─────────> vlm_calls ──> vlm_score
@@ -39,6 +39,7 @@ One YAML file per run in `configs/pipeline/`. The format is documented in
 | `demo300_male_v001.yaml` | male path on the committed 300-frame demo | nothing outside git (CI runs it) |
 | `v008_cam2_3_w20400_v001.yaml` | female path on Cam 2_3 frames 20400–24000, reusing the full-video v008 chunks | the video and `predictions/v008_cam2_3/` |
 | `female_blind_vlm_stub_v001.yaml` | VLM calls and scoring on the 400 blind strips, stub model | the sample folder (labels and key are in git) |
+| `v008_both_sexes_w20400_v001.yaml` | both sexes on frames 20400–22399 of both cameras: female pilot tracks (full-video runs, sliced) and v008 males, each bridged with S1; input of `crab analyze track-figures` | the v008 chunks and full-video pilot runs |
 
 Outputs go to `<output_root>/<camera>/<stage>/` and `<output_root>/_run/<stage>/`
 for stages that span cameras. `RUN.json` at the root names the run that owns
@@ -63,7 +64,7 @@ with project-relative paths. The command is recorded in the stage's receipt.
 | `female_obs` | `crab tracklets female-obs` | pilot `tracks.csv`, `track_points.csv.gz` | `observations.parquet` (`fiddler_crab.io.schema.OBS_SCHEMA` + centroid columns), `tracklets.csv`, `INPUT.json` |
 | `female_bridge`, `male_bridge` | `crab bridge run` | an observation table; the bridging YAML and its scorer | `links.parquet`, `trajectories.parquet`, `observations.parquet`, `GAP_BRIDGING_COMPLETE.json` |
 | `female_agreement` | `crab analyze female-agreement` | `tracklets.csv`; the bridging folder | `agreement.json`: pilot links reproduced, contradicted or open; new links by gap and flags |
-| `male_tracklets` | `crab tracklets male` | raw five-node `.predictions.slp`; `configs/tracking/body_first_v001.yaml` | `<video>.tracked.slp`, `observations.parquet` (`OBS_SCHEMA`), `tracklets.parquet` (`TRACK_SCHEMA`), `TRACKLETS_COMPLETE.json` |
+| `male_tracklets` | `crab tracklets male` (v007), or `crab tracklets male-v008` when the camera names no `.slp` | raw five-node `.predictions.slp`, or the window's v008 male chunks; `configs/tracking/body_first_v001.yaml` | `observations.parquet` (`OBS_SCHEMA`), `tracklets.parquet` (`TRACK_SCHEMA`), `TRACKLETS_COMPLETE.json`; from an `.slp` also `<video>.tracked.slp` |
 | `vlm_calls` | `crab vlm call` | blind-sample `labels.csv` (item ids, image paths); strips if the model needs them | `vlm_calls.parquet`: `item_id` plus `vlm_*` columns only |
 | `vlm_score` | `crab vlm score` | `vlm_calls.parquet`; labellers' `labels*.csv`; `_key/KEY.csv` | `agreement.json`: per flag group, coverage, agreement and `not_crab` precision with exact intervals; `hand_to_model` against the bar |
 
@@ -136,9 +137,9 @@ src/fiddler_crab/
   paths.py          PROJECT_ROOT
   io/               receipts (sha256, atomic JSON, pinned-file lockfile), schema (NODES, OBS/TRACK schemas)
   predict/v008.py   v008 top-down inference in chunks; chunk loading; pilot input tables
-  tracklets/        body_first (tracker), male (.slp -> tables), female_pilot (frozen pilot), female_obs
+  tracklets/        body_first (tracker), male (.slp -> tables), male_v008 (chunks -> tables), female_pilot, female_obs
   bridging/         score-based gap bridging: candidates, features, scorer, hold-out, compare, export, ...
-  analysis/         female_agreement, durations
+  analysis/         female_agreement, durations, track_figures
   review/           blind_sample, identity_sheets, burrow_alignment
   vlm/              interface, calls, stub, strips, agreement
   pipeline/         config (run files), stages (what each runs), receipts, runner, cli (`crab run`)

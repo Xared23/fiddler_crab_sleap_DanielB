@@ -111,6 +111,8 @@ SCRIPTS: Dict[Tuple[str, str], Tuple[str, str]] = {
                                       "gap-bridging links on female tracklets vs the pilot's"),
     ("analyze", "durations"): ("fiddler_crab.analysis.durations",
                                "tracklet durations before and after gap bridging (figure)"),
+    ("analyze", "track-figures"): ("fiddler_crab.analysis.track_figures",
+                                   "male vs female tracks before and after bridging, from a crab run (figures)"),
     ("review", "blind-sample"): ("fiddler_crab.review.blind_sample",
                                  "blind, stratified labelling strips of female tracks"),
     ("review", "identity-sheets"): ("fiddler_crab.review.identity_sheets",
