@@ -1,6 +1,6 @@
 # How to check the female tracking work
 
-[Documentation index](../README.md) · [Plan](PLAN.md) · [Models](MODELS.md)
+[Documentation index](../README.md) · [Plan](PLAN.md) · [Models](../V008_MODELS.md)
 
 Paths are project-relative. Written 2026-12-23.
 

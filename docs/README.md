@@ -7,8 +7,8 @@ agent/tool configuration are deliberately excluded from this reorganization.
 
 ## Start here: v008 models and female tracking (December 2026)
 
-- **[v008 models: what they are, accuracy, who labeled the training data, how to run them](female_tracking/MODELS.md)**
-  — current male (200 epochs) and female models; checkpoints are not in git.
+- **[v008 models: what they are, accuracy, who labeled the training data, how to run them](V008_MODELS.md)**
+  — current male (200 epochs) and female models, both training sets; checkpoints are not in git.
 - **[Plan: from flickering female detections to reliable tracks](female_tracking/PLAN.md)**
   — the four-step plan (low threshold, gap filling, motionless flags, male cross-check) plus burrows, and what a
   2-minute pilot found.

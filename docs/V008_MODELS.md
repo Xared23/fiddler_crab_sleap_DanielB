@@ -1,7 +1,7 @@
 # v008 models: what they are, how good they are, how to run them
 
-[Documentation index](../README.md) · [Female tracking plan](PLAN.md) · [How to check it](CHECKING.md) ·
-[v008 training record](../V008_RETRAINING.md) · [VLM labeling log](../vlm_labeling_progress.md)
+[Documentation index](README.md) · [Female tracking plan](female_tracking/PLAN.md) · [How to check it](female_tracking/CHECKING.md) ·
+[v008 training record](V008_RETRAINING.md) · [VLM labeling log](vlm_labeling_progress.md)
 
 Paths are project-relative. Written 2026-12-30.
 
@@ -29,9 +29,30 @@ Both are SLEAP **top-down** models:
 | Female | FBody (one point) | FBody | 22 frames, 1,841 crabs | 4 frames, 338 crabs |
 
 Both run on full-resolution frames (7680×4320, scale 1.0), converted to grayscale. Training and validation splits are in
-`data/labels/v008/<sex>/{train,val}.slp`. How they were built is in [V008_RETRAINING.md](../V008_RETRAINING.md).
+`data/labels/v008/<sex>/{train,val}.slp`. How they were built is in [V008_RETRAINING.md](V008_RETRAINING.md).
 
-## Who labeled the female training set
+## Who labeled the training sets
+
+Both sets are about two-thirds human labels. The human frames all come from one clip (`clip_cam2_8k.mp4`); the
+VLM-only frames come from the full videos, and the VLM started those from model predictions.
+
+### Male
+
+The 25 training frames hold 3,571 labels (crabs with a visible Shell point), and 2,262 of them (63%) were placed by
+a person. Counts were checked against the original human file `danlabels.v007.slp` (19 frames, project root), and
+every original human point is still in place.
+
+| Frames | Count | Labels | Origin |
+|---|---|---|---|
+| Human-labeled clip frames | 17 | 2,322 | 2,262 by a person, 60 added by the VLM (1–7 per frame) |
+| VLM-only frames (4 from Crab_Cam_2_2, 4 from Crab_Cam_2_3) | 8 | 1,249 | VLM, starting from model predictions |
+
+- **Two of the VLM frames came from the first VLM pilot:** Cam 2_2 frames 192 and 14016.
+- **Validation:** 2 human frames (clip frames 84 and 1359) and 2 VLM-only frames (Cam 2_2 frame 20928, Cam 2_3
+  frame 10560).
+- **Why 3,571 and not 3,611:** the v008 record counts 3,611 crabs, but 40 of them have no Shell point placed.
+
+### Female
 
 The 22 training frames hold 1,841 labels, and 1,185 of them (64%) were placed by a person. Counts were checked
 against the original human file `data/labels/Female_data/female_labels.v002.slp`, and every original human point is
@@ -47,8 +68,6 @@ still in place.
 - **The rest barely changed:** the other 13 human frames gained 0–4 VLM labels each.
 - **Validation:** 2 human frames (clip frames 481 and 1252) and 2 VLM-only frames (Cam 2_2 frame 14400, Cam 2_3
   frame 20928).
-
-All the human frames come from one clip, while all the VLM frames come from the full videos.
 
 ## Accuracy
 
@@ -72,7 +91,7 @@ if its body point is within 20 px of a true crab, with each crab matched at most
 - **Scoring on VLM frames is partly circular:** the VLM labels started from earlier model predictions, so they partly
   check a model against its own guesses.
 
-This is why the female plan ([PLAN.md](PLAN.md)) uses information across frames.
+This is why the female plan ([PLAN.md](female_tracking/PLAN.md)) uses information across frames.
 
 ## Running them
 
@@ -99,4 +118,4 @@ python checks/handoff_check_v001/predict_example.py --models <folder with male/ 
 - **Crab_Cam_2_3:** they fit with **no shift**, checked by eye. An automatic fit's (−7, −9) px shift was wrong (see
   `checks/female_temporal_pilot_v002/burrows_overlay_zoom.jpg`).
 - **Other videos:** overlay the points on a frame first.
-- **More detail:** [BURROW_LOCATIONS.md](../BURROW_LOCATIONS.md).
+- **More detail:** [BURROW_LOCATIONS.md](BURROW_LOCATIONS.md).

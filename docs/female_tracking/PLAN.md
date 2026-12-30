@@ -1,6 +1,6 @@
 # Plan: from flickering female detections to reliable tracks
 
-[Documentation index](../README.md) · [How to check it](CHECKING.md) · [Models](MODELS.md)
+[Documentation index](../README.md) · [How to check it](CHECKING.md) · [Models](../V008_MODELS.md)
 
 Paths are project-relative. Written 2026-12-23.
 
