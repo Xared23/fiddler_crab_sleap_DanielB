@@ -1,0 +1,191 @@
+# Continuous integration for the fiddler crab pipeline (docs/CI.md).
+#
+# Runs on every pull request into `sam`, every push to `sam`, by hand, and
+# weekly (to catch dependency drift). Tests that need videos, models, full
+# predictions or a GPU skip themselves here; run them on Della with
+# `sbatch jobs/run_tests.slurm` before merging a PR that changes outputs.
+#
+# Actions are pinned to commit SHAs (tag in the comment); Dependabot bumps them.
+
+name: CI
+
+on:
+  pull_request:
+    branches: [sam]
+  push:
+    branches: [sam]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 1"
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  UV_FROZEN: "1"
+  HYPOTHESIS_PROFILE: ci
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+  # The repository tracks about 3 GB of outputs; check out code, receipts and
+  # the small fixtures only (no videos, models or prediction payloads).
+  SPARSE: |
+    /*
+    !/*/
+    /.github/
+    /src/
+    /tests/
+    /tools/
+    /scripts/
+    /configs/
+    /legacy/
+    /docs/
+    /jobs/
+    /analyses/
+    /data/
+    /demo/**/*.json
+    /demo/**/*.md
+    /demo/**/*.csv
+    /demo/crab_cam2_2_middle_300/observations.parquet
+    /demo/crab_cam2_2_middle_300/frames.parquet
+    /demo/crab_cam2_2_middle_300/*.predictions.slp
+    /demo/crab_cam2_2_middle_2000/observations.parquet
+    /demo/crab_cam2_2_middle_2000/frames.parquet
+    /checks/**/*.json
+    /checks/**/*.py
+    /checks/**/*.md
+    /checks/**/*.csv
+    /checks/**/*SHA256SUMS*
+    /models/**/*.json
+    /models/**/*.yaml
+    /predictions/**/*.json
+
+jobs:
+  lint:
+    name: lint (ruff)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          sparse-checkout: ${{ env.SPARSE }}
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - run: uv sync --only-group dev --no-install-project
+      - run: uv run --no-sync ruff check --output-format=github .
+
+  types:
+    name: types (mypy)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          sparse-checkout: ${{ env.SPARSE }}
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - run: uv sync
+      - run: uv run --no-sync mypy
+
+  test:
+    name: tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          sparse-checkout: ${{ env.SPARSE }}
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - name: Install ffmpeg (ffprobe with the native H.264 decoder; DEFECTS.md D-021)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+        with:
+          python-version: ${{ matrix.python }}
+          enable-cache: true
+      - run: uv sync
+      - name: pytest (no data, no GPU, no golden)
+        run: >
+          uv run --no-sync pytest -n auto -p no:cacheprovider
+          -m "not data and not gpu and not golden"
+          --cov --cov-report=term --cov-report=xml
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        if: matrix.python == '3.13'
+        with:
+          name: coverage-xml
+          path: coverage.xml
+          retention-days: 14
+
+  golden:
+    name: golden outputs
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          sparse-checkout: ${{ env.SPARSE }}
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - run: uv sync
+      - run: uv run --no-sync pytest -p no:cacheprovider -m golden
+
+  receipts:
+    name: receipts (pinned files)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          sparse-checkout: ${{ env.SPARSE }}
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - run: uv sync
+      - run: uv run --no-sync crab verify
+
+  hygiene:
+    name: hygiene (large files, links, hard-coded roots)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          sparse-checkout: ${{ env.SPARSE }}
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+          fetch-depth: 0
+      - name: Pick the comparison base
+        id: base
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "ref=origin/${{ github.base_ref }}" >> "$GITHUB_OUTPUT"
+          elif [ -n "${{ github.event.before }}" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            echo "ref=${{ github.event.before }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "ref=HEAD~1" >> "$GITHUB_OUTPUT"
+          fi
+      - run: python3 tools/check_hygiene.py --base "${{ steps.base.outputs.ref }}"

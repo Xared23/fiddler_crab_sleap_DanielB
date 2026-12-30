@@ -47,10 +47,13 @@ annotation. It does not infer long-lived animal identity through occlusion.
 
 ## Exact proposed method: `body_first_v001`
 
-Implementation: `scripts/body_first_tracklets.py`.
+Implementation: `fiddler_crab.tracklets.body_first` (`crab tracklets male` runs
+it on a `.predictions.slp` through `fiddler_crab.tracklets.male`). It is a
+tested copy of the frozen `legacy/scripts/body_first_tracklets.py` and of the
+Frame and validity primitives it imported, unmodified, from the published
+baseline `legacy/scripts/legacy_dataset/tracklets.py`
+(`tests/tracklets/test_body_first_equivalence.py`).
 Frozen candidate parameters: `configs/tracking/body_first_v001.yaml`.
-The published baseline `scripts/legacy_dataset/tracklets.py` is imported for its
-Frame and validity primitives but is NOT modified.
 
 1. **Body acceptance stays the same:** finite, in-image, visible Shell with
    score >=0.5. Body pairs within 5 pixels remain duplicate candidates and both

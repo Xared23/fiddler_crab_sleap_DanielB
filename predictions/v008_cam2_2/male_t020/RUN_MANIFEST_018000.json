@@ -1,0 +1,21 @@
+{
+ "script": "scripts/v008_pilot_runner.py",
+ "script_sha256": "fecf1effd81dcc0d8681c59322f7b52b8e046296a8484d07138d145db51fda2a",
+ "video": "crab_vids/Crab_Cam_2_2.mp4",
+ "sex": "male",
+ "start": 18000,
+ "stop": 21600,
+ "peak_threshold": 0.2,
+ "chunk": 40,
+ "batch_size": 1,
+ "max_instances": null,
+ "models": {
+  "models/v008/male/centroid": "b70036fd791b2c1111037a0860d893332afba1e4648276753a9a29b4d8e2f577",
+  "models/v008/male/centered": "da625592f768415367ae3c6232132e61376959c492703bc9102edd7d431db599"
+ },
+ "versions": {
+  "sleap_nn": "0.3.3",
+  "sleap_io": "0.9.2",
+  "torch": "2.13.0+cu130"
+ }
+}

@@ -19,14 +19,27 @@ models/**/*.ckpt
 *.slp
 *.parquet
 
-# Local dataset artifacts (not the documentation under docs/datasets/).
-/datasets/
+# Local dataset artifacts (not the documentation under docs/datasets/). The
+# legacy water-region config is pinned by configs/prediction/*.json, so keep it.
+/datasets/*
+!/datasets/legacy_native_tracklets_v001/
+/datasets/legacy_native_tracklets_v001/*
+!/datasets/legacy_native_tracklets_v001/config/
 
 # Local legacy payloads and incomplete demo builds must not be committed.
 /archive/
 /demo/.build_*/
 
 # Narrow exception: the bounded, self-contained collaborator demo.
+<<<<<<< HEAD
+=======
+!/demo/crab_cam2_2_middle_300/Crab_Cam_2_2.frames_014250_014549.mp4
+!/demo/crab_cam2_2_middle_300/Crab_Cam_2_2.frames_014250_014549.predictions.slp
+!/demo/crab_cam2_2_middle_300/Crab_Cam_2_2.frames_014250_014549.tracked.slp
+!/demo/crab_cam2_2_middle_300/observations.parquet
+!/demo/crab_cam2_2_middle_300/frames.parquet
+# The 2,000-frame demo (frames 13410-15409, lossless chunks; copied from my-code).
+>>>>>>> origin/sam
 !/demo/crab_cam2_2_middle_2000/chunk_*/Crab_Cam_2_2.frames_*.mp4
 !/demo/crab_cam2_2_middle_2000/chunk_*/Crab_Cam_2_2.frames_*.predictions.slp
 !/demo/crab_cam2_2_middle_2000/chunk_*/Crab_Cam_2_2.frames_*.tracked.slp
@@ -34,6 +47,7 @@ models/**/*.ckpt
 !/demo/crab_cam2_2_middle_2000/chunk_*/frames.parquet
 !/demo/crab_cam2_2_middle_2000/observations.parquet
 !/demo/crab_cam2_2_middle_2000/frames.parquet
+<<<<<<< HEAD
 # Female/static-reference additions to the same bounded demo (no source runs).
 !/demo/crab_cam2_2_middle_2000/chunk_*/Crab_Cam_2_2.frames_*.burrows.slp
 !/demo/crab_cam2_2_middle_2000/burrows/BurrowLabels3.slp
@@ -58,3 +72,42 @@ checks/handoff_check_v001/models/
 !/data/labels/**/*.slp
 !/checks/female_temporal_pilot_v002/male_female_distance_hist.png
 !/checks/female_temporal_pilot_v002/burrows_overlay_zoom.jpg
+=======
+
+# v008 hand-off (2026-12-23; docs/handoff_v008/INTEGRATION.md). Small hand labels are
+# tracked; checkpoints, full videos and answer-key clips stay ignored and are pinned
+# by docs/handoff_v008/SHA256SUMS.repo.
+!/data/labels/burrows/BurrowLabels3.slp
+!/checks/female_temporal_pilot_v002/answer_key/answer_key_f*.slp
+# v008 prediction chunks (scripts/v008_pilot_runner.py predict): payload, not source;
+# each folder's RUN_MANIFEST.json stays tracked.
+/predictions/v008_*/*/*.npz
+# Full-frame burrow overlays (3-4 MB each); the zoom overlays are tracked.
+/checks/burrow_alignment_v001/*/f*/burrows_overlay_full.jpg
+# Pilot runs here: OUT/predict_chunks is a symlink to a predictions/ folder.
+/checks/female_temporal_v008_*/predict_chunks
+# Full-video pilot payloads (about 80 MB points, 130-150 MB sheets); pinned by PAYLOAD_SHA256SUMS.
+/checks/female_temporal_v008_cam2_*_full/track_points.csv.gz
+/checks/female_temporal_v008_cam2_*_full/review/
+/checks/female_temporal_v008_cam2_*_full/burrows_overlay_full.jpg
+# Blind labelling strips (about 400 JPEGs); pinned by PAYLOAD_SHA256SUMS in the folder.
+/checks/female_blind_labels_v001/items/
+
+# Local agent planning scratch.
+.superpowers/
+
+# Tool caches and coverage output.
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Pipeline outputs (crab run). New outputs live on /scratch with a manifest;
+# only manifests, summaries and small fixtures are tracked (docs/DATA.md).
+/outputs/
+
+# Local experiments and their figures; never versioned or pushed.
+/experiments/
+>>>>>>> origin/sam

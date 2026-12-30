@@ -1,0 +1,25 @@
+track,f0,f1,x0,y0,x1,y1,missing,kind,sheet,row,verdict,notes,claude_call,claude_notes
+198,20543,20576,3110.564697265625,1688.1983642578125,3120.44482421875,1686.3804931640625,32,burrow,burrow_01.jpg,1,,,uncertain,"dark object before the gap, paler striped object after; 10 px jump"
+684,21577,21597,1533.91845703125,2025.9822998046875,1534.04248046875,2026.2005615234373,19,burrow,burrow_01.jpg,2,,,same,"object visible throughout the gap: detector miss, not a retreat"
+442,21711,21730,4276.25146484375,1908.2489013671875,4276.60791015625,1905.905029296875,18,burrow,burrow_01.jpg,3,,,same,crab visible throughout the gap: detector miss
+989,22039,22053,4478.35205078125,417.93115234375,4474.45751953125,418.5123901367188,13,burrow,burrow_01.jpg,4,,,same,object visible throughout the gap: detector miss
+684,22365,22389,1534.3033447265625,2024.121337890625,1535.9720458984375,2025.82080078125,23,burrow,burrow_01.jpg,5,,,same,object visible throughout the gap: detector miss
+684,22702,22727,1535.857177734375,2024.2535400390625,1536.0203857421875,2024.2529296875,24,burrow,burrow_01.jpg,6,,,same,object visible throughout the gap: detector miss
+491,22724,22736,3418.4833984375,2111.966796875,3420.20068359375,2110.198974609375,11,burrow,burrow_02.jpg,1,,,same,crab visible throughout the gap: detector miss
+1412,23238,23261,4264.55419921875,2864.148681640625,4264.47216796875,2862.51953125,22,burrow,burrow_02.jpg,2,,,same,crab visible throughout the gap: detector miss
+167,21324,21513,3490.33349609375,1240.339111328125,3492.6826171875,1232.459228515625,188,burrow_long,burrow_long_01.jpg,1,,,plausible,"crab enters the burrow (empty during gap), a similar crab emerges"
+28,21329,21592,3622.286865234375,638.3187255859375,3626.442138671875,636.1644897460938,262,burrow_long,burrow_long_01.jpg,2,,,different,before: dark burrow hole; during: a male with a yellow major claw arrives; after: track on the male
+17,21738,21860,3706.8740234375,527.8994140625,3686.4365234375,533.9970703125,121,burrow_long,burrow_long_01.jpg,3,,,different,a male with a yellow major claw occupies the burrow during the gap; track resumes on its claw (21 px jump)
+989,21750,21836,4479.828125,400.478515625,4490.2138671875,412.1896667480469,85,burrow_long,burrow_long_01.jpg,4,,,uncertain,scene at the burrow changes during the gap; resumes 16 px away on a different-looking object
+40,21757,21888,3975.903564453125,1483.798583984375,3974.4072265625,1483.9622802734375,130,burrow_long,burrow_long_01.jpg,5,,,same,crab legs visible throughout the gap: detector miss
+948,22349,22430,3872.666748046875,2930.58203125,3874.671630859375,2930.306396484375,80,burrow_long,burrow_long_01.jpg,6,,,plausible,crab partly inside the burrow during the gap; similar crab after
+491,22891,22972,3416.2978515625,2110.249755859375,3416.60107421875,2112.3798828125,80,burrow_long,burrow_long_02.jpg,1,,,plausible,crab partly inside the burrow during the gap
+1463,23286,23390,3372.17626953125,450.309326171875,3374.55615234375,458.15472412109375,103,burrow_long,burrow_long_02.jpg,2,,,plausible,crab partly inside the burrow during the gap
+117,20406,20415,3944.490478515625,3030.23974609375,3944.37744140625,3030.247802734375,8,fill,fill_01.jpg,1,,,same,stationary; animal shows a large white claw: possibly a male
+684,21379,21388,1532.3895263671875,2025.91796875,1532.271240234375,2025.8914794921875,8,fill,fill_01.jpg,2,,,same,stationary small object at a burrow rim
+198,21640,21646,3108.1630859375,1700.2047119140625,3108.24365234375,1699.9935302734375,5,fill,fill_01.jpg,3,,,same,stationary at burrow mouth
+34,21662,21668,4962.46435546875,935.6685791015624,4962.181640625,933.8828125,5,fill,fill_01.jpg,4,,,same,stationary
+17,21873,21882,3689.99951171875,528.6588134765625,3692.081298828125,529.850341796875,8,fill,fill_01.jpg,5,,,same,"tracked point is a bright yellow blob, likely a male major claw"
+426,22041,22049,4244.52978515625,1801.673095703125,4244.1943359375,1800.1783447265625,7,fill,fill_01.jpg,6,,,same,stationary; second track (cyan) adjacent
+989,22093,22100,4471.86376953125,422.3172607421875,4471.93017578125,422.1506958007813,6,fill,fill_02.jpg,1,,,same,small pale object at a burrow; crab or debris unclear
+13,22234,22244,3836.073486328125,354.2119445800781,3838.31005859375,356.0960998535156,9,fill,fill_02.jpg,2,,,same,stationary at burrow mouth

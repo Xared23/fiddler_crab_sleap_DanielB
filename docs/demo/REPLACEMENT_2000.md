@@ -1,5 +1,13 @@
 # 2,000-frame demo replacement: lossless video chunks
 
+> **On branch `sam`** this bundle was copied from `my-code` (commit 8edb144)
+> *beside* the 300-frame demo rather than replacing it: the gap-bridging
+> golden tests, hold-out sweeps and promotion floor are defined on
+> `demo/crab_cam2_2_middle_300/`. The 300-frame demo's frames 14250–14549 are
+> row-identical to the same frames of this bundle. Do not run
+> `jobs/replace_crab_demo_2000.sh` on `sam`: it archives the 300-frame demo and
+> commits and pushes to `my-code`.
+
 ## Current implementation
 
 The active replacement is **`demo/crab_cam2_2_middle_2000/`**, containing exactly

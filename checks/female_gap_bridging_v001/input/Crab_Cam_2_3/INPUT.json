@@ -1,0 +1,13 @@
+{
+ "video": "Crab_Cam_2_3",
+ "frames": [
+  20400,
+  22400
+ ],
+ "pilot": "checks/female_temporal_v008_cam2_3_full",
+ "rows": 316740,
+ "accepted": 275758,
+ "rejected": 40982,
+ "tracklets": 7845,
+ "pilot_tracks": 1331
+}

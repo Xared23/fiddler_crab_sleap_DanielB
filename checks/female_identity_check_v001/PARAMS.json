@@ -1,0 +1,17 @@
+{
+ "pilot": "checks/female_temporal_pilot_v002",
+ "video": "crab_vids/Crab_Cam_2_3.mp4",
+ "n_each": 8,
+ "min_duration_s": 30.0,
+ "seed": 0,
+ "fill_missing": [
+  5,
+  10
+ ],
+ "burrow_missing_min": 11,
+ "burrow_long_missing_min": 61,
+ "context_frames": 15,
+ "crop_px": 128,
+ "scale": 2,
+ "n_gaps": 11673
+}

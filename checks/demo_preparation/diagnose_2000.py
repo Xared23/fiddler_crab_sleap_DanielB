@@ -1,5 +1,5 @@
 """Finite read-only diagnosis of the failed demo encoding and Git publication state."""
-import os, sys, json, subprocess
+import os, sys, subprocess
 from pathlib import Path
 import cv2
 import numpy as np

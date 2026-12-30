@@ -1,0 +1,5 @@
+# Gate radius fit (bridge_gaps.py fit): nnls of r0 + k*sqrt(dt) to the q=0.99
+# quantile of net shell displacement, dt 1..60, input logs/female_gap_bridging_v001/input/Crab_Cam_2_2/observations.parquet.
+# rmse 2.79 px over 60 dt values.
+radius_r0_px: 0.00
+radius_k_px: 3.88
