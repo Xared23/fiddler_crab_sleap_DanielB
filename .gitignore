@@ -54,3 +54,7 @@ checks/**/mpl_cache_*/
 checks/**/predict_chunks/
 checks/v008_smoke/models/
 checks/handoff_check_v001/models/
+# Exceptions: label files are small and irreplaceable; two pilot figures are referenced by docs/female_tracking.
+!/data/labels/**/*.slp
+!/checks/female_temporal_pilot_v002/male_female_distance_hist.png
+!/checks/female_temporal_pilot_v002/burrows_overlay_zoom.jpg

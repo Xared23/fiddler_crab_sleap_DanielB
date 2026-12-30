@@ -24,15 +24,20 @@ def build(pilot):
     summ = json.loads((pilot / 'SUMMARY.json').read_text())
     for f_str, ak in summ['answer_key'].items():
         skel = sio.Skeleton(['Body'], name='crab_body')
-        v = sio.Video.from_filename(str((pilot / ak['clip']).resolve()))
+        clip = (pilot / ak['clip']).resolve()
+        v = sio.Video.from_filename(str(clip))
         assert v.shape[0] == ak['last_frame'] - ak['first_frame'] + 1, v.shape
         inst = [sio.PredictedInstance.from_numpy(np.array([[x, y]]), skeleton=skel, score=float(s),
                                                  point_scores=np.array([s])) for x, y, s in pre[f_str]['female_low']]
         lf = sio.LabeledFrame(video=v, frame_idx=ak['labeled_frame_index_in_clip'], instances=inst)
         out = pilot / 'answer_key' / f'answer_key_f{int(f_str):06d}.slp'
         assert not out.exists(), f'{out} exists; refusing to overwrite labels'
-        sio.save_slp(sio.Labels(labeled_frames=[lf], videos=[v], skeletons=[skel]), str(out))
-        r = sio.load_slp(str(out))
+        L = sio.Labels(labeled_frames=[lf], videos=[v], skeletons=[skel])
+        L.replace_filenames(new_filenames=[clip.name])     # clip sits next to the .slp; keeps the folder portable
+        sio.save_slp(L, str(out))
+        sio.load_slp(str(out), open_videos=False)
+        v.filename = str(clip)
+        r = sio.Labels(labeled_frames=[lf], videos=[v], skeletons=[skel])
         print(out.name, '| clip frame', r[0].frame_idx, '= video frame', f_str, '| suggestions',
               len(r[0].instances), '| image', r[0].image.shape)
 

@@ -5,6 +5,20 @@ The project-root and dataset-root README entry points are short navigation
 pointers, not duplicate copies of the notes. Dependency documentation and hidden
 agent/tool configuration are deliberately excluded from this reorganization.
 
+## Start here: v008 models and female tracking (December 2026)
+
+- **[v008 models: what they are, accuracy, who labeled the training data, how to run them](female_tracking/MODELS.md)**
+  — current male (200 epochs) and female models; checkpoints are not in git.
+- **[Plan: from flickering female detections to reliable tracks](female_tracking/PLAN.md)**
+  — the four-step plan (low threshold, gap filling, motionless flags, male cross-check) plus burrows, and what a
+  2-minute pilot found.
+- **[How to check the female tracking work](female_tracking/CHECKING.md)**
+  — label an answer key, review flagged tracks, score each step. Not done yet, so accuracy gains are unmeasured.
+- [v008 retraining: data, splits, job chain](V008_RETRAINING.md)
+- [VLM labeling log](vlm_labeling_progress.md) and [female skeleton notes](skeletons/female_v001.md)
+- Pilot code and the original notes for the project lead: `checks/female_temporal_pilot_v002/` (`README_PILOT.md`);
+  validation: `checks/v008_validation/` (project-relative).
+
 ## Active data, archive, and collaborator demo
 
 - **[Uploaded burrow locations: counts and pixel spacing](BURROW_LOCATIONS.md)**
@@ -22,7 +36,7 @@ agent/tool configuration are deliberately excluded from this reorganization.
 - [Demo bundle instructions](../demo/crab_cam2_2_middle_2000/README.md)
   — require the bundle's `DEMO_COMPLETE.json` before using generated payloads.
 
-## Current training and available models
+## Earlier training (v007 male, female_v002) and models
 
 - **[Female FBody training, held-out validation, and both-video predictions](FEMALE_V002.md)**
   — isolated `female_v002` pipeline using the latest male training worker;
