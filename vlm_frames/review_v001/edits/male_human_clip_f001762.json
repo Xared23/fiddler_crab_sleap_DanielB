@@ -1,0 +1,4 @@
+{"qc": {},
+ "candidates": {"C14": "add", "C79": "add", "C3": "add", "C128": "add_burrow", "C38": "add", "C20": "add", "C4": "add", "C125": "add_burrow"},
+ "added": [],
+ "notes": "Skipped C55 (water patch), C1 and C0 (likely duplicates near image top), C30 (dark)."}

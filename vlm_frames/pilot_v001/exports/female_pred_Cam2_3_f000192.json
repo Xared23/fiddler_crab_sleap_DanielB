@@ -1,0 +1,517 @@
+{
+ "source": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/predictions/female_v002/Crab_Cam_2_3/raw/Crab_Cam_2_3.frames_000160_000199.slp",
+ "videos": [
+  {
+   "filename": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4",
+   "shape": [
+    28800,
+    4320,
+    7680,
+    3
+   ]
+  }
+ ],
+ "skeletons": [
+  {
+   "name": null,
+   "nodes": [
+    "FBody"
+   ],
+   "edges": [],
+   "symmetries": []
+  }
+ ],
+ "frames": [
+  {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4",
+   "frame_idx": 192,
+   "instances": [
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3510.38,
+       27.99
+      ]
+     },
+     "track": null,
+     "score": 0.4236
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4025.92,
+       28.34
+      ]
+     },
+     "track": null,
+     "score": 0.6759
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       2408.56,
+       68.14
+      ]
+     },
+     "track": null,
+     "score": 0.3528
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4772.47,
+       164.27
+      ]
+     },
+     "track": null,
+     "score": 0.6747
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4030.07,
+       331.9
+      ]
+     },
+     "track": null,
+     "score": 0.2177
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       5134.31,
+       434.23
+      ]
+     },
+     "track": null,
+     "score": 0.4201
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3709.95,
+       748.48
+      ]
+     },
+     "track": null,
+     "score": 0.5794
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4494.62,
+       755.97
+      ]
+     },
+     "track": null,
+     "score": 0.7393
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3538.26,
+       840.23
+      ]
+     },
+     "track": null,
+     "score": 0.7216
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3374.12,
+       843.88
+      ]
+     },
+     "track": null,
+     "score": 0.4772
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4528.52,
+       914.21
+      ]
+     },
+     "track": null,
+     "score": 0.5798
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3938.44,
+       958.14
+      ]
+     },
+     "track": null,
+     "score": 0.4184
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3086.4,
+       1060.05
+      ]
+     },
+     "track": null,
+     "score": 0.516
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3380.66,
+       1071.87
+      ]
+     },
+     "track": null,
+     "score": 0.7523
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       2128.61,
+       1104.39
+      ]
+     },
+     "track": null,
+     "score": 0.2625
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       2982.26,
+       1177.87
+      ]
+     },
+     "track": null,
+     "score": 0.6789
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       5496.27,
+       1230.37
+      ]
+     },
+     "track": null,
+     "score": 0.5996
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3820.36,
+       1258.29
+      ]
+     },
+     "track": null,
+     "score": 0.2204
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4500.32,
+       1404.17
+      ]
+     },
+     "track": null,
+     "score": 0.4567
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3074.49,
+       1465.89
+      ]
+     },
+     "track": null,
+     "score": 0.4438
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3042.23,
+       1494.2
+      ]
+     },
+     "track": null,
+     "score": 0.8272
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3787.87,
+       1542.31
+      ]
+     },
+     "track": null,
+     "score": 0.7344
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       2824.65,
+       1575.81
+      ]
+     },
+     "track": null,
+     "score": 0.5857
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       2692.51,
+       1779.9
+      ]
+     },
+     "track": null,
+     "score": 0.6582
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3981.92,
+       1843.84
+      ]
+     },
+     "track": null,
+     "score": 0.6263
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4026.55,
+       1849.87
+      ]
+     },
+     "track": null,
+     "score": 0.4923
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3488.65,
+       1875.96
+      ]
+     },
+     "track": null,
+     "score": 0.7759
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3978.59,
+       1919.91
+      ]
+     },
+     "track": null,
+     "score": 0.3603
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4311.99,
+       1924.07
+      ]
+     },
+     "track": null,
+     "score": 0.5365
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       2889.95,
+       1945.8
+      ]
+     },
+     "track": null,
+     "score": 0.6823
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4030.57,
+       1948.28
+      ]
+     },
+     "track": null,
+     "score": 0.7139
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3294.28,
+       2093.93
+      ]
+     },
+     "track": null,
+     "score": 0.4058
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3708.59,
+       2110.39
+      ]
+     },
+     "track": null,
+     "score": 0.7263
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3181.96,
+       2271.85
+      ]
+     },
+     "track": null,
+     "score": 0.6418
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       2150.5,
+       2298.11
+      ]
+     },
+     "track": null,
+     "score": 0.631
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3168.26,
+       2378.41
+      ]
+     },
+     "track": null,
+     "score": 0.7192
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3100.14,
+       2428.09
+      ]
+     },
+     "track": null,
+     "score": 0.7907
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4224.07,
+       2481.84
+      ]
+     },
+     "track": null,
+     "score": 0.3752
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3824.58,
+       2558.39
+      ]
+     },
+     "track": null,
+     "score": 0.545
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3953.98,
+       2618.17
+      ]
+     },
+     "track": null,
+     "score": 0.7508
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4562.27,
+       2746.21
+      ]
+     },
+     "track": null,
+     "score": 0.7696
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3860.03,
+       3028.01
+      ]
+     },
+     "track": null,
+     "score": 0.7706
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       4168.42,
+       4033.68
+      ]
+     },
+     "track": null,
+     "score": 0.748
+    },
+    {
+     "kind": "predicted",
+     "points": {
+      "FBody": [
+       3996.13,
+       4123.65
+      ]
+     },
+     "track": null,
+     "score": 0.221
+    }
+   ]
+  }
+ ],
+ "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4"
+}

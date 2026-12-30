@@ -1,0 +1,4 @@
+{"seeds": {"S3": "keep", "S14": "keep", "S17": "keep", "S22": "keep", "S26": "keep", "S34": "keep", "S35": "keep", "S55": "keep", "S63": "keep", "S65": "keep", "S88": "keep", "S122": "keep",
+           "S32": "delete", "S71": "delete", "S83": "delete", "S121": "delete"},
+ "added": [],
+ "notes": "Seed sheet reviewed. Overview tiles r1c1, r1c2, r2c0 checked: no unmarked male with a visible major claw (unmarked dark crabs in burrows have no visible big claw). Remaining overview tiles not viewed. S32 (burrow, unclear), S71 (female-like, female model 0.4), S83, S121 (burrow, unclear) deleted."}

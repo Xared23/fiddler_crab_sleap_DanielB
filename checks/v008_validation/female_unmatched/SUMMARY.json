@@ -1,0 +1,47 @@
+{
+ "per_frame": {
+  "481": {
+   "human": 93,
+   "detections": 96,
+   "matched": 68,
+   "unmatched_detections": 28,
+   "missed_human": 25
+  },
+  "1252": {
+   "human": 91,
+   "detections": 95,
+   "matched": 73,
+   "unmatched_detections": 22,
+   "missed_human": 18
+  }
+ },
+ "total": {
+  "human": 184,
+  "detections": 191,
+  "matched": 141,
+  "unmatched_detections": 50,
+  "missed_human": 43
+ },
+ "files": {
+  "unmatched_detections": [
+   "unmatched_detections_01.jpg",
+   "unmatched_detections_02.jpg"
+  ],
+  "missed_human_labels": [
+   "missed_human_labels_01.jpg",
+   "missed_human_labels_02.jpg"
+  ],
+  "overviews": [
+   "overview_clip_f0481.jpg",
+   "overview_clip_f1252.jpg"
+  ]
+ },
+ "legend": {
+  "red ring": "v008 detection with no human label within 20 px (subject of tile)",
+  "blue ring": "human label v008 missed (subject of tile)",
+  "green +": "human female label",
+  "yellow dot": "other v008 detection",
+  "overview": "green + matched human, blue + missed human, yellow ring matched det, red ring unmatched det"
+ },
+ "crop": "160x160 px window, 2.5x upscale"
+}

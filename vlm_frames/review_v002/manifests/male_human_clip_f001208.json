@@ -1,0 +1,80 @@
+{
+ "sex": "male",
+ "kind": "human",
+ "video_key": "clip",
+ "frame_idx": 1208,
+ "v001_slp": "data/labels/male_vlm/danlabels.v007.vlm_revised_v001.slp",
+ "nodes": [
+  "Shell",
+  "Shoulder",
+  "Elbow",
+  "Claw",
+  "Arm"
+ ],
+ "first_vlm_index": 128,
+ "n_instances": 133,
+ "qc": [
+  {
+   "id": "V129",
+   "index": 129,
+   "center": [
+    2522.2,
+    33.0
+   ],
+   "sheet": [
+    "male_human_clip_f001208_qc_01.jpg",
+    1
+   ]
+  },
+  {
+   "id": "V132",
+   "index": 132,
+   "center": [
+    1928.7,
+    321.1
+   ],
+   "sheet": [
+    "male_human_clip_f001208_qc_01.jpg",
+    2
+   ]
+  },
+  {
+   "id": "V130",
+   "index": 130,
+   "center": [
+    2262.0,
+    1972.4
+   ],
+   "sheet": [
+    "male_human_clip_f001208_qc_01.jpg",
+    3
+   ]
+  },
+  {
+   "id": "V131",
+   "index": 131,
+   "center": [
+    4166.7,
+    2562.3
+   ],
+   "sheet": [
+    "male_human_clip_f001208_qc_01.jpg",
+    4
+   ]
+  },
+  {
+   "id": "V128",
+   "index": 128,
+   "center": [
+    4160.2,
+    3012.9
+   ],
+   "sheet": [
+    "male_human_clip_f001208_qc_01.jpg",
+    5
+   ]
+  }
+ ],
+ "overview": [],
+ "low": []
+}

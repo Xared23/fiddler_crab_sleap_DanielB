@@ -1,0 +1,9 @@
+{
+ "frames": 80,
+ "chunk_frames": 40,
+ "peak_threshold": 0.2,
+ "models": [
+  "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/female_v002/selected/centroid",
+  "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/female_v002/selected/centered"
+ ]
+}

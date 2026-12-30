@@ -1,0 +1,27 @@
+{
+  "description": "VLM review v001: low-threshold predictions and review sheets for QC/completion of the human-labeled frames plus ~10 new frames per sex. Human label files are read only.",
+  "videos": {
+    "clip": "clip_cam2_8k.mp4",
+    "Crab_Cam_2_2": "crab_vids/Crab_Cam_2_2.mp4",
+    "Crab_Cam_2_3": "crab_vids/Crab_Cam_2_3.mp4"
+  },
+  "models": {
+    "male": ["models/v007_19f/pauses/step_00021212/centroid_best",
+             "models/v007_19f/pauses/step_00021212/centered_best"],
+    "female": ["models/female_v002/selected/centroid",
+               "models/female_v002/selected/centered"]
+  },
+  "centroid_threshold": 0.05,
+  "keypoint_threshold": 0.2,
+  "human": {
+    "male": "danlabels.v007.slp",
+    "female": "data/labels/Female_data/female_labels.v002.slp"
+  },
+  "new_frames": {
+    "male": {"Crab_Cam_2_2": [7104, 20928, 28608],
+             "Crab_Cam_2_3": [3648, 10560, 17472, 24384, 28224]},
+    "female": {"Crab_Cam_2_2": [576, 7488, 14400, 21312, 28224],
+               "Crab_Cam_2_3": [192, 7104, 14016, 20928, 28608]}
+  },
+  "selection_rule": "slot f_j = 192 + 384*j; male = Cam2_2 even j / Cam2_3 odd j; female = Cam2_2 odd j / Cam2_3 even j (docs/vlm_labeling_progress.md). Male pilot frames Cam2_2 192 and 14016 are already labeled and not repeated."
+}

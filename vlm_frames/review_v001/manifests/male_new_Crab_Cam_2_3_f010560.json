@@ -1,0 +1,2192 @@
+{
+ "set": "male_new",
+ "sex": "male",
+ "video_key": "Crab_Cam_2_3",
+ "video": "crab_vids/Crab_Cam_2_3.mp4",
+ "frame_idx": 10560,
+ "qc": [],
+ "candidates": [],
+ "seeds": [
+  {
+   "id": "S0",
+   "pred_index": 0,
+   "score": 0.911,
+   "anchor": [
+    3368.2,
+    68.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S1",
+   "pred_index": 1,
+   "score": 0.058,
+   "anchor": [
+    2876.3,
+    74.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    1
+   ]
+  },
+  {
+   "id": "S2",
+   "pred_index": 2,
+   "score": 0.79,
+   "anchor": [
+    4172.3,
+    129.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S3",
+   "pred_index": 3,
+   "score": 0.865,
+   "anchor": [
+    5036.5,
+    152.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S4",
+   "pred_index": 4,
+   "score": 0.494,
+   "anchor": [
+    4168.6,
+    180.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S5",
+   "pred_index": 5,
+   "score": 0.969,
+   "anchor": [
+    4158.9,
+    200.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S6",
+   "pred_index": 6,
+   "score": 0.581,
+   "anchor": [
+    2872.6,
+    220.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S7",
+   "pred_index": 7,
+   "score": 0.902,
+   "anchor": [
+    4676.6,
+    262.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S8",
+   "pred_index": 8,
+   "score": 0.898,
+   "anchor": [
+    4856.3,
+    284.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S9",
+   "pred_index": 9,
+   "score": 0.612,
+   "anchor": [
+    2442.6,
+    306.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S10",
+   "pred_index": 10,
+   "score": 0.801,
+   "anchor": [
+    5268.2,
+    342.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S11",
+   "pred_index": 11,
+   "score": 0.338,
+   "anchor": [
+    1763.1,
+    356.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": 0.12465638667345047,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    2
+   ]
+  },
+  {
+   "id": "S12",
+   "pred_index": 12,
+   "score": 0.058,
+   "anchor": [
+    125.0,
+    367.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    3
+   ]
+  },
+  {
+   "id": "S13",
+   "pred_index": 13,
+   "score": 0.852,
+   "anchor": [
+    334.1,
+    414.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S14",
+   "pred_index": 14,
+   "score": 0.449,
+   "anchor": [
+    3581.7,
+    416.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S15",
+   "pred_index": 15,
+   "score": 0.912,
+   "anchor": [
+    2830.5,
+    454.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S16",
+   "pred_index": 16,
+   "score": 0.883,
+   "anchor": [
+    4090.5,
+    506.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S17",
+   "pred_index": 17,
+   "score": 0.883,
+   "anchor": [
+    2581.0,
+    520.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S18",
+   "pred_index": 18,
+   "score": 0.798,
+   "anchor": [
+    1950.6,
+    608.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S19",
+   "pred_index": 19,
+   "score": 0.812,
+   "anchor": [
+    3750.4,
+    624.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S20",
+   "pred_index": 20,
+   "score": 0.869,
+   "anchor": [
+    1612.4,
+    626.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S21",
+   "pred_index": 21,
+   "score": 0.909,
+   "anchor": [
+    3131.9,
+    668.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S22",
+   "pred_index": 22,
+   "score": 0.948,
+   "anchor": [
+    5060.5,
+    708.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S23",
+   "pred_index": 23,
+   "score": 0.331,
+   "anchor": [
+    4628.2,
+    718.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    4
+   ]
+  },
+  {
+   "id": "S24",
+   "pred_index": 24,
+   "score": 0.173,
+   "anchor": [
+    2612.6,
+    720.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    5
+   ]
+  },
+  {
+   "id": "S25",
+   "pred_index": 25,
+   "score": 0.885,
+   "anchor": [
+    1278.9,
+    746.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S26",
+   "pred_index": 26,
+   "score": 0.159,
+   "anchor": [
+    2767.0,
+    798.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    6
+   ]
+  },
+  {
+   "id": "S27",
+   "pred_index": 27,
+   "score": 0.439,
+   "anchor": [
+    5664.4,
+    814.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S28",
+   "pred_index": 28,
+   "score": 0.953,
+   "anchor": [
+    4016.4,
+    832.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S29",
+   "pred_index": 29,
+   "score": 0.175,
+   "anchor": [
+    4984.5,
+    995.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    7
+   ]
+  },
+  {
+   "id": "S30",
+   "pred_index": 30,
+   "score": 0.913,
+   "anchor": [
+    2322.2,
+    1032.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S31",
+   "pred_index": 31,
+   "score": 0.126,
+   "anchor": [
+    2230.8,
+    1159.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    8
+   ]
+  },
+  {
+   "id": "S32",
+   "pred_index": 32,
+   "score": 0.871,
+   "anchor": [
+    1990.7,
+    1236.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S33",
+   "pred_index": 33,
+   "score": 0.677,
+   "anchor": [
+    4810.5,
+    1240.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S34",
+   "pred_index": 34,
+   "score": 0.532,
+   "anchor": [
+    2114.1,
+    1242.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S35",
+   "pred_index": 35,
+   "score": 0.81,
+   "anchor": [
+    4640.3,
+    1254.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S36",
+   "pred_index": 36,
+   "score": 0.885,
+   "anchor": [
+    3504.5,
+    1266.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S37",
+   "pred_index": 37,
+   "score": 0.876,
+   "anchor": [
+    3696.1,
+    1274.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S38",
+   "pred_index": 38,
+   "score": 0.886,
+   "anchor": [
+    4925.8,
+    1326.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S39",
+   "pred_index": 39,
+   "score": 0.886,
+   "anchor": [
+    2144.4,
+    1356.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S40",
+   "pred_index": 40,
+   "score": 0.266,
+   "anchor": [
+    2222.4,
+    1366.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    9
+   ]
+  },
+  {
+   "id": "S41",
+   "pred_index": 41,
+   "score": 0.053,
+   "anchor": [
+    1278.5,
+    1372.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    10
+   ]
+  },
+  {
+   "id": "S42",
+   "pred_index": 42,
+   "score": 0.355,
+   "anchor": [
+    3879.8,
+    1406.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    11
+   ]
+  },
+  {
+   "id": "S43",
+   "pred_index": 43,
+   "score": 0.168,
+   "anchor": [
+    1078.8,
+    1434.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    12
+   ]
+  },
+  {
+   "id": "S44",
+   "pred_index": 44,
+   "score": 0.913,
+   "anchor": [
+    2324.2,
+    1486.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S45",
+   "pred_index": 45,
+   "score": 0.899,
+   "anchor": [
+    5100.3,
+    1502.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S46",
+   "pred_index": 46,
+   "score": 0.797,
+   "anchor": [
+    5268.2,
+    1524.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S47",
+   "pred_index": 47,
+   "score": 0.85,
+   "anchor": [
+    4610.0,
+    1538.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S48",
+   "pred_index": 48,
+   "score": 0.873,
+   "anchor": [
+    4646.3,
+    1558.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S49",
+   "pred_index": 49,
+   "score": 0.824,
+   "anchor": [
+    1844.1,
+    1560.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S50",
+   "pred_index": 50,
+   "score": 0.79,
+   "anchor": [
+    3601.6,
+    1566.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S51",
+   "pred_index": 51,
+   "score": 0.626,
+   "anchor": [
+    3372.5,
+    1570.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S52",
+   "pred_index": 52,
+   "score": 0.248,
+   "anchor": [
+    2461.9,
+    1596.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    13
+   ]
+  },
+  {
+   "id": "S53",
+   "pred_index": 53,
+   "score": 0.894,
+   "anchor": [
+    3561.7,
+    1598.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S54",
+   "pred_index": 54,
+   "score": 0.842,
+   "anchor": [
+    2850.5,
+    1652.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S55",
+   "pred_index": 55,
+   "score": 0.279,
+   "anchor": [
+    596.9,
+    1656.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    14
+   ]
+  },
+  {
+   "id": "S56",
+   "pred_index": 56,
+   "score": 0.86,
+   "anchor": [
+    3448.0,
+    1672.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S57",
+   "pred_index": 57,
+   "score": 0.597,
+   "anchor": [
+    1922.6,
+    1730.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S58",
+   "pred_index": 58,
+   "score": 0.892,
+   "anchor": [
+    3514.2,
+    1738.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S59",
+   "pred_index": 59,
+   "score": 0.856,
+   "anchor": [
+    3342.9,
+    1764.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S60",
+   "pred_index": 60,
+   "score": 0.921,
+   "anchor": [
+    2218.5,
+    1792.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S61",
+   "pred_index": 61,
+   "score": 0.89,
+   "anchor": [
+    2374.0,
+    1856.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S62",
+   "pred_index": 62,
+   "score": 0.086,
+   "anchor": [
+    2134.2,
+    1917.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    15
+   ]
+  },
+  {
+   "id": "S63",
+   "pred_index": 63,
+   "score": 0.326,
+   "anchor": [
+    4390.3,
+    2021.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    16
+   ]
+  },
+  {
+   "id": "S64",
+   "pred_index": 64,
+   "score": 0.891,
+   "anchor": [
+    3481.0,
+    2022.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S65",
+   "pred_index": 65,
+   "score": 0.813,
+   "anchor": [
+    1808.3,
+    2044.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S66",
+   "pred_index": 66,
+   "score": 0.915,
+   "anchor": [
+    2056.9,
+    2057.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S67",
+   "pred_index": 67,
+   "score": 0.89,
+   "anchor": [
+    2466.7,
+    2094.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S68",
+   "pred_index": 68,
+   "score": 0.854,
+   "anchor": [
+    2564.4,
+    2122.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S69",
+   "pred_index": 69,
+   "score": 0.863,
+   "anchor": [
+    3826.3,
+    2123.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S70",
+   "pred_index": 70,
+   "score": 0.868,
+   "anchor": [
+    3800.7,
+    2174.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S71",
+   "pred_index": 71,
+   "score": 0.454,
+   "anchor": [
+    3077.0,
+    2180.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S72",
+   "pred_index": 72,
+   "score": 0.861,
+   "anchor": [
+    4596.8,
+    2186.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S73",
+   "pred_index": 73,
+   "score": 0.867,
+   "anchor": [
+    2996.3,
+    2228.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S74",
+   "pred_index": 74,
+   "score": 0.94,
+   "anchor": [
+    4150.1,
+    2228.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S75",
+   "pred_index": 75,
+   "score": 0.918,
+   "anchor": [
+    4088.5,
+    2276.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S76",
+   "pred_index": 76,
+   "score": 0.869,
+   "anchor": [
+    3984.7,
+    2284.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S77",
+   "pred_index": 77,
+   "score": 0.833,
+   "anchor": [
+    2767.0,
+    2314.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S78",
+   "pred_index": 78,
+   "score": 0.912,
+   "anchor": [
+    4992.6,
+    2351.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S79",
+   "pred_index": 79,
+   "score": 0.922,
+   "anchor": [
+    3864.2,
+    2356.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S80",
+   "pred_index": 80,
+   "score": 0.87,
+   "anchor": [
+    4086.4,
+    2402.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S81",
+   "pred_index": 81,
+   "score": 0.826,
+   "anchor": [
+    4440.0,
+    2402.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S82",
+   "pred_index": 82,
+   "score": 0.884,
+   "anchor": [
+    3552.1,
+    2416.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S83",
+   "pred_index": 83,
+   "score": 0.33,
+   "anchor": [
+    2076.5,
+    2422.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    17
+   ]
+  },
+  {
+   "id": "S84",
+   "pred_index": 84,
+   "score": 0.989,
+   "anchor": [
+    3170.3,
+    2436.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S85",
+   "pred_index": 85,
+   "score": 0.801,
+   "anchor": [
+    3838.4,
+    2452.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S86",
+   "pred_index": 86,
+   "score": 0.336,
+   "anchor": [
+    5348.3,
+    2459.8
+   ],
+   "duplicate_suspect": true,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    18
+   ]
+  },
+  {
+   "id": "S87",
+   "pred_index": 87,
+   "score": 0.372,
+   "anchor": [
+    5336.6,
+    2462.4
+   ],
+   "duplicate_suspect": true,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    19
+   ]
+  },
+  {
+   "id": "S88",
+   "pred_index": 88,
+   "score": 0.911,
+   "anchor": [
+    2214.4,
+    2472.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S89",
+   "pred_index": 89,
+   "score": 0.895,
+   "anchor": [
+    2100.7,
+    2482.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S90",
+   "pred_index": 90,
+   "score": 0.817,
+   "anchor": [
+    3150.5,
+    2502.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S91",
+   "pred_index": 91,
+   "score": 0.891,
+   "anchor": [
+    3594.7,
+    2510.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S92",
+   "pred_index": 92,
+   "score": 0.84,
+   "anchor": [
+    3006.2,
+    2532.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S93",
+   "pred_index": 93,
+   "score": 0.842,
+   "anchor": [
+    4546.5,
+    2544.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S94",
+   "pred_index": 94,
+   "score": 0.767,
+   "anchor": [
+    2598.7,
+    2576.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S95",
+   "pred_index": 95,
+   "score": 0.872,
+   "anchor": [
+    3698.7,
+    2576.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S96",
+   "pred_index": 96,
+   "score": 0.775,
+   "anchor": [
+    3454.0,
+    2594.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S97",
+   "pred_index": 97,
+   "score": 0.891,
+   "anchor": [
+    5364.7,
+    2716.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S98",
+   "pred_index": 98,
+   "score": 0.574,
+   "anchor": [
+    2674.3,
+    2728.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S99",
+   "pred_index": 99,
+   "score": 0.878,
+   "anchor": [
+    3626.2,
+    2728.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S100",
+   "pred_index": 100,
+   "score": 0.897,
+   "anchor": [
+    4396.0,
+    2766.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S101",
+   "pred_index": 101,
+   "score": 0.744,
+   "anchor": [
+    4124.3,
+    2794.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S102",
+   "pred_index": 102,
+   "score": 0.266,
+   "anchor": [
+    4125.8,
+    2812.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    20
+   ]
+  },
+  {
+   "id": "S103",
+   "pred_index": 103,
+   "score": 0.873,
+   "anchor": [
+    2586.2,
+    2849.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S104",
+   "pred_index": 104,
+   "score": 0.875,
+   "anchor": [
+    3782.1,
+    2888.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S105",
+   "pred_index": 105,
+   "score": 0.85,
+   "anchor": [
+    4094.4,
+    2924.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S106",
+   "pred_index": 106,
+   "score": 0.879,
+   "anchor": [
+    3976.5,
+    2942.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S107",
+   "pred_index": 107,
+   "score": 0.776,
+   "anchor": [
+    2366.1,
+    2976.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S108",
+   "pred_index": 108,
+   "score": 0.325,
+   "anchor": [
+    3318.6,
+    3054.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    21
+   ]
+  },
+  {
+   "id": "S109",
+   "pred_index": 109,
+   "score": 0.939,
+   "anchor": [
+    2253.8,
+    3060.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S110",
+   "pred_index": 110,
+   "score": 0.848,
+   "anchor": [
+    3804.3,
+    3068.3
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S111",
+   "pred_index": 111,
+   "score": 0.284,
+   "anchor": [
+    2532.0,
+    3087.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    22
+   ]
+  },
+  {
+   "id": "S112",
+   "pred_index": 112,
+   "score": 0.446,
+   "anchor": [
+    4769.1,
+    3111.3
+   ],
+   "duplicate_suspect": true,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    23
+   ]
+  },
+  {
+   "id": "S113",
+   "pred_index": 113,
+   "score": 0.325,
+   "anchor": [
+    4766.4,
+    3119.2
+   ],
+   "duplicate_suspect": true,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    24
+   ]
+  },
+  {
+   "id": "S114",
+   "pred_index": 114,
+   "score": 0.724,
+   "anchor": [
+    1980.7,
+    3136.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S115",
+   "pred_index": 115,
+   "score": 0.273,
+   "anchor": [
+    4382.0,
+    3140.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    25
+   ]
+  },
+  {
+   "id": "S116",
+   "pred_index": 116,
+   "score": 0.863,
+   "anchor": [
+    4262.3,
+    3175.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S117",
+   "pred_index": 117,
+   "score": 0.362,
+   "anchor": [
+    2931.9,
+    3206.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    26
+   ]
+  },
+  {
+   "id": "S118",
+   "pred_index": 118,
+   "score": 0.84,
+   "anchor": [
+    3726.6,
+    3244.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S119",
+   "pred_index": 119,
+   "score": 0.565,
+   "anchor": [
+    4374.0,
+    3278.2
+   ],
+   "duplicate_suspect": true,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    27
+   ]
+  },
+  {
+   "id": "S120",
+   "pred_index": 120,
+   "score": 0.193,
+   "anchor": [
+    4388.3,
+    3280.8
+   ],
+   "duplicate_suspect": true,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    28
+   ]
+  },
+  {
+   "id": "S121",
+   "pred_index": 121,
+   "score": 0.095,
+   "anchor": [
+    5014.3,
+    3294.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    29
+   ]
+  },
+  {
+   "id": "S122",
+   "pred_index": 122,
+   "score": 0.819,
+   "anchor": [
+    4136.4,
+    3308.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S123",
+   "pred_index": 123,
+   "score": 0.881,
+   "anchor": [
+    4074.5,
+    3342.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S124",
+   "pred_index": 124,
+   "score": 0.834,
+   "anchor": [
+    4032.4,
+    3370.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S125",
+   "pred_index": 125,
+   "score": 0.846,
+   "anchor": [
+    3885.0,
+    3374.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S126",
+   "pred_index": 126,
+   "score": 0.87,
+   "anchor": [
+    2276.7,
+    3386.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S127",
+   "pred_index": 127,
+   "score": 0.854,
+   "anchor": [
+    2402.3,
+    3404.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S128",
+   "pred_index": 128,
+   "score": 0.844,
+   "anchor": [
+    2010.8,
+    3470.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S129",
+   "pred_index": 129,
+   "score": 0.481,
+   "anchor": [
+    2352.2,
+    3496.8
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S130",
+   "pred_index": 130,
+   "score": 0.395,
+   "anchor": [
+    4336.5,
+    3508.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    30
+   ]
+  },
+  {
+   "id": "S131",
+   "pred_index": 131,
+   "score": 0.844,
+   "anchor": [
+    4338.2,
+    3564.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S132",
+   "pred_index": 132,
+   "score": 0.843,
+   "anchor": [
+    2464.7,
+    3624.1
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S133",
+   "pred_index": 133,
+   "score": 0.865,
+   "anchor": [
+    4164.4,
+    3637.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S134",
+   "pred_index": 134,
+   "score": 0.874,
+   "anchor": [
+    2269.0,
+    3683.0
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S135",
+   "pred_index": 135,
+   "score": 0.246,
+   "anchor": [
+    4109.7,
+    3686.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": true,
+   "sheet": [
+    "male_new_Crab_Cam_2_3_f010560_seed_01.jpg",
+    31
+   ]
+  },
+  {
+   "id": "S136",
+   "pred_index": 136,
+   "score": 0.417,
+   "anchor": [
+    5696.5,
+    3726.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S137",
+   "pred_index": 137,
+   "score": 0.868,
+   "anchor": [
+    3444.2,
+    3748.4
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S138",
+   "pred_index": 138,
+   "score": 0.865,
+   "anchor": [
+    4143.9,
+    3748.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S139",
+   "pred_index": 139,
+   "score": 0.848,
+   "anchor": [
+    4090.5,
+    3752.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S140",
+   "pred_index": 140,
+   "score": 0.924,
+   "anchor": [
+    4558.6,
+    3754.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S141",
+   "pred_index": 141,
+   "score": 0.913,
+   "anchor": [
+    2280.1,
+    3766.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S142",
+   "pred_index": 142,
+   "score": 0.654,
+   "anchor": [
+    2402.5,
+    3812.7
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S143",
+   "pred_index": 143,
+   "score": 0.826,
+   "anchor": [
+    4434.6,
+    3908.9
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S144",
+   "pred_index": 144,
+   "score": 0.822,
+   "anchor": [
+    4303.9,
+    3944.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S145",
+   "pred_index": 145,
+   "score": 0.782,
+   "anchor": [
+    2612.6,
+    3948.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S146",
+   "pred_index": 146,
+   "score": 0.671,
+   "anchor": [
+    2323.9,
+    3952.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S147",
+   "pred_index": 147,
+   "score": 0.532,
+   "anchor": [
+    5032.2,
+    3970.5
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S148",
+   "pred_index": 148,
+   "score": 0.777,
+   "anchor": [
+    742.2,
+    3980.6
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  },
+  {
+   "id": "S149",
+   "pred_index": 149,
+   "score": 0.509,
+   "anchor": [
+    4360.0,
+    4192.2
+   ],
+   "duplicate_suspect": false,
+   "other_sex_score": null,
+   "review_tile": false,
+   "sheet": null
+  }
+ ],
+ "overview": [
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r0c0.jpg",
+   "x0": 0,
+   "y0": 0,
+   "x1": 1940,
+   "y1": 1100,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r0c1.jpg",
+   "x0": 1900,
+   "y0": 0,
+   "x1": 3860,
+   "y1": 1100,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r0c2.jpg",
+   "x0": 3820,
+   "y0": 0,
+   "x1": 5780,
+   "y1": 1100,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r0c3.jpg",
+   "x0": 5740,
+   "y0": 0,
+   "x1": 7680,
+   "y1": 1100,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r1c0.jpg",
+   "x0": 0,
+   "y0": 1060,
+   "x1": 1940,
+   "y1": 2180,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r1c1.jpg",
+   "x0": 1900,
+   "y0": 1060,
+   "x1": 3860,
+   "y1": 2180,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r1c2.jpg",
+   "x0": 3820,
+   "y0": 1060,
+   "x1": 5780,
+   "y1": 2180,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r1c3.jpg",
+   "x0": 5740,
+   "y0": 1060,
+   "x1": 7680,
+   "y1": 2180,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r2c0.jpg",
+   "x0": 0,
+   "y0": 2140,
+   "x1": 1940,
+   "y1": 3260,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r2c1.jpg",
+   "x0": 1900,
+   "y0": 2140,
+   "x1": 3860,
+   "y1": 3260,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r2c2.jpg",
+   "x0": 3820,
+   "y0": 2140,
+   "x1": 5780,
+   "y1": 3260,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r2c3.jpg",
+   "x0": 5740,
+   "y0": 2140,
+   "x1": 7680,
+   "y1": 3260,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r3c0.jpg",
+   "x0": 0,
+   "y0": 3220,
+   "x1": 1940,
+   "y1": 4320,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r3c1.jpg",
+   "x0": 1900,
+   "y0": 3220,
+   "x1": 3860,
+   "y1": 4320,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r3c2.jpg",
+   "x0": 3820,
+   "y0": 3220,
+   "x1": 5780,
+   "y1": 4320,
+   "scale": 0.8
+  },
+  {
+   "file": "male_new_Crab_Cam_2_3_f010560_ov_r3c3.jpg",
+   "x0": 5740,
+   "y0": 3220,
+   "x1": 7680,
+   "y1": 4320,
+   "scale": 0.8
+  }
+ ],
+ "pred_slp": "vlm_frames/review_v001/predictions/male_Crab_Cam_2_3.slp",
+ "pred_nodes": [
+  "Shell",
+  "Shoulder",
+  "Elbow",
+  "Claw",
+  "Arm"
+ ]
+}

@@ -1,0 +1,4 @@
+{"qc": {},
+ "candidates": {"C120": "add_water", "C1": "add", "C106": "add_burrow", "C82": "add_water", "C127": "add_burrow", "C31": "add_water", "C18": "add"},
+ "added": [],
+ "notes": "Validation frame. Skipped C133, C88 (dark, unclear), C130 (recurring streak), C57 (water patch), C0 (likely duplicate of C1)."}

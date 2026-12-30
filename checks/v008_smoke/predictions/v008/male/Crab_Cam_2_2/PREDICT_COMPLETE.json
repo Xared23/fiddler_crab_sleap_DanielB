@@ -1,0 +1,9 @@
+{
+ "frames": 80,
+ "chunk_frames": 40,
+ "peak_threshold": 0.2,
+ "models": [
+  "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v007_19f/pauses/step_00021212/centroid_best",
+  "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v007_19f/pauses/step_00021212/centered_best"
+ ]
+}

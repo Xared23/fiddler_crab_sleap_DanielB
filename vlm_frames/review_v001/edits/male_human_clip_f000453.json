@@ -1,0 +1,4 @@
+{"qc": {},
+ "candidates": {"C102": "add", "C104": "add_burrow", "C2": "add", "C130": "add_burrow", "C100": "add", "C34": "add_water"},
+ "added": [],
+ "notes": "Skipped C109 (recurring dark-shadow detection), C1 and C110 (female model 0.6), C133 (recurring faint streak)."}

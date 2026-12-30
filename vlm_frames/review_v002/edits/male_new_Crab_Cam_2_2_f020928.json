@@ -1,0 +1,5 @@
+{"delete": ["V62", "V86", "V79", "V109", "V115", "V111", "V99", "V119", "V126", "V130"],
+ "low": {"L112": "add", "L87": "add", "L71": "add", "L88": "add", "L86": "add", "L5": "add", "L82": "add", "L11": "add", "L103": "add", "L15": "add", "L99": "add", "L61": "add", "L14": "add", "L81": "add"},
+ "marks": [[2160, 1505]],
+ "points": [],
+ "notes": "QC 4 sheets: deleted pale blobs in burrow holes / water (V62, V109, V115), dark/no crab (V86, V79, V126, V130), duplicates V111=V100, V99=V101, V119=V118. Low sheets: 14 missed males (L87 extended claw). Overview tiles r0c1, r0c2, r1c1, r1c2, r2c1, r2c2 viewed; 11 candidates cropped, 1 male added (mark), rest debris/unclear."}

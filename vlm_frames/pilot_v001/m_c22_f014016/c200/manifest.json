@@ -1,0 +1,320 @@
+{
+ "note": "video_x = crop[0] + image_x * scale; video_y = crop[1] + image_y * scale",
+ "images": {
+  "Crab_Cam_2_2_f014016_crop3960-260-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3960,
+    260,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop3860-560-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3860,
+    560,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop4040-560-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    4040,
+    560,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop3100-260-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3100,
+    260,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop1840-1200-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    1840,
+    1200,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop2040-1300-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    2040,
+    1300,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop3440-740-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3440,
+    740,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop3180-860-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3180,
+    860,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop3060-1020-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3060,
+    1020,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop3320-900-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3320,
+    900,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop3540-960-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    3540,
+    960,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop2860-1060-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    2860,
+    1060,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop2340-1980-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    2340,
+    1980,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop2100-1600-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    2100,
+    1600,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_2_f014016_crop1920-1950-200-200_up2_grid20.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4",
+   "frame_idx": 14016,
+   "crop": [
+    1920,
+    1950,
+    200,
+    200
+   ],
+   "scale": 0.5,
+   "image_size": [
+    400,
+    400
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 20,
+   "reader_plugin": "opencv"
+  }
+ }
+}

@@ -1,0 +1,4 @@
+{"seeds": {"S2": "keep", "S4": "keep", "S5": "keep", "S8": "keep", "S10": "keep", "S11": "keep", "S14": "keep", "S15": "keep", "S18": "keep", "S24": "keep", "S26": "keep", "S30": "keep", "S35": "keep", "S41": "keep", "S42": "keep", "S45": "keep", "S49": "keep", "S51": "keep", "S58": "keep", "S62": "keep", "S66": "keep", "S67": "keep", "S69": "keep",
+           "S6": "delete", "S32": "delete", "S33": "delete", "S61": "delete", "S65": "delete", "S68": "delete", "S74": "delete", "S75": "delete"},
+ "low": {"L72": "add", "L50": "add", "L137": "add", "L53": "add", "L78": "add", "L2": "add", "L56": "add", "L42": "add"}, "added": [],
+ "notes": "Seed sheet reviewed. Deleted faint/dark S6, S32, S33, S61, S65, S74, S75 and S68 (pale claw-like blobs)."}

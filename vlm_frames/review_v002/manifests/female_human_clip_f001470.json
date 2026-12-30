@@ -1,0 +1,28 @@
+{
+ "sex": "female",
+ "kind": "human",
+ "video_key": "clip",
+ "frame_idx": 1470,
+ "v001_slp": "data/labels/female_vlm/female_labels.v002.vlm_revised_v001.slp",
+ "nodes": [
+  "FBody"
+ ],
+ "first_vlm_index": 89,
+ "n_instances": 90,
+ "qc": [
+  {
+   "id": "V89",
+   "index": 89,
+   "center": [
+    4526.0,
+    1544.0
+   ],
+   "sheet": [
+    "female_human_clip_f001470_qc_01.jpg",
+    1
+   ]
+  }
+ ],
+ "overview": [],
+ "low": []
+}

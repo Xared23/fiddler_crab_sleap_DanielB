@@ -1,0 +1,4 @@
+{"delete": ["V33", "V24", "V113", "V108", "V135", "V133", "V131"],
+ "low": {"L58": "add", "L109": "add", "L13": "add", "L20": "add", "L120": "add", "L66": "add", "L75": "add", "L76": "add", "L27": "add", "L73": "add", "L43": "add", "L88": "add", "L83": "add", "L21": "add", "L89": "add", "L162": "add", "L86": "add", "L167": "add", "L84": "add", "L28": "add", "L154": "add", "L70": "add", "L174": "add", "L72": "add", "L45": "add", "L211": "add"},
+ "marks": [[1805, 1305], [1357, 4258]], "points": [],
+ "notes": "QC 4 sheets: deleted dark-burrow detections without visible body (V33, V113, V108, V133), V24 (pale blob in water), V135 (grass), V131 duplicate of V130. Low sheets: 26 males added incl. extended-claw L75, L27, L73, L89, L28, L70. Overview not scanned."}

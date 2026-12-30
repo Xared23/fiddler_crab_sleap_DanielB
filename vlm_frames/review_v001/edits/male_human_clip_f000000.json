@@ -1,0 +1,4 @@
+{"qc": {},
+ "candidates": {"C143": "add", "C5": "add_burrow", "C50": "add_burrow", "C26": "add_water", "C49": "add", "C0": "add", "C150": "add_burrow", "C32": "add", "C86": "add_burrow"},
+ "added": [],
+ "notes": "QC not reviewed (model-vs-human disagreement not adjudicable at this resolution). Skipped C147 (stationary pale streak recurring in later frames; not clearly a crab), C33, C120, C153."}

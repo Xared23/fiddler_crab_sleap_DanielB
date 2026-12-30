@@ -39,3 +39,18 @@ models/**/*.ckpt
 !/demo/crab_cam2_2_middle_2000/burrows/BurrowLabels3.slp
 !/demo/crab_cam2_2_middle_2000/burrows.parquet
 !/demo/crab_cam2_2_middle_2000/female_tracklets.parquet
+
+# Generated outputs (added 2026-12-30): keep scripts, configs, docs and small summaries.
+*.npz
+*.ckpt
+/predictions/
+vlm_frames/**/*.jpg
+/outputs_v008_*/*/
+checks/**/*.jpg
+checks/**/*.png
+checks/**/*.csv
+checks/**/*.csv.gz
+checks/**/mpl_cache_*/
+checks/**/predict_chunks/
+checks/v008_smoke/models/
+checks/handoff_check_v001/models/

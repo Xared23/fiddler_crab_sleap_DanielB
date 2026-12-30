@@ -1,0 +1,13813 @@
+{
+ "source": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/data/labels/Female_data/female_labels.v002.slp",
+ "videos": [
+  {
+   "filename": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "shape": [
+    1820,
+    4320,
+    7680,
+    3
+   ]
+  }
+ ],
+ "skeletons": [
+  {
+   "name": null,
+   "nodes": [
+    "FBody"
+   ],
+   "edges": [],
+   "symmetries": []
+  }
+ ],
+ "frames": [
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 350,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3076.74,
+       2523.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2949.89,
+       2463.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3311.73,
+       1599.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3045.57,
+       1448.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3098.91,
+       1103.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3179.09,
+       1006.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3256.75,
+       993.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3284.68,
+       825.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3411.67,
+       712.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.41,
+       695.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3685.91,
+       683.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3553.94,
+       828.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3401.08,
+       892.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3532.85,
+       1116.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3482.68,
+       1113.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3651.4,
+       1057.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3786.93,
+       1191.1
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3241.97,
+       1257.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3351.9,
+       1198.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3862.74,
+       921.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3763.51,
+       786.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3620.28,
+       643.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3379.74,
+       538.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3911.21,
+       464.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3834.19,
+       608.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4250.91,
+       1808.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4086.98,
+       1924.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4048.51,
+       1948.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4088.22,
+       1991.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4502.47,
+       1565.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4500.94,
+       1299.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4558.99,
+       1294.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4651.59,
+       801.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5306.55,
+       930.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3988.64,
+       1762.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4003.76,
+       1464.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3744.12,
+       1686.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3732.65,
+       1637.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3847.02,
+       1921.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3742.52,
+       1976.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3588.33,
+       2103.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3691.99,
+       1518.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3227.56,
+       1299.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4114.87,
+       232.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4069.38,
+       333.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4554.86,
+       425.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4770.15,
+       864.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4228.19,
+       776.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3763.03,
+       205.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3344.22,
+       957.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3027.47,
+       1305.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4256.53,
+       2365.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4228.96,
+       2123.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4084.21,
+       1514.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4581.98,
+       1943.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3389.91,
+       10.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2478.3,
+       2334.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2430.07,
+       2115.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2275.13,
+       2095.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1995.2,
+       1989.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2221.7,
+       1851.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2084.62,
+       1667.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2053.27,
+       1607.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1796.12,
+       521.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1693.23,
+       581.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2133.36,
+       34.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2350.85,
+       79.91
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2576.29,
+       515.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2460.65,
+       293.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2430.66,
+       68.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2795.25,
+       258.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3207.01,
+       460.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2502.89,
+       504.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3054.28,
+       1508.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1722.83,
+       2206.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4121.59,
+       2415.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3090.87,
+       1834.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1377.27,
+       2085.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2620.67,
+       1298.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2668.83,
+       1296.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2463.53,
+       782.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2785.25,
+       1115.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4183.05,
+       2558.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3588.73,
+       501.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4101.83,
+       93.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4675.01,
+       12.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1721.7,
+       513.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2826.57,
+       1672.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1583.91,
+       2014.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2503.28,
+       186.39
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 481,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2053.19,
+       1614.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2087.17,
+       1666.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2221.66,
+       1849.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2431.08,
+       2113.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2120.52,
+       2277.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3076.22,
+       2525.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3642.61,
+       2100.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3766.7,
+       1869.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3918.86,
+       1843.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3969.38,
+       1820.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3327.14,
+       1644.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3155.09,
+       1554.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3046.63,
+       1446.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3099.47,
+       1839.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3084.3,
+       1986.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3150.03,
+       1899.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3104.0,
+       1318.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3227.13,
+       1293.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3165.67,
+       1340.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3140.08,
+       1408.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3270.62,
+       1235.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3351.3,
+       1199.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3100.95,
+       1104.51
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3259.72,
+       996.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3181.17,
+       1006.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3380.41,
+       916.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3556.15,
+       825.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3470.04,
+       785.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3541.04,
+       1134.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3484.12,
+       1115.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3803.01,
+       918.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3649.66,
+       1048.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3500.31,
+       1049.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4465.38,
+       1337.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4439.27,
+       1266.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4447.88,
+       1592.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4388.9,
+       1553.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4273.93,
+       1730.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4252.07,
+       1813.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4861.05,
+       1357.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4703.31,
+       795.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4846.82,
+       881.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3860.02,
+       1595.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3811.4,
+       1527.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3969.17,
+       1466.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3614.09,
+       710.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3662.64,
+       624.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3767.23,
+       785.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3280.82,
+       823.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3345.27,
+       799.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2968.89,
+       1113.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3383.49,
+       551.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4056.23,
+       367.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4256.07,
+       1094.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4794.57,
+       244.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4556.4,
+       427.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3390.48,
+       304.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3518.16,
+       80.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3807.83,
+       79.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3916.9,
+       458.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3586.43,
+       501.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4162.5,
+       73.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4288.89,
+       180.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4674.75,
+       15.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1991.93,
+       1988.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2538.91,
+       726.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2263.01,
+       1262.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2604.57,
+       322.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2804.83,
+       236.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2269.63,
+       90.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2428.9,
+       65.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1694.35,
+       584.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1724.28,
+       511.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1796.52,
+       525.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2164.72,
+       70.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2506.27,
+       185.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2371.12,
+       221.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3295.76,
+       697.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3628.98,
+       637.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4257.31,
+       2364.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5308.04,
+       932.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1722.12,
+       2208.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1383.01,
+       2082.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2668.48,
+       1296.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2628.95,
+       1291.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2461.55,
+       778.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2580.2,
+       520.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2480.62,
+       491.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4180.94,
+       2559.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4643.75,
+       2027.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2277.9,
+       2098.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2822.49,
+       1671.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1585.52,
+       2014.17
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 698,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4183.46,
+       2559.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4258.74,
+       2363.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4122.08,
+       2411.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3075.15,
+       2525.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3096.38,
+       1839.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3150.73,
+       1893.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3641.99,
+       2102.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4037.44,
+       1950.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4085.03,
+       1985.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4031.15,
+       2104.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3921.59,
+       1843.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3971.43,
+       1819.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4066.17,
+       1867.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4660.78,
+       2078.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3751.3,
+       1883.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3815.26,
+       1722.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4448.77,
+       1595.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4098.49,
+       1556.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3962.92,
+       1459.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3835.93,
+       1541.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4037.76,
+       1219.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4143.88,
+       1433.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4254.54,
+       1094.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4466.02,
+       1339.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4684.18,
+       1328.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4600.35,
+       1417.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4700.38,
+       795.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4558.35,
+       429.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3313.37,
+       1631.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3044.28,
+       1446.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3137.25,
+       1404.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3109.53,
+       1313.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3226.18,
+       1294.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3371.11,
+       1244.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3267.75,
+       1232.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3546.66,
+       1133.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3489.49,
+       1118.51
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3501.55,
+       1049.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3645.4,
+       1051.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3832.35,
+       914.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5302.96,
+       928.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4235.15,
+       765.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3991.46,
+       771.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4063.38,
+       354.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3908.1,
+       469.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3381.66,
+       917.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3553.05,
+       827.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3466.65,
+       748.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3611.92,
+       711.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3763.73,
+       792.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3380.64,
+       552.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3581.49,
+       499.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3297.5,
+       695.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3281.54,
+       823.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3358.02,
+       651.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3386.62,
+       303.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3299.49,
+       172.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3517.64,
+       79.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3636.03,
+       73.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4163.77,
+       76.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4290.22,
+       181.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4676.46,
+       15.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4285.85,
+       1756.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3788.62,
+       1398.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3255.93,
+       997.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3182.75,
+       1007.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3099.86,
+       1103.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2422.5,
+       64.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2281.52,
+       79.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2160.51,
+       71.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2578.28,
+       522.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2471.52,
+       494.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2461.35,
+       782.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2534.71,
+       727.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1722.13,
+       510.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1797.42,
+       521.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1690.93,
+       584.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2557.78,
+       900.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2670.53,
+       1297.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2627.16,
+       1290.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2083.33,
+       1666.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1583.67,
+       2015.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1379.95,
+       2082.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1988.23,
+       1995.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2428.67,
+       2115.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2274.95,
+       2095.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3348.96,
+       954.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4299.44,
+       1591.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2050.05,
+       1611.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1723.57,
+       2206.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2744.22,
+       215.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2376.12,
+       221.63
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 713,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4183.36,
+       2562.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4124.28,
+       2410.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4256.3,
+       2363.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3644.4,
+       2100.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4030.63,
+       2104.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4085.1,
+       1985.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4035.53,
+       1951.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4252.34,
+       1805.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4283.39,
+       1756.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4067.67,
+       1866.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4451.12,
+       1595.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4298.73,
+       1590.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4683.91,
+       1329.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4865.86,
+       1355.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4466.71,
+       1338.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4601.93,
+       1417.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4414.62,
+       1254.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3921.08,
+       1847.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3972.53,
+       1819.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3752.03,
+       1882.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3072.2,
+       2525.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3097.31,
+       1839.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3147.55,
+       1892.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3812.48,
+       1725.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3836.63,
+       1538.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3961.5,
+       1458.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4097.09,
+       1556.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3313.5,
+       1633.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3044.18,
+       1446.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3137.11,
+       1405.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3107.77,
+       1313.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3228.58,
+       1297.1
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3269.22,
+       1232.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3099.47,
+       1104.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3178.22,
+       1006.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3259.1,
+       995.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3381.47,
+       916.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3283.51,
+       822.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3486.43,
+       1117.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3546.53,
+       1132.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3500.3,
+       1047.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3646.19,
+       1050.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3843.29,
+       914.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3549.8,
+       827.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3463.28,
+       748.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3759.93,
+       788.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3613.92,
+       710.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4040.34,
+       1219.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4695.3,
+       795.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5307.49,
+       928.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4254.98,
+       1094.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4234.11,
+       765.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3992.15,
+       771.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3584.46,
+       498.51
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.5,
+       694.91
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3387.57,
+       304.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3299.73,
+       173.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3517.98,
+       77.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3638.08,
+       73.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3843.69,
+       37.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4159.49,
+       77.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4292.61,
+       181.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4677.75,
+       15.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2427.7,
+       65.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2282.83,
+       78.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2161.55,
+       72.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2742.68,
+       215.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2577.68,
+       521.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2476.84,
+       491.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2534.21,
+       727.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1797.55,
+       521.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1721.49,
+       511.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1689.95,
+       583.88
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2628.0,
+       1290.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2667.53,
+       1297.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2049.02,
+       1613.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2083.08,
+       1663.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2219.31,
+       1851.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1987.07,
+       1991.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1378.56,
+       2083.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1729.33,
+       2206.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1583.37,
+       2012.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2430.34,
+       2111.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2274.02,
+       2094.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3367.24,
+       1245.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3358.1,
+       648.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2465.11,
+       780.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2558.94,
+       899.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.56,
+       598.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3630.7,
+       641.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2375.61,
+       219.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2483.36,
+       181.29
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 797,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4181.63,
+       2559.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4255.83,
+       2363.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4121.84,
+       2411.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3641.14,
+       2100.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3093.15,
+       1837.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3126.99,
+       1868.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3742.26,
+       1891.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3889.64,
+       1883.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4030.11,
+       2106.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4082.5,
+       1984.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4034.14,
+       1949.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4064.37,
+       1869.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3969.66,
+       1824.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4651.38,
+       2060.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4448.69,
+       1592.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4284.36,
+       1757.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4095.61,
+       1555.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3835.79,
+       1538.91
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3808.4,
+       1724.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4473.03,
+       1337.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4410.92,
+       1255.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4682.9,
+       1327.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4601.98,
+       1416.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4032.18,
+       1242.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3946.18,
+       1447.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4127.53,
+       1429.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3786.01,
+       1393.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3045.01,
+       1446.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3311.99,
+       1631.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3138.01,
+       1407.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3105.74,
+       1310.88
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2821.48,
+       1673.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4866.42,
+       1359.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3646.75,
+       1051.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3545.13,
+       1135.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3489.19,
+       1115.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3498.98,
+       1046.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3257.63,
+       996.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3344.66,
+       956.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3380.0,
+       920.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3186.3,
+       979.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3095.99,
+       1104.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2794.31,
+       1117.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3546.22,
+       829.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3828.27,
+       914.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3761.52,
+       794.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3637.84,
+       710.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3458.53,
+       697.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3300.82,
+       696.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3281.19,
+       821.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3358.14,
+       648.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3586.44,
+       497.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3626.58,
+       595.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3631.54,
+       639.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3906.62,
+       485.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3990.11,
+       772.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4233.81,
+       764.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4775.02,
+       859.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5304.0,
+       927.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4556.34,
+       424.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4068.25,
+       323.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4259.73,
+       189.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3851.44,
+       27.91
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3636.31,
+       81.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3515.57,
+       76.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3465.92,
+       182.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3356.68,
+       292.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3298.66,
+       174.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2422.03,
+       62.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2160.13,
+       72.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1687.51,
+       583.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1721.32,
+       509.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1795.96,
+       515.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2575.39,
+       520.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2476.71,
+       494.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2487.15,
+       185.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2384.52,
+       227.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2531.02,
+       724.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2665.85,
+       1299.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2626.78,
+       1289.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2081.64,
+       1666.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2049.97,
+       1611.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2218.67,
+       1851.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2425.74,
+       2115.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2271.66,
+       2094.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1376.95,
+       2084.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1727.23,
+       2208.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1984.9,
+       1990.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4252.4,
+       1806.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1582.47,
+       2014.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2461.99,
+       782.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2559.75,
+       889.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2732.26,
+       194.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2297.31,
+       66.4
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 847,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4121.76,
+       2412.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4184.02,
+       2560.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4256.48,
+       2362.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3828.36,
+       2562.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3072.79,
+       2525.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3128.78,
+       1867.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3097.83,
+       1840.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3642.84,
+       2100.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3745.05,
+       1893.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3876.55,
+       1902.91
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3796.87,
+       1718.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3047.13,
+       1449.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3137.27,
+       1405.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4035.11,
+       1946.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4082.38,
+       1986.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4033.36,
+       2104.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4643.44,
+       2048.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4295.72,
+       1766.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4449.14,
+       1595.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4674.55,
+       1323.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4472.94,
+       1336.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4031.87,
+       1242.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3832.73,
+       1537.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3106.02,
+       1310.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3545.6,
+       1134.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3485.87,
+       1113.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3503.79,
+       1042.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.88,
+       1053.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3095.92,
+       1105.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3185.69,
+       980.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3253.02,
+       993.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3365.82,
+       932.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3454.65,
+       677.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.34,
+       692.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3648.23,
+       709.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3761.22,
+       797.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3804.78,
+       923.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3919.75,
+       490.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3633.09,
+       639.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3585.02,
+       494.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5302.64,
+       929.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3542.73,
+       832.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3349.85,
+       648.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3377.92,
+       549.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3473.8,
+       594.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4235.99,
+       765.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3986.93,
+       775.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4559.9,
+       425.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4234.58,
+       204.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4065.61,
+       323.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4677.3,
+       16.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3854.13,
+       23.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3634.92,
+       85.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3506.67,
+       65.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3297.15,
+       172.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3344.87,
+       288.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2418.06,
+       62.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2482.18,
+       180.44
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2161.56,
+       73.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2726.49,
+       186.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2479.96,
+       495.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2574.98,
+       522.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2532.84,
+       727.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2458.57,
+       778.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1688.15,
+       583.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1723.18,
+       510.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1796.18,
+       515.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2047.21,
+       1614.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2077.8,
+       1665.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2665.48,
+       1301.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2627.51,
+       1291.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1988.39,
+       1990.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2272.11,
+       2090.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2425.98,
+       2114.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2219.21,
+       1851.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1380.29,
+       2085.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1724.7,
+       2208.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4093.4,
+       1557.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3934.13,
+       1439.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4128.54,
+       1426.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3971.43,
+       1821.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2819.44,
+       1672.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2787.77,
+       1117.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3280.53,
+       820.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4779.95,
+       859.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4702.37,
+       793.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4259.94,
+       1808.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2584.03,
+       884.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3606.25,
+       598.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2317.97,
+       67.13
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 875,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4122.41,
+       2414.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4183.56,
+       2561.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4254.53,
+       2363.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3641.27,
+       2100.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3072.72,
+       2523.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3075.28,
+       1974.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3131.26,
+       1870.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3101.8,
+       1843.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3313.59,
+       1632.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3744.99,
+       1892.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3879.46,
+       1902.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4033.26,
+       1947.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4083.58,
+       1984.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4032.6,
+       2105.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4065.28,
+       1869.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3968.55,
+       1816.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3783.59,
+       1710.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4093.39,
+       1555.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4260.7,
+       1803.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4298.86,
+       1766.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4447.42,
+       1596.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4862.88,
+       1358.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4664.23,
+       1320.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4599.88,
+       1417.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4472.75,
+       1337.91
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4412.85,
+       1250.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3835.28,
+       1540.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3933.2,
+       1437.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3791.41,
+       1392.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4034.33,
+       1245.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3044.35,
+       1448.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3138.41,
+       1404.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3106.12,
+       1313.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3217.73,
+       1319.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3287.22,
+       1229.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3367.24,
+       1244.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4266.44,
+       1112.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5303.92,
+       929.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3549.05,
+       1132.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3486.57,
+       1115.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3499.91,
+       1045.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3645.33,
+       1050.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3785.86,
+       927.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3762.18,
+       795.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3646.51,
+       705.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3523.98,
+       826.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3452.66,
+       679.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3364.26,
+       933.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3178.91,
+       1010.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3255.56,
+       993.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3098.54,
+       1103.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3282.54,
+       821.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.76,
+       692.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3475.44,
+       595.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3358.1,
+       649.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3586.12,
+       494.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3627.46,
+       640.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3908.66,
+       485.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4062.44,
+       327.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3328.19,
+       290.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3298.23,
+       175.44
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3506.94,
+       65.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3631.56,
+       88.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3856.61,
+       17.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4160.9,
+       73.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4225.03,
+       212.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4677.53,
+       15.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2415.84,
+       65.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2160.45,
+       75.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2393.17,
+       229.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2576.54,
+       522.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2485.16,
+       495.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2535.73,
+       728.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2460.56,
+       777.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2587.2,
+       882.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1793.69,
+       514.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1722.86,
+       508.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1687.64,
+       583.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2628.88,
+       1289.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2667.08,
+       1306.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2051.54,
+       1611.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2083.21,
+       1676.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2219.98,
+       1850.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1989.38,
+       1994.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2275.5,
+       2088.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2428.32,
+       2115.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1584.28,
+       2014.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1378.91,
+       2083.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1722.97,
+       2210.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2465.18,
+       2510.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4235.84,
+       762.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3606.58,
+       616.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2725.61,
+       184.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2324.61,
+       65.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2484.89,
+       181.29
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 892,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4180.92,
+       2561.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4256.15,
+       2364.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4032.42,
+       2104.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4085.69,
+       1986.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4032.16,
+       1944.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4066.45,
+       1867.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3880.36,
+       1902.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3746.12,
+       1892.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3640.74,
+       2099.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3075.15,
+       1973.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3073.99,
+       2526.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3130.06,
+       1869.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3101.48,
+       1843.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3313.9,
+       1632.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3137.83,
+       1404.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3106.91,
+       1311.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3045.47,
+       1447.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3371.44,
+       1243.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3288.8,
+       1227.88
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3095.85,
+       1103.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3254.16,
+       995.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3359.88,
+       935.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3791.94,
+       1395.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3933.98,
+       1437.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3840.25,
+       1542.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3781.31,
+       1709.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4290.11,
+       1740.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4267.16,
+       1800.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4029.96,
+       1247.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4265.4,
+       1116.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4661.33,
+       1320.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4474.87,
+       1337.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3761.87,
+       795.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3547.01,
+       1133.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3488.2,
+       1118.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3502.2,
+       1045.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.83,
+       1050.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3982.38,
+       781.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4237.93,
+       761.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4703.72,
+       793.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4779.81,
+       852.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4865.66,
+       1360.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4602.86,
+       1416.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3910.8,
+       488.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4063.08,
+       330.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4217.72,
+       218.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4095.47,
+       1555.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3968.56,
+       1820.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3542.97,
+       831.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.02,
+       707.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3626.94,
+       637.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3452.27,
+       678.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.82,
+       693.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3358.58,
+       649.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3472.73,
+       594.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3585.76,
+       494.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3600.5,
+       617.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4678.37,
+       16.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4159.87,
+       73.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3861.41,
+       11.88
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3631.39,
+       96.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3508.3,
+       66.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3300.14,
+       175.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3322.0,
+       287.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2419.56,
+       63.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2161.51,
+       70.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2727.39,
+       185.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2578.65,
+       522.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2484.43,
+       496.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1687.19,
+       584.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1723.24,
+       510.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1796.11,
+       516.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2457.3,
+       779.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2586.15,
+       884.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2628.29,
+       1285.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2668.48,
+       1303.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2046.72,
+       1609.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2083.87,
+       1663.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2219.08,
+       1852.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2428.76,
+       2113.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2465.86,
+       2505.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1725.84,
+       2207.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1580.88,
+       2014.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1378.26,
+       2084.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3279.87,
+       821.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4130.93,
+       1427.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4122.22,
+       2412.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4447.69,
+       1596.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5303.14,
+       926.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2323.13,
+       61.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2390.93,
+       230.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2482.34,
+       177.2
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 899,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4122.67,
+       2410.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4182.86,
+       2561.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4262.92,
+       2371.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4032.89,
+       2107.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4083.59,
+       1984.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4025.04,
+       1939.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3877.59,
+       1903.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4066.78,
+       1869.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3967.58,
+       1815.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4266.27,
+       1798.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4288.5,
+       1742.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3745.31,
+       1893.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3643.89,
+       2100.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3070.83,
+       2526.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3006.43,
+       2522.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3076.3,
+       1973.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3130.74,
+       1869.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3102.05,
+       1844.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3313.44,
+       1634.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3045.24,
+       1450.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3138.25,
+       1404.51
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3107.88,
+       1314.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3099.0,
+       1105.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3779.29,
+       1709.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3872.16,
+       1623.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3837.19,
+       1545.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4096.86,
+       1555.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4447.69,
+       1595.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4603.73,
+       1418.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4659.94,
+       1320.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4474.15,
+       1337.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4412.69,
+       1252.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3932.08,
+       1437.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4129.93,
+       1426.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3790.99,
+       1394.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3255.84,
+       994.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3360.39,
+       933.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3280.29,
+       822.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3297.95,
+       694.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3451.52,
+       678.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3358.75,
+       648.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3645.98,
+       707.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3543.25,
+       832.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3759.2,
+       796.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3593.57,
+       613.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3623.44,
+       639.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3547.4,
+       1134.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3486.53,
+       1112.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3498.42,
+       1044.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.73,
+       1049.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4033.86,
+       1257.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4265.61,
+       1116.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4235.4,
+       762.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4705.18,
+       794.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4779.14,
+       854.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4862.9,
+       1360.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3910.82,
+       487.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4063.95,
+       329.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4215.37,
+       221.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3509.35,
+       65.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3298.63,
+       173.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3319.71,
+       287.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3585.33,
+       493.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4159.6,
+       72.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4676.26,
+       16.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5303.14,
+       926.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2419.77,
+       62.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2159.35,
+       74.51
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2325.34,
+       59.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2395.02,
+       231.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2484.89,
+       179.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2578.5,
+       519.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2486.78,
+       497.1
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2534.88,
+       728.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2462.92,
+       781.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1695.69,
+       589.44
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1725.21,
+       510.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1796.43,
+       516.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2669.1,
+       1303.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2629.72,
+       1284.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2047.37,
+       1613.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2084.56,
+       1664.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2219.57,
+       1849.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1991.95,
+       1991.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2275.76,
+       2088.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2465.9,
+       2508.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1582.34,
+       2014.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1378.21,
+       2083.84
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1723.7,
+       2207.03
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 967,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2632.28,
+       1283.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2668.83,
+       1304.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2463.53,
+       780.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4122.18,
+       2410.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4257.57,
+       2362.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3643.69,
+       2099.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4033.95,
+       2106.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4084.33,
+       1985.88
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3074.57,
+       2523.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3110.24,
+       1848.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3136.18,
+       1878.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3313.97,
+       1634.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3047.21,
+       1447.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3139.6,
+       1406.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3092.67,
+       1400.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3107.84,
+       1311.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3548.44,
+       1132.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3487.7,
+       1113.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3502.88,
+       1043.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3282.03,
+       1226.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3374.11,
+       1243.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3099.52,
+       1101.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3181.91,
+       1010.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3252.49,
+       994.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3361.53,
+       931.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3454.06,
+       655.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3362.33,
+       648.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3297.92,
+       691.44
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3650.27,
+       706.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3760.19,
+       795.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3909.24,
+       484.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3381.47,
+       552.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3587.13,
+       494.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3300.88,
+       281.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3299.8,
+       174.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3746.56,
+       1894.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3874.92,
+       1911.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3860.45,
+       1602.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3782.24,
+       1701.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4096.28,
+       1555.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4268.32,
+       1788.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4243.07,
+       2096.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4644.24,
+       2044.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4450.06,
+       1594.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4133.0,
+       1426.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3940.86,
+       1439.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3790.69,
+       1394.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4060.93,
+       1297.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4267.12,
+       1124.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4705.63,
+       792.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3630.65,
+       641.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3547.26,
+       581.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4068.69,
+       325.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4213.82,
+       234.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5305.03,
+       928.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4655.94,
+       1317.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4474.56,
+       1336.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4238.0,
+       762.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3614.79,
+       144.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3505.22,
+       64.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4144.55,
+       77.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4678.72,
+       16.46
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2276.73,
+       2088.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1990.67,
+       1990.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1378.79,
+       2083.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1724.91,
+       2208.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2048.86,
+       1612.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2219.67,
+       1850.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2578.76,
+       524.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2489.48,
+       498.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2730.12,
+       179.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2409.26,
+       55.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2167.22,
+       76.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1688.15,
+       584.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1725.15,
+       509.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1794.71,
+       515.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4067.49,
+       1869.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4030.49,
+       1942.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3969.92,
+       1806.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.66,
+       1049.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3831.13,
+       2569.51
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3542.73,
+       831.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2535.09,
+       729.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2779.91,
+       1112.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3280.53,
+       822.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4811.35,
+       844.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4294.98,
+       1738.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1581.75,
+       2013.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2592.75,
+       877.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2392.46,
+       233.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2486.43,
+       178.22
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 1001,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4120.72,
+       2410.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4256.58,
+       2365.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4033.49,
+       2102.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3644.64,
+       2100.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3073.4,
+       2524.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3139.58,
+       1881.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3112.79,
+       1850.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3311.93,
+       1635.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3764.78,
+       1701.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3742.7,
+       1900.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3875.98,
+       1913.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4030.29,
+       1943.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4081.82,
+       1983.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4065.55,
+       1868.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3965.2,
+       1804.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4267.92,
+       1787.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4449.36,
+       1596.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4098.12,
+       1554.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3862.71,
+       1602.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3945.44,
+       1440.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4131.96,
+       1425.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3788.28,
+       1391.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3141.12,
+       1405.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3049.61,
+       1448.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3107.01,
+       1313.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3275.29,
+       1228.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3372.42,
+       1244.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3097.41,
+       1101.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3182.68,
+       1015.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3254.96,
+       993.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2780.58,
+       1111.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3359.5,
+       931.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3504.63,
+       1045.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3487.09,
+       1112.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3547.91,
+       1131.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.55,
+       1051.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4237.16,
+       762.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4706.22,
+       793.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4862.63,
+       881.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5302.28,
+       929.1
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4655.04,
+       1328.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4867.22,
+       1357.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4604.22,
+       1415.88
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4475.13,
+       1335.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4411.4,
+       1252.1
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4267.44,
+       1129.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4067.76,
+       327.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3975.99,
+       794.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4066.62,
+       775.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3758.5,
+       794.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3646.37,
+       709.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3540.8,
+       833.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3452.11,
+       655.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3297.4,
+       690.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.46,
+       283.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3298.96,
+       175.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3507.35,
+       61.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3609.64,
+       155.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4207.52,
+       238.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4122.07,
+       65.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3868.26,
+       12.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4682.6,
+       16.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2407.08,
+       58.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2725.6,
+       172.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2583.38,
+       523.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2490.74,
+       501.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2535.85,
+       727.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1689.08,
+       585.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1724.4,
+       509.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1797.08,
+       515.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2462.62,
+       784.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2670.19,
+       1303.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2631.59,
+       1282.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2605.4,
+       1131.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2048.13,
+       1612.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2220.67,
+       1849.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1989.43,
+       1991.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2270.71,
+       2090.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2412.5,
+       2117.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1380.73,
+       2083.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1583.04,
+       2015.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3911.3,
+       486.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4242.7,
+       2105.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3088.0,
+       1399.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3163.75,
+       1340.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3284.2,
+       822.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2602.23,
+       871.37
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2335.67,
+       55.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2167.47,
+       73.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2395.53,
+       232.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2481.32,
+       178.22
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 1046,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3076.72,
+       2524.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3012.72,
+       2521.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4120.74,
+       2415.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4255.21,
+       2363.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4031.46,
+       2107.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4083.62,
+       1974.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4033.94,
+       1943.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3878.28,
+       1908.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3744.15,
+       1907.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3644.79,
+       2098.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3079.11,
+       1980.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3111.82,
+       1851.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3140.96,
+       1881.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3311.72,
+       1633.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3048.64,
+       1449.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3086.74,
+       1400.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3106.1,
+       1312.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3100.65,
+       1102.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3357.62,
+       931.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3257.77,
+       996.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3488.47,
+       1113.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3547.72,
+       1130.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3276.1,
+       1236.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3500.58,
+       1045.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3543.05,
+       832.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3298.14,
+       691.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3453.14,
+       653.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3578.68,
+       620.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3646.81,
+       708.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3760.0,
+       795.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3647.19,
+       1051.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3768.61,
+       1703.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3956.84,
+       1798.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4069.37,
+       1869.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4097.21,
+       1554.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3862.86,
+       1601.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3942.01,
+       1445.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4129.56,
+       1425.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4267.14,
+       1127.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4478.18,
+       1335.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4451.2,
+       1596.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4070.9,
+       766.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4070.45,
+       328.69
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3908.06,
+       488.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4197.69,
+       242.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5299.87,
+       934.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4872.07,
+       1359.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4835.63,
+       1978.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4645.92,
+       2043.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4657.89,
+       1318.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4703.41,
+       797.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4854.55,
+       877.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4110.29,
+       65.51
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3603.54,
+       155.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3503.49,
+       56.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.46,
+       281.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3301.25,
+       175.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3582.4,
+       493.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4682.62,
+       14.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2413.07,
+       2117.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2278.65,
+       2090.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1991.19,
+       1987.59
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2222.84,
+       1850.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2050.33,
+       1611.63
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2670.28,
+       1308.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2630.86,
+       1284.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2604.01,
+       1127.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2618.47,
+       877.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2534.85,
+       727.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2595.22,
+       525.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2607.21,
+       287.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2395.71,
+       232.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2399.7,
+       52.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2333.88,
+       56.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3164.21,
+       1338.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3141.24,
+       1404.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2163.24,
+       75.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1796.8,
+       516.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1722.75,
+       509.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1691.82,
+       584.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3628.55,
+       638.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1375.99,
+       2080.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2466.17,
+       782.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2493.44,
+       501.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2781.42,
+       1110.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3382.75,
+       553.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1723.77,
+       2205.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3373.21,
+       1243.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4236.91,
+       2111.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3284.86,
+       822.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1584.98,
+       2014.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2725.61,
+       143.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2482.85,
+       176.18
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 1252,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4255.57,
+       2365.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4039.01,
+       2088.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4075.32,
+       1970.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4036.37,
+       1941.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3886.75,
+       1888.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3741.28,
+       1922.86
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3641.49,
+       2098.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3067.24,
+       2526.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3203.75,
+       2382.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3112.19,
+       1873.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3049.73,
+       1451.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3100.93,
+       1313.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3741.2,
+       1678.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3945.1,
+       1801.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4632.55,
+       1987.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4753.89,
+       2258.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4063.73,
+       1873.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3946.22,
+       1424.48
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3812.41,
+       1555.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3811.3,
+       1392.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3089.48,
+       1399.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3158.36,
+       1340.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3321.04,
+       1287.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2990.46,
+       1105.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4040.03,
+       1302.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4134.41,
+       1427.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4090.41,
+       1556.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4261.95,
+       1130.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4591.7,
+       1417.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5298.62,
+       932.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4845.01,
+       878.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4868.89,
+       1385.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4201.33,
+       249.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4777.94,
+       799.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4686.68,
+       803.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3485.63,
+       1106.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3470.14,
+       1060.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3537.26,
+       1131.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3098.04,
+       1099.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3252.35,
+       991.93
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3390.33,
+       914.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3543.72,
+       845.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3756.67,
+       802.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3792.26,
+       901.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4065.59,
+       758.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3903.32,
+       489.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3632.07,
+       716.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3452.59,
+       653.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3587.07,
+       507.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4241.91,
+       748.09
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4515.56,
+       1308.54
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4402.05,
+       1256.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3645.57,
+       1050.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3375.47,
+       549.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3293.46,
+       281.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3284.05,
+       201.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3493.12,
+       52.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4681.49,
+       9.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4330.12,
+       1721.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4293.11,
+       1775.01
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3311.56,
+       1635.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1986.63,
+       1990.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2047.65,
+       1614.12
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2158.57,
+       69.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2459.88,
+       165.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2382.52,
+       48.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2391.43,
+       233.0
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2604.39,
+       527.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2507.34,
+       509.7
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2400.33,
+       1639.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3672.99,
+       600.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4831.31,
+       1966.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4806.1,
+       248.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2219.42,
+       1850.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1720.09,
+       2207.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1794.31,
+       513.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1719.71,
+       510.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4116.29,
+       2411.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3149.34,
+       1896.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3632.9,
+       643.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1379.56,
+       2082.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2627.98,
+       1280.88
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2673.56,
+       1330.76
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2464.19,
+       781.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2778.44,
+       1108.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4169.02,
+       2559.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4068.15,
+       55.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2280.82,
+       2087.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3280.21,
+       822.05
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1580.14,
+       2012.02
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2311.33,
+       54.59
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 1470,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4039.87,
+       2102.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4277.96,
+       2372.92
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4244.47,
+       2139.44
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4078.48,
+       1973.34
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4017.77,
+       1939.24
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4078.06,
+       1910.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3916.27,
+       1855.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3827.63,
+       1727.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4094.75,
+       1555.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3732.66,
+       1960.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3195.07,
+       2380.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3072.93,
+       2522.91
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3007.97,
+       2520.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3122.32,
+       2015.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3113.01,
+       1873.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3812.71,
+       1561.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3345.48,
+       1296.8
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3151.55,
+       1399.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3049.59,
+       1445.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3067.81,
+       1502.45
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3105.99,
+       1313.29
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2996.61,
+       1095.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3099.2,
+       1098.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3253.89,
+       993.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3208.78,
+       977.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3434.1,
+       1095.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3489.97,
+       1108.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3536.13,
+       1126.75
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3651.13,
+       1060.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3793.83,
+       882.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3793.83,
+       823.13
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3911.51,
+       1267.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3821.98,
+       1378.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4250.36,
+       730.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4564.04,
+       734.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4846.62,
+       878.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5296.25,
+       932.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4862.54,
+       1390.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4635.29,
+       1274.52
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4480.11,
+       1325.89
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4438.62,
+       1272.27
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4269.75,
+       1144.38
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4134.56,
+       1430.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4279.09,
+       1598.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4334.81,
+       1722.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3548.7,
+       859.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3660.83,
+       708.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3453.37,
+       653.81
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.19,
+       283.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3282.45,
+       209.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3490.11,
+       49.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4261.61,
+       220.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4682.32,
+       11.14
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1743.19,
+       2212.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1987.42,
+       1991.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1377.13,
+       2083.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2217.3,
+       1850.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2048.05,
+       1614.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2466.83,
+       778.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2604.1,
+       531.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2460.43,
+       166.26
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2392.11,
+       50.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2135.59,
+       35.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2529.32,
+       726.5
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2507.97,
+       507.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4067.66,
+       62.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4802.0,
+       250.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3939.47,
+       460.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3800.05,
+       499.08
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2627.68,
+       1280.95
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2659.53,
+       1313.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2779.72,
+       1111.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3632.83,
+       644.82
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4728.29,
+       790.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4549.08,
+       1435.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4455.38,
+       1601.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3372.5,
+       1242.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3589.55,
+       503.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3376.11,
+       543.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4628.93,
+       1957.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3531.83,
+       583.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2282.58,
+       2087.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1793.72,
+       502.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1728.6,
+       506.64
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1697.52,
+       580.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3285.53,
+       822.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2462.41,
+       2506.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2312.8,
+       55.33
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2403.7,
+       241.54
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 1600,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4322.18,
+       2384.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4052.02,
+       2115.97
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3732.13,
+       1979.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3184.8,
+       2361.73
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3071.53,
+       2522.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3004.22,
+       2516.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3129.17,
+       2025.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3114.14,
+       1874.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3308.96,
+       1637.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3053.28,
+       1438.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3070.13,
+       1506.99
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3159.79,
+       1390.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3082.58,
+       1382.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3104.64,
+       1311.36
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2999.61,
+       1096.19
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3096.75,
+       1093.72
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3192.34,
+       974.58
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3259.99,
+       987.85
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3361.01,
+       1309.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3532.18,
+       1119.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3496.17,
+       1120.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3427.79,
+       1104.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3452.94,
+       877.1
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3546.65,
+       861.65
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3455.67,
+       654.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4072.41,
+       1971.87
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4077.68,
+       1909.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4472.97,
+       1597.4
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4273.4,
+       1598.23
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4336.45,
+       1724.98
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4033.11,
+       1415.32
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3814.63,
+       1365.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3872.04,
+       1252.3
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3654.66,
+       1063.78
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4457.25,
+       1330.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4636.34,
+       1272.42
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4262.85,
+       1147.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4251.47,
+       726.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3801.54,
+       828.47
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3798.2,
+       877.2
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3665.02,
+       705.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3853.52,
+       486.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3994.35,
+       750.94
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4505.47,
+       694.68
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4864.4,
+       1389.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       5312.29,
+       926.39
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4845.66,
+       877.79
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4284.9,
+       207.35
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3802.59,
+       1582.21
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3296.47,
+       288.6
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3486.53,
+       40.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3392.2,
+       34.56
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1989.06,
+       1992.18
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2224.04,
+       1848.17
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1748.26,
+       2217.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2049.18,
+       1611.53
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1698.12,
+       582.07
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1796.77,
+       500.11
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1732.29,
+       507.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2402.52,
+       243.16
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2463.61,
+       168.15
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2406.15,
+       58.67
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2316.02,
+       46.57
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2508.69,
+       508.25
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2469.76,
+       777.77
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4118.41,
+       2415.43
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3152.16,
+       1890.49
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3940.95,
+       1830.55
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3282.62,
+       208.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2122.84,
+       11.9
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3632.9,
+       648.22
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       1380.94,
+       2082.04
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2658.94,
+       1311.41
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2627.55,
+       1283.03
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2779.3,
+       1110.31
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3378.41,
+       545.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3597.3,
+       500.74
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4629.11,
+       1956.28
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4044.53,
+       62.83
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       4676.6,
+       1.06
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2283.16,
+       2086.61
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3286.86,
+       822.71
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3241.22,
+       687.96
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3372.16,
+       1246.66
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3344.76,
+       651.62
+      ]
+     },
+     "track": null
+    },
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       2466.44,
+       2506.16
+      ]
+     },
+     "track": null
+    }
+   ]
+  },
+  {
+   "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4",
+   "frame_idx": 1760,
+   "instances": [
+    {
+     "kind": "user",
+     "points": {
+      "FBody": [
+       3457.0,
+       648.62
+      ]
+     },
+     "track": null
+    }
+   ]
+  }
+ ],
+ "video": "/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4"
+}

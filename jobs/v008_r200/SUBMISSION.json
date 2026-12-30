@@ -1,0 +1,7 @@
+{
+ "submitted_utc": "2026-12-02T13:19:39Z",
+ "purpose": "resume v008 male centroid+centered from epoch 75 to 200 epochs, then validate",
+ "train_male_centroid": 18834895,
+ "train_male_centered": 18834896,
+ "validate_male_r200": 18834897
+}

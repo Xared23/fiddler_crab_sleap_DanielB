@@ -1,0 +1,4 @@
+{"seeds": {"S9": "keep", "S29": "keep", "S33": "keep", "S39": "keep", "S40": "keep", "S52": "keep", "S53": "keep", "S58": "keep", "S66": "keep", "S77": "keep", "S94": "keep", "S105": "keep", "S122": "keep", "S123": "keep",
+           "S2": "delete", "S68": "delete", "S90": "delete", "S99": "delete", "S134": "delete", "S136": "delete"},
+ "added": [],
+ "notes": "Seed sheet reviewed; overview tiles not viewed. Deleted: S2 (water, unclear), S68 (claw likely belongs to neighbour), S90, S134, S136 (unclear), S99 (female model 0.6)."}

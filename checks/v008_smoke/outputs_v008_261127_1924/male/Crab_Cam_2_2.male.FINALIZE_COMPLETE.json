@@ -1,0 +1,15 @@
+{
+ "sex": "male",
+ "video": "Crab_Cam_2_2",
+ "frames": 80,
+ "detections": 9873,
+ "tracked_detections": 9867,
+ "tracklets": 384,
+ "mean_detections_per_frame": 123.4125,
+ "files": [
+  "Crab_Cam_2_2.male.centroid.slp",
+  "Crab_Cam_2_2.male.observations.parquet",
+  "Crab_Cam_2_2.male.pose.slp",
+  "Crab_Cam_2_2.male.tracklets.csv"
+ ]
+}

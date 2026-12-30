@@ -1,0 +1,76 @@
+{
+ "sex": "female",
+ "kind": "human",
+ "video_key": "clip",
+ "frame_idx": 1046,
+ "v001_slp": "data/labels/female_vlm/female_labels.v002.vlm_revised_v001.slp",
+ "nodes": [
+  "FBody"
+ ],
+ "first_vlm_index": 93,
+ "n_instances": 98,
+ "qc": [
+  {
+   "id": "V96",
+   "index": 96,
+   "center": [
+    3364.2,
+    648.5
+   ],
+   "sheet": [
+    "female_human_clip_f001046_qc_01.jpg",
+    1
+   ]
+  },
+  {
+   "id": "V94",
+   "index": 94,
+   "center": [
+    4238.4,
+    762.4
+   ],
+   "sheet": [
+    "female_human_clip_f001046_qc_01.jpg",
+    2
+   ]
+  },
+  {
+   "id": "V93",
+   "index": 93,
+   "center": [
+    4266.6,
+    1788.0
+   ],
+   "sheet": [
+    "female_human_clip_f001046_qc_01.jpg",
+    3
+   ]
+  },
+  {
+   "id": "V95",
+   "index": 95,
+   "center": [
+    4602.2,
+    1415.9
+   ],
+   "sheet": [
+    "female_human_clip_f001046_qc_01.jpg",
+    4
+   ]
+  },
+  {
+   "id": "V97",
+   "index": 97,
+   "center": [
+    2467.9,
+    2507.9
+   ],
+   "sheet": [
+    "female_human_clip_f001046_qc_01.jpg",
+    5
+   ]
+  }
+ ],
+ "overview": [],
+ "low": []
+}

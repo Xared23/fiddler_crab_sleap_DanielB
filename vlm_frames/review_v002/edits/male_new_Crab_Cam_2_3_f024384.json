@@ -1,0 +1,4 @@
+{"delete": ["V1", "V9", "V23", "V76", "V143", "V154", "V144", "V5", "V46"],
+ "low": {"L127": "add", "L111": "add", "L33": "add", "L125": "add", "L113": "add", "L8": "add", "L145": "add", "L130": "add", "L226": "add", "L91": "add", "L19": "add", "L65": "add", "L196": "add", "L74": "add", "L189": "add", "L131": "add", "L177": "add", "L198": "add", "L192": "add", "L133": "add", "L181": "add", "L87": "add", "L175": "add", "L138": "add", "L180": "add", "L50": "add", "L9": "add", "L10": "add", "L117": "add"},
+ "marks": [[1525, 262], [265, 495]], "points": [],
+ "notes": "QC 4 sheets: deleted pale blobs in water/burrow holes V1, V9, V23, V76; V143, V5, V46 no clear body; V154 out-of-focus claw; V144 duplicate of V146. Low sheets: 29 males added incl. extended-claw L33, L74, L189, L198, L192, L9, L10, L117 (males in shallow water with visible body). Rejected pale burrow-hole blobs L85, L100, L108, L78, L154, L153, L77, L54."}

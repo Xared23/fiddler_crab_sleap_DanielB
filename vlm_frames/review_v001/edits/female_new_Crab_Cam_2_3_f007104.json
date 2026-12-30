@@ -1,0 +1,4 @@
+{"seeds": {"S0": "keep", "S9": "keep", "S18": "keep", "S22": "keep", "S23": "keep", "S24": "keep", "S25": "keep", "S26": "keep", "S30": "keep", "S34": "keep", "S35": "keep", "S36": "keep", "S40": "keep", "S44": "keep", "S45": "keep", "S55": "keep", "S56": "keep", "S61": "keep",
+           "S2": "delete", "S11": "delete", "S29": "delete", "S37": "delete", "S59": "delete", "S62": "delete", "S63": "delete", "S64": "delete", "S65": "delete", "S66": "delete", "S67": "delete", "S68": "delete"},
+ "low": {"L17": "add", "L26": "add", "L23": "add", "L32": "add", "L3": "add", "L55": "add", "L85": "add", "L25": "add", "L147": "add", "L64": "add", "L113": "add", "L88": "add", "L59": "add", "L43": "add", "L84": "add", "L40": "add"}, "added": [],
+ "notes": "Seed sheet reviewed. Deleted S2 (male model 0.8), S11 (yellow claw), faint/burrow-only others."}

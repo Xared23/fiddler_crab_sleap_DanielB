@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before / after: Cam 2_2 f192</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --text: #1d1d1b; --muted: #6b6a66; --border: #d9d6cf;
+    --kept: #00b7ff; --removed: #ff2d2d; --added: #2bd94a; --modified: #ff9f1a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --panel: #1f1f1d; --text: #ecebe7; --muted: #a3a19b; --border: #3a3936; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 14px 16px 8px; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 8px 16px; }
+  .bar button { font: inherit; padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px;
+                background: var(--panel); color: var(--text); cursor: pointer; }
+  .bar button.on { outline: 2px solid var(--kept); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; margin-right: 12px; }
+  .sw { width: 14px; height: 4px; border-radius: 2px; display: inline-block; }
+  .wrap { display: grid; grid-template-columns: 1fr 1fr 260px; gap: 10px; padding: 0 16px 16px; }
+  @media (max-width: 900px) { .wrap { grid-template-columns: 1fr 1fr; } aside { grid-column: 1 / -1; } }
+  .pane { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .pane h2 { font-size: 14px; margin: 0; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  .scroll { height: calc(100vh - 170px); min-height: 360px; overflow: auto; position: relative; background: #000; }
+  .stage { position: relative; transform-origin: 0 0; }
+  .stage img, .stage svg { position: absolute; left: 0; top: 0; width: 1300px; height: 2650px; display: block; }
+  aside { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 10px;
+          height: calc(100vh - 136px); min-height: 360px; overflow: auto; }
+  aside h3 { font-size: 13px; margin: 6px 0; }
+  aside ol { padding-left: 20px; margin: 0 0 10px; }
+  aside li { cursor: pointer; margin: 2px 0; }
+  aside li:hover { text-decoration: underline; }
+  .tag { font-size: 11px; padding: 0 5px; border-radius: 4px; color: #000; margin-right: 4px; }
+  .note { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Crab_Cam_2_2, frame 192: model predictions vs. VLM-edited male labels</h1>
+  <p class="sub">Region x 1500–2800, y 0–2650 (native resolution, 1 image px = 1 video px). Left: seed predictions
+  (v007 frozen-best). Right: labels imported to <code>male_vlm_pilot.v001.Crab_Cam_2_2.f000192.slp</code>.
+  Both panels scroll together. Hover an instance for details; click an item on the right to jump to it.</p>
+</header>
+<div class="bar">
+  <span>Zoom:</span>
+  <button data-z="fit">Fit</button><button data-z="1">1×</button><button data-z="2">2×</button><button data-z="3">3×</button>
+  <label><input type="checkbox" id="showPts" checked> skeletons</label>
+  <span class="legend">
+    <span><i class="sw" style="background:var(--kept)"></i>kept unchanged</span>
+    <span><i class="sw" style="background:var(--removed)"></i>removed (left only)</span>
+    <span><i class="sw" style="background:var(--added)"></i>added (right only)</span>
+    <span><i class="sw" style="background:var(--modified)"></i>modified</span>
+  </span>
+  <span class="note">Nodes: ● Shell, ◆ Shoulder, ▲ Elbow, ✚ Claw, ✕ Arm</span>
+</div>
+<div class="wrap">
+  <section class="pane"><h2>Before: model predictions (37 in region)</h2>
+    <div class="scroll" id="sL"><div class="stage" id="gL"><img src="Crab_Cam_2_2_f000192_crop1500-0-1300-2650.jpg" alt="frame 192 before"><svg id="vL" viewBox="0 0 1300 2650"></svg></div></div>
+  </section>
+  <section class="pane"><h2>After: edited labels (43 in region)</h2>
+    <div class="scroll" id="sR"><div class="stage" id="gR"><img src="Crab_Cam_2_2_f000192_crop1500-0-1300-2650.jpg" alt="frame 192 after"><svg id="vR" viewBox="0 0 1300 2650"></svg></div></div>
+  </section>
+  <aside id="list"></aside>
+</div>
+
+<script>
+const OX = 1500, OY = 0, W = 1300, H = 2650;
+const NODES = ["Shell","Shoulder","Elbow","Claw","Arm"];
+const EDGES = [[0,1],[0,4],[1,2],[2,3]];
+// [Shell, Shoulder, Elbow, Claw, Arm] in ORIGINAL video px; null = not labeled.
+// status: k kept, r removed, m modified (after = new points)
+const SEEDS = [
+ ["k",[[2604.46,42.52],[2612.71,59.57],[2621.32,65.87],[2620.04,42.22],[2613.77,39.29]],0.91],
+ ["r",[[2404.13,62.03],[2384.96,66.29],[2383.48,66.76],[2403.65,72.84],[2405.32,74.05]],0.22,"low score; no male visible on inspection"],
+ ["k",[[2294.54,170.83],[2305.56,150.71],[2317.94,145.71],[2310.59,189.8],[2306.03,189.34]],0.82],
+ ["k",[[1800.04,179.98],[1776.45,193.13],[1769.5,207.54],[1810.89,215.13],null],0.79],
+ ["r",[[1814.17,190.34],[1781.8,198.28],[1770.23,206.96],[1810.67,218.08],[1817.17,206.77]],0.40,"duplicate of the crab at (1800,180)"],
+ ["k",[[1720.09,224.87],[1695.56,231.24],[1687.47,240.43],[1732.24,252.09],null],0.95],
+ ["k",[[2312.57,225.76],[2321.25,246.91],[2333.97,250.74],[2326.27,221.33],[2321.34,217.59]],0.76],
+ ["r",[[2309.84,240.36],[2311.35,219.96],[2319.04,209.27],[2333.49,249.17],[2327.37,248.39]],0.50,"duplicate of the crab at (2313,226), mirrored pose"],
+ ["k",[[2674.84,272.59],[2678.83,240.7],[2674.52,224.75],[2655.63,268.14],[2659.62,273.25]],0.82],
+ ["k",[[2326.12,315.87],[2333.41,331.95],[2329.74,338.03],[2314.48,320.76],[2315.16,314.92]],0.72],
+ ["k",[[2460.16,322.09],[2457.41,346.16],[2463.52,357.31],[2483.35,329.53],null],0.88],
+ ["k",[[2594.54,440.48],[2591.32,426.87],[2597.78,397.27],[2583.1,440.74],[2584.29,443.93]],0.82],
+ ["k",[[1606.88,640.7],[1618.45,664.11],[1631.23,673.12],[1628.54,637.42],[1624.1,635.96]],0.78],
+ ["r",[[1644.75,640.95],[1636.03,664.42],[1628.1,672.73],[1627.6,636.93],[1628.75,637.18]],0.37,"duplicate of the crab at (1607,641)"],
+ ["k",[[2176.49,702.66],[2179.22,671.51],[2187.83,662.43],[2193.07,702.77],[2189.54,711.36]],0.83],
+ ["k",[[2210.34,784.67],[2226.62,772.09],[2233.26,761.86],[2202.34,776.03],[2202.55,779.93]],0.84],
+ ["k",[[2400.63,876.64],[2384.9,867.34],[2380.51,859.99],[2408.85,865.79],[2411.91,868.65]],0.88],
+ ["m",[[1728.67,967.83],[1716.72,932.02],[1723.62,916.83],null,null],0.79,"Claw tip added (model had none)",
+      [[1728.67,967.83],[1716.72,932.02],[1723.62,916.83],[1766,961],null]],
+ ["k",[[2394.85,968.26],[2421.99,973.64],[2434.64,969.44],[2396.99,957.25],[2390.22,960.25]],0.90],
+ ["k",[[1546.67,1040.74],[1539.98,1008.68],[1531.19,997.35],[1518.43,1040.59],[1526.8,1044.09]],0.87],
+ ["k",[[2306.69,1114.85],[2323.66,1134.21],[2335.41,1138.55],[2323.13,1109.62],[2316.11,1103.84]],0.90],
+ ["k",[[2129.88,1121.87],[2150.77,1121.27],[2160.64,1129.6],[2129.45,1134.76],[2121.47,1130.05]],0.82],
+ ["k",[[2612.18,1190.75],[2587.99,1187.24],[2575.75,1194.67],[2609.42,1206.71],[2612.92,1203.14]],0.80],
+ ["k",[[2016.77,1226.43],[2044.07,1219.53],[2052.85,1211.18],[2009.34,1210.89],null],0.78],
+ ["k",[[2382.34,1266.87],[2399.35,1278.37],[2402.41,1286.81],[2374.78,1282.83],null],0.91],
+ ["k",[[2490.4,1306.63],[2498.25,1278.91],[2509.49,1270.76],[2510.04,1307.32],[2499.34,1309.83]],0.87],
+ ["k",[[2076.11,1328.63],[2068.82,1353.15],[2069.06,1365.59],[2084.79,1336.15],[2083.68,1332.69]],0.70],
+ ["k",[[1993.88,1540.42],[1973.83,1560.33],[1963.03,1587.62],null,null],0.83],
+ ["k",[[1848.49,1564.5],[1861.53,1592.52],[1857.46,1607.72],[1841.09,1572.74],[1838.12,1565.28]],0.89],
+ ["k",[[2192.52,1592.93],[2215.94,1601.56],null,null,[2181.0,1603.54]],0.91],
+ ["k",[[1942.56,1626.64],[1947.15,1647.35],[1955.76,1657.32],[1957.9,1625.4],[1954.71,1622.29]],0.92],
+ ["k",[[1956.08,1758.59],[1984.97,1782.42],[1993.4,1798.66],[1932.94,1778.08],null],0.89],
+ ["k",[[2182.07,1972.29],[2162.65,1951.72],[2149.12,1947.63],[2165.34,1979.52],[2170.24,1980.75]],0.88],
+ ["k",[[2285.9,2274.89],[2261.85,2270.35],[2250.33,2271.76],[2278.04,2287.85],[2282.86,2286.31]],0.63],
+ ["k",[[2446.27,2352.18],[2419.44,2361.0],[2406.2,2359.26],[2441.77,2337.41],[2442.38,2342.23]],0.90],
+ ["k",[[2450.01,2524.31],[2418.41,2515.47],[2406.99,2500.14],[2459.16,2503.74],[2459.58,2507.46]],0.87],
+ ["k",[[2134.41,2564.42],[2151.03,2549.31],[2158.71,2536.25],[2118.76,2555.1],null],0.81]
+];
+const ADDED = [
+ [[[1809,869],[1800,865],null,[1771,879],null],"missed male, claw pointing left"],
+ [[null,null,[2357,1004],[2380,1005],null],"missed male, claw only (body not visible)"],
+ [[[1812,1331],null,[1845,1338],[1808,1356],[1812,1352]],"missed male"],
+ [[[2195,1662],null,[2197,1683],[2162,1657],null],"missed male"],
+ [[null,null,[2262,1688],[2283,1683],[2283,1690]],"missed male, claw only"],
+ [[null,[2216,1772],[2222,1748],[2258,1740],null],"missed male at burrow edge"],
+ [[[2090,2012],null,[2073,1995],[2122,2002],[2120,1998]],"missed male"],
+ [[[2250,2318],null,[2250,2355],[2288,2370],null],"missed male, long claw"],
+ [[[2032,2566],null,null,[2020,2550],null],"missed male, dark area"],
+ [[null,null,[2628,1245],[2640,1268],null],"missed male near puddle edge, claw only"]
+];
+
+const NS = "http://www.w3.org/2000/svg";
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const COL = {k:"--kept", r:"--removed", a:"--added", m:"--modified"};
+
+function el(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function marker(g, i, x, y, color) {
+  const s = 4.5, common = {stroke: "#000", "stroke-width": 1, fill: color};
+  if (i === 0) el("circle", {cx:x, cy:y, r:5, ...common}, g);
+  else if (i === 1) el("polygon", {points:`${x},${y-s-1} ${x+s+1},${y} ${x},${y+s+1} ${x-s-1},${y}`, ...common}, g);
+  else if (i === 2) el("polygon", {points:`${x},${y-s-1} ${x+s+1},${y+s} ${x-s-1},${y+s}`, ...common}, g);
+  else if (i === 3) { el("path", {d:`M${x-s} ${y}H${x+s}M${x} ${y-s}V${y+s}`, stroke:"#000", "stroke-width":4}, g);
+                      el("path", {d:`M${x-s} ${y}H${x+s}M${x} ${y-s}V${y+s}`, stroke:color, "stroke-width":2}, g); }
+  else { el("path", {d:`M${x-s} ${y-s}L${x+s} ${y+s}M${x+s} ${y-s}L${x-s} ${y+s}`, stroke:"#000", "stroke-width":4}, g);
+         el("path", {d:`M${x-s} ${y-s}L${x+s} ${y+s}M${x+s} ${y-s}L${x-s} ${y+s}`, stroke:color, "stroke-width":2}, g); }
+}
+function drawInst(svg, pts, status, tip, idx) {
+  const color = css(COL[status]);
+  const g = el("g", {"data-idx": idx, class: "inst"}, svg);
+  el("title", {}, g).textContent = tip;
+  const P = pts.map(p => p ? [p[0]-OX, p[1]-OY] : null);
+  for (const [a,b] of EDGES) if (P[a] && P[b])
+    el("line", {x1:P[a][0], y1:P[a][1], x2:P[b][0], y2:P[b][1], stroke:color, "stroke-width":2.5, "stroke-linecap":"round"}, g);
+  P.forEach((p,i) => { if (p) marker(g, i, p[0], p[1], color); });
+  const v = P.filter(Boolean), cx = v.reduce((s,p)=>s+p[0],0)/v.length, cy = v.reduce((s,p)=>s+p[1],0)/v.length;
+  if (status !== "k") el("circle", {cx, cy, r:38, fill:"none", stroke:color, "stroke-width":2, "stroke-dasharray":"6 4"}, g);
+  if (status === "r") { const s = 12;
+    el("path", {d:`M${cx-s} ${cy-s}L${cx+s} ${cy+s}M${cx+s} ${cy-s}L${cx-s} ${cy+s}`, stroke:color, "stroke-width":4}, g); }
+  return [cx + OX, cy + OY];
+}
+const fmt = p => p ? `(${Math.round(p[0])}, ${Math.round(p[1])})` : "–";
+function describe(pts) { return NODES.map((n,i)=>`${n} ${fmt(pts[i])}`).join("\n"); }
+
+const vL = document.getElementById("vL"), vR = document.getElementById("vR");
+const edits = [];
+function render() {
+  vL.innerHTML = ""; vR.innerHTML = ""; edits.length = 0;
+  SEEDS.forEach((s, i) => {
+    const [st, pts, score, why, after] = s;
+    const tipB = `Prediction (score ${score})\n${describe(pts)}` + (why ? `\n→ ${why}` : "");
+    const c = drawInst(vL, pts, st, tipB, "s"+i);
+    if (st === "r") edits.push({type:"r", c, why});
+    if (st === "k") drawInst(vR, pts, "k", `Kept unchanged (score ${score})\n${describe(pts)}`, "s"+i);
+    if (st === "m") { drawInst(vR, after, "m", `Modified: ${why}\n${describe(after)}`, "s"+i); edits.push({type:"m", c, why}); }
+  });
+  ADDED.forEach(([pts, why], i) => {
+    const c = drawInst(vR, pts, "a", `Added: ${why}\n${describe(pts)}`, "a"+i);
+    edits.push({type:"a", c, why});
+  });
+}
+render();
+
+// zoom + synced scroll
+const sL = document.getElementById("sL"), sR = document.getElementById("sR");
+const gL = document.getElementById("gL"), gR = document.getElementById("gR");
+let zoom = 1;
+function setZoom(z) {
+  if (z === "fit") z = Math.min(1, sL.clientWidth / W);
+  zoom = +z;
+  for (const g of [gL, gR]) { g.style.transform = `scale(${zoom})`; g.style.width = W*zoom+"px"; g.style.height = H*zoom+"px";
+    g.style.transform = "none"; for (const c of g.children) { c.style.width = W*zoom+"px"; c.style.height = H*zoom+"px"; } }
+  document.querySelectorAll(".bar button").forEach(b => b.classList.toggle("on", String(b.dataset.z) === String(arguments[0])));
+}
+document.querySelectorAll(".bar button").forEach(b => b.onclick = () => setZoom(b.dataset.z === "fit" ? "fit" : +b.dataset.z));
+let lock = false;
+function sync(from, to) { from.addEventListener("scroll", () => { if (lock) return; lock = true;
+  to.scrollLeft = from.scrollLeft; to.scrollTop = from.scrollTop; requestAnimationFrame(() => lock = false); }); }
+sync(sL, sR); sync(sR, sL);
+function jump(vx, vy) {
+  if (zoom < 2) setZoom(2);
+  const x = (vx-OX)*zoom - sL.clientWidth/2, y = (vy-OY)*zoom - sL.clientHeight/2;
+  sL.scrollTo({left:x, top:y}); sR.scrollTo({left:x, top:y});
+}
+document.getElementById("showPts").onchange = e => { vL.style.display = vR.style.display = e.target.checked ? "" : "none"; };
+
+// edit list
+const list = document.getElementById("list");
+const groups = [["r","Removed",""], ["m","Modified",""], ["a","Added",""]];
+let html = `<p class="note">All 6 removals and the 1 modification in this frame fall in this region,
+along with 10 of the 15 added males. Elsewhere in the frame, 5 more males were added.
+Kept predictions were checked at about 1.2× (enough to catch gross errors), not point by point.</p>`;
+for (const [t, name] of groups) {
+  const items = edits.map((e,i)=>({...e,i})).filter(e => e.type === t);
+  html += `<h3><span class="tag" style="background:var(${COL[t]})">${items.length}</span>${name}</h3><ol>`;
+  for (const e of items) html += `<li data-x="${e.c[0]}" data-y="${e.c[1]}">(${Math.round(e.c[0])}, ${Math.round(e.c[1])}): ${e.why}</li>`;
+  html += `</ol>`;
+}
+list.innerHTML = html;
+list.querySelectorAll("li").forEach(li => li.onclick = () => jump(+li.dataset.x, +li.dataset.y));
+window.addEventListener("load", () => setZoom("fit"));
+setZoom("fit");
+</script>
+</body>
+</html>

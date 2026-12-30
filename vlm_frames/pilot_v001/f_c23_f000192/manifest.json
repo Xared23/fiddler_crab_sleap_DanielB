@@ -1,0 +1,68 @@
+{
+ "note": "video_x = crop[0] + image_x * scale; video_y = crop[1] + image_y * scale",
+ "images": {
+  "Crab_Cam_2_3_f000192_grid500.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4",
+   "frame_idx": 192,
+   "crop": [
+    0,
+    0,
+    7680,
+    4320
+   ],
+   "scale": 4.8979591836734695,
+   "image_size": [
+    1568,
+    882
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 500,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_3_f000192_crop2880-1380-320-180_grid500.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4",
+   "frame_idx": 192,
+   "crop": [
+    2880,
+    1380,
+    320,
+    180
+   ],
+   "scale": 1.0,
+   "image_size": [
+    320,
+    180
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 500,
+   "reader_plugin": "opencv"
+  },
+  "Crab_Cam_2_3_f000192_crop3640-1800-480-270_grid500.jpg": {
+   "video": "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4",
+   "frame_idx": 192,
+   "crop": [
+    3640,
+    1800,
+    480,
+    270
+   ],
+   "scale": 1.0,
+   "image_size": [
+    480,
+    270
+   ],
+   "video_size": [
+    7680,
+    4320
+   ],
+   "grid_px": 500,
+   "reader_plugin": "opencv"
+  }
+ }
+}

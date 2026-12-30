@@ -1,0 +1,499 @@
+[
+ {
+  "stem": "male_new_Crab_Cam_2_2_f000192",
+  "qc_tiles": 138,
+  "low_tiles": 66,
+  "sheets": [
+   "male_new_Crab_Cam_2_2_f000192_low_01.jpg",
+   "male_new_Crab_Cam_2_2_f000192_low_02.jpg",
+   "male_new_Crab_Cam_2_2_f000192_qc_01.jpg",
+   "male_new_Crab_Cam_2_2_f000192_qc_02.jpg",
+   "male_new_Crab_Cam_2_2_f000192_qc_03.jpg",
+   "male_new_Crab_Cam_2_2_f000192_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f000576",
+  "qc_tiles": 94,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_2_f000576_qc_01.jpg",
+   "female_new_Crab_Cam_2_2_f000576_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f007104",
+  "qc_tiles": 121,
+  "low_tiles": 42,
+  "sheets": [
+   "male_new_Crab_Cam_2_2_f007104_low_01.jpg",
+   "male_new_Crab_Cam_2_2_f007104_qc_01.jpg",
+   "male_new_Crab_Cam_2_2_f007104_qc_02.jpg",
+   "male_new_Crab_Cam_2_2_f007104_qc_03.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f007488",
+  "qc_tiles": 89,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_2_f007488_qc_01.jpg",
+   "female_new_Crab_Cam_2_2_f007488_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f014016",
+  "qc_tiles": 115,
+  "low_tiles": 62,
+  "sheets": [
+   "male_new_Crab_Cam_2_2_f014016_low_01.jpg",
+   "male_new_Crab_Cam_2_2_f014016_low_02.jpg",
+   "male_new_Crab_Cam_2_2_f014016_qc_01.jpg",
+   "male_new_Crab_Cam_2_2_f014016_qc_02.jpg",
+   "male_new_Crab_Cam_2_2_f014016_qc_03.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f014400",
+  "qc_tiles": 79,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_2_f014400_qc_01.jpg",
+   "female_new_Crab_Cam_2_2_f014400_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f020928",
+  "qc_tiles": 131,
+  "low_tiles": 45,
+  "sheets": [
+   "male_new_Crab_Cam_2_2_f020928_low_01.jpg",
+   "male_new_Crab_Cam_2_2_f020928_low_02.jpg",
+   "male_new_Crab_Cam_2_2_f020928_qc_01.jpg",
+   "male_new_Crab_Cam_2_2_f020928_qc_02.jpg",
+   "male_new_Crab_Cam_2_2_f020928_qc_03.jpg",
+   "male_new_Crab_Cam_2_2_f020928_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f021312",
+  "qc_tiles": 76,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_2_f021312_qc_01.jpg",
+   "female_new_Crab_Cam_2_2_f021312_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f028224",
+  "qc_tiles": 61,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_2_f028224_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f028608",
+  "qc_tiles": 140,
+  "low_tiles": 86,
+  "sheets": [
+   "male_new_Crab_Cam_2_2_f028608_low_01.jpg",
+   "male_new_Crab_Cam_2_2_f028608_low_02.jpg",
+   "male_new_Crab_Cam_2_2_f028608_low_03.jpg",
+   "male_new_Crab_Cam_2_2_f028608_qc_01.jpg",
+   "male_new_Crab_Cam_2_2_f028608_qc_02.jpg",
+   "male_new_Crab_Cam_2_2_f028608_qc_03.jpg",
+   "male_new_Crab_Cam_2_2_f028608_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000000",
+  "qc_tiles": 9,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000000_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000084",
+  "qc_tiles": 7,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000084_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000151",
+  "qc_tiles": 6,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000151_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000205",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000205_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000302",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000302_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000350",
+  "qc_tiles": 6,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000350_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000453",
+  "qc_tiles": 6,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000453_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000481",
+  "qc_tiles": 10,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000481_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000604",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000604_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000682",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000682_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000698",
+  "qc_tiles": 3,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000698_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000713",
+  "qc_tiles": 6,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000713_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000755",
+  "qc_tiles": 4,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000755_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000774",
+  "qc_tiles": 3,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000774_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000797",
+  "qc_tiles": 7,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000797_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000847",
+  "qc_tiles": 6,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000847_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000875",
+  "qc_tiles": 3,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000875_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000892",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000892_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000899",
+  "qc_tiles": 3,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000899_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000906",
+  "qc_tiles": 2,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000906_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f000967",
+  "qc_tiles": 4,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f000967_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f000984",
+  "qc_tiles": 4,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f000984_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f001001",
+  "qc_tiles": 6,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f001001_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f001046",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f001046_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f001057",
+  "qc_tiles": 4,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f001057_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f001208",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f001208_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f001252",
+  "qc_tiles": 6,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f001252_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f001359",
+  "qc_tiles": 7,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f001359_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f001470",
+  "qc_tiles": 1,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f001470_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f001510",
+  "qc_tiles": 3,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f001510_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f001593",
+  "qc_tiles": 4,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f001593_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f001600",
+  "qc_tiles": 5,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f001600_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f001661",
+  "qc_tiles": 7,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f001661_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_human_clip_f001760",
+  "qc_tiles": 72,
+  "low_tiles": 0,
+  "sheets": [
+   "female_human_clip_f001760_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "male_human_clip_f001762",
+  "qc_tiles": 8,
+  "low_tiles": 0,
+  "sheets": [
+   "male_human_clip_f001762_qc_01.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f000192",
+  "qc_tiles": 76,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_3_f000192_qc_01.jpg",
+   "female_new_Crab_Cam_2_3_f000192_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f003648",
+  "qc_tiles": 140,
+  "low_tiles": 68,
+  "sheets": [
+   "male_new_Crab_Cam_2_3_f003648_low_01.jpg",
+   "male_new_Crab_Cam_2_3_f003648_low_02.jpg",
+   "male_new_Crab_Cam_2_3_f003648_qc_01.jpg",
+   "male_new_Crab_Cam_2_3_f003648_qc_02.jpg",
+   "male_new_Crab_Cam_2_3_f003648_qc_03.jpg",
+   "male_new_Crab_Cam_2_3_f003648_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f007104",
+  "qc_tiles": 73,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_3_f007104_qc_01.jpg",
+   "female_new_Crab_Cam_2_3_f007104_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f010560",
+  "qc_tiles": 142,
+  "low_tiles": 72,
+  "sheets": [
+   "male_new_Crab_Cam_2_3_f010560_low_01.jpg",
+   "male_new_Crab_Cam_2_3_f010560_low_02.jpg",
+   "male_new_Crab_Cam_2_3_f010560_qc_01.jpg",
+   "male_new_Crab_Cam_2_3_f010560_qc_02.jpg",
+   "male_new_Crab_Cam_2_3_f010560_qc_03.jpg",
+   "male_new_Crab_Cam_2_3_f010560_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f014016",
+  "qc_tiles": 94,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_3_f014016_qc_01.jpg",
+   "female_new_Crab_Cam_2_3_f014016_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f017472",
+  "qc_tiles": 167,
+  "low_tiles": 72,
+  "sheets": [
+   "male_new_Crab_Cam_2_3_f017472_low_01.jpg",
+   "male_new_Crab_Cam_2_3_f017472_low_02.jpg",
+   "male_new_Crab_Cam_2_3_f017472_qc_01.jpg",
+   "male_new_Crab_Cam_2_3_f017472_qc_02.jpg",
+   "male_new_Crab_Cam_2_3_f017472_qc_03.jpg",
+   "male_new_Crab_Cam_2_3_f017472_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f020928",
+  "qc_tiles": 94,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_3_f020928_qc_01.jpg",
+   "female_new_Crab_Cam_2_3_f020928_qc_02.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f024384",
+  "qc_tiles": 159,
+  "low_tiles": 67,
+  "sheets": [
+   "male_new_Crab_Cam_2_3_f024384_low_01.jpg",
+   "male_new_Crab_Cam_2_3_f024384_low_02.jpg",
+   "male_new_Crab_Cam_2_3_f024384_qc_01.jpg",
+   "male_new_Crab_Cam_2_3_f024384_qc_02.jpg",
+   "male_new_Crab_Cam_2_3_f024384_qc_03.jpg",
+   "male_new_Crab_Cam_2_3_f024384_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f028224",
+  "qc_tiles": 141,
+  "low_tiles": 74,
+  "sheets": [
+   "male_new_Crab_Cam_2_3_f028224_low_01.jpg",
+   "male_new_Crab_Cam_2_3_f028224_low_02.jpg",
+   "male_new_Crab_Cam_2_3_f028224_qc_01.jpg",
+   "male_new_Crab_Cam_2_3_f028224_qc_02.jpg",
+   "male_new_Crab_Cam_2_3_f028224_qc_03.jpg",
+   "male_new_Crab_Cam_2_3_f028224_qc_04.jpg"
+  ]
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f028608",
+  "qc_tiles": 84,
+  "low_tiles": 0,
+  "sheets": [
+   "female_new_Crab_Cam_2_3_f028608_qc_01.jpg",
+   "female_new_Crab_Cam_2_3_f028608_qc_02.jpg"
+  ]
+ }
+]

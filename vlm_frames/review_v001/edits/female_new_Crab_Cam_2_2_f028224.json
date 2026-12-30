@@ -1,0 +1,4 @@
+{"seeds": {"S0": "keep", "S5": "keep", "S8": "keep", "S10": "keep", "S19": "keep", "S20": "keep", "S25": "keep", "S40": "keep", "S42": "keep", "S43": "keep", "S44": "keep", "S48": "keep", "S52": "keep", "S58": "keep",
+           "S3": "delete", "S4": "delete", "S7": "delete", "S9": "delete", "S11": "delete", "S22": "delete", "S30": "delete", "S33": "delete", "S34": "delete", "S36": "delete", "S41": "delete", "S54": "delete", "S57": "delete", "S59": "delete", "S60": "delete", "S61": "delete"},
+ "low": {"L122": "add", "L96": "add", "L67": "add", "L38": "add", "L124": "add", "L46": "add", "L83": "add", "L61": "add", "L82": "add", "L100": "add", "L136": "add", "L111": "add", "L57": "add", "L77": "add", "L81": "add"}, "added": [],
+ "notes": "Seed sheet reviewed. Deleted male-like S4, S22, S33, S34, S54, S57 and faint/unclear others."}

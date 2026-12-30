@@ -1,0 +1,4 @@
+{"seeds": {"S4": "keep", "S8": "keep", "S13": "keep", "S25": "keep", "S26": "keep", "S35": "keep", "S41": "keep", "S42": "keep", "S47": "keep", "S48": "keep", "S49": "keep", "S57": "keep", "S58": "keep", "S66": "keep", "S76": "keep", "S81": "keep", "S90": "keep", "S91": "keep", "S94": "keep", "S99": "keep", "S112": "keep", "S125": "keep", "S127": "keep", "S145": "keep",
+           "S0": "delete", "S3": "delete", "S20": "delete", "S38": "delete", "S55": "delete", "S65": "delete", "S79": "delete", "S85": "delete", "S117": "delete", "S126": "delete", "S136": "delete", "S140": "delete"},
+ "added": [],
+ "notes": "Seed sheet reviewed; overview tiles not viewed. Duplicates: kept S4 over S3, S66 over S65. Deleted S0, S20 (grass), S117 (stick), S38, S85, S126, S136, S140 (unclear), S55, S79 (female-like)."}

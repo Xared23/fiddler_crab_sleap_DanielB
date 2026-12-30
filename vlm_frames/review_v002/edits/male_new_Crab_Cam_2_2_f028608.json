@@ -1,0 +1,4 @@
+{"delete": ["V14", "V25", "V102", "V96", "V100", "V130", "V67", "V70", "V115"],
+ "low": {"L89": "add", "L54": "add", "L215": "add", "L193": "add", "L118": "add", "L69": "add", "L171": "add", "L76": "add", "L84": "add", "L55": "add", "L79": "add", "L39": "add", "L19": "add", "L72": "add", "L61": "add", "L195": "add", "L63": "add", "L223": "add", "L96": "add", "L24": "add", "L157": "add", "L129": "add", "L187": "add", "L191": "add", "L75": "add", "L130": "add"},
+ "marks": [[1745, 708], [1805, 1305]], "points": [],
+ "notes": "QC 4 sheets: deleted dark/shadow detections without a visible body (V14, V25, V96, V100, V102, V130, V67, V70, V115). Low sheets: 26 males added incl. extended-claw L193, L61, L63, L191. Overview tiles not scanned for this frame."}

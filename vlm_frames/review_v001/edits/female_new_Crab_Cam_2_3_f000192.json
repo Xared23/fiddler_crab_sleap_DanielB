@@ -1,0 +1,4 @@
+{"seeds": {"S2": "keep", "S3": "keep", "S7": "keep", "S9": "keep", "S10": "keep", "S11": "keep", "S17": "keep", "S18": "keep", "S23": "keep", "S26": "keep", "S27": "keep", "S28": "keep", "S29": "keep", "S31": "keep", "S33": "keep", "S35": "keep", "S38": "keep", "S41": "keep", "S48": "keep", "S49": "keep", "S50": "keep", "S54": "keep", "S63": "keep", "S66": "keep", "S68": "keep",
+           "S5": "delete", "S6": "delete", "S12": "delete", "S30": "delete", "S40": "delete", "S42": "delete", "S43": "delete", "S57": "delete", "S58": "delete", "S69": "delete", "S71": "delete", "S73": "delete"},
+ "low": {"L102": "add", "L136": "add", "L7": "add", "L151": "add", "L46": "add", "L53": "add", "L152": "add", "L16": "add", "L119": "add", "L157": "add", "L72": "add", "L17": "add_water", "L19": "add", "L57": "add"}, "added": [],
+ "notes": "Seed sheet reviewed. Deleted S58, S73 (male model 0.5/0.9), S43 (claw-like), S40 (ambiguous pale claws), faint/dark others."}

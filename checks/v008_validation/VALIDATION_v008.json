@@ -1,0 +1,2581 @@
+{
+ "settings": {
+  "radii_px": [
+   5,
+   10,
+   20,
+   50
+  ],
+  "primary_radius_px": 20,
+  "peak_threshold": 0.2,
+  "models": {
+   "v008": {
+    "male": [
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/male/centroid",
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/male/centered"
+    ],
+    "female": [
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/female/centroid",
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/female/centered"
+    ]
+   },
+   "previous": {
+    "male": [
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v007_19f/pauses/step_00021212/centroid_best",
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v007_19f/pauses/step_00021212/centered_best"
+    ],
+    "female": [
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/female_v002/selected/centroid",
+     "/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/female_v002/selected/centered"
+    ]
+   }
+  },
+  "ckpt": "best.ckpt (sleap-nn default)"
+ },
+ "results": {
+  "male/v008/v008_val/all4": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     20928
+    ],
+    [
+     "Crab_Cam_2_3",
+     10560
+    ],
+    [
+     "clip",
+     84
+    ],
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 572,
+   "truth_instances_without_body_point": 6,
+   "predictions": 592,
+   "by_radius": {
+    "5": {
+     "tp": 456,
+     "fp_vs_labels": 136,
+     "fn": 116,
+     "precision": 0.7702702702702703,
+     "recall": 0.7972027972027972,
+     "f1": 0.7835051546391752,
+     "body_err_median_px": 1.887387197003934,
+     "body_err_p90_px": 3.5134449165413786
+    },
+    "10": {
+     "tp": 474,
+     "fp_vs_labels": 118,
+     "fn": 98,
+     "precision": 0.8006756756756757,
+     "recall": 0.8286713286713286,
+     "f1": 0.8144329896907216,
+     "body_err_median_px": 1.9392561530656236,
+     "body_err_p90_px": 3.7928273363065226
+    },
+    "20": {
+     "tp": 488,
+     "fp_vs_labels": 104,
+     "fn": 84,
+     "precision": 0.8243243243243243,
+     "recall": 0.8531468531468531,
+     "f1": 0.8384879725085911,
+     "body_err_median_px": 1.989658996994942,
+     "body_err_p90_px": 4.2611110540144495
+    },
+    "50": {
+     "tp": 493,
+     "fp_vs_labels": 99,
+     "fn": 79,
+     "precision": 0.8327702702702703,
+     "recall": 0.8618881118881119,
+     "f1": 0.8470790378006873,
+     "body_err_median_px": 2.022168988016514,
+     "body_err_p90_px": 4.471713661738785
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 488,
+     "predicted_missing": 0,
+     "median_px": 1.989658996994942,
+     "p90_px": 4.2611110540144495,
+     "pck5": 0.9344262295081968,
+     "pck10": 0.9713114754098361,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 487,
+     "predicted_missing": 2,
+     "median_px": 2.6843985137975412,
+     "p90_px": 5.548688290098698,
+     "pck5": 0.8624229979466119,
+     "pck10": 0.9650924024640657,
+     "pck20": 0.9794661190965093
+    },
+    "Elbow": {
+     "labelled_in_matched": 485,
+     "predicted_missing": 4,
+     "median_px": 2.389528160045823,
+     "p90_px": 5.450548460213733,
+     "pck5": 0.8804123711340206,
+     "pck10": 0.9587628865979382,
+     "pck20": 0.9670103092783505
+    },
+    "Claw": {
+     "labelled_in_matched": 488,
+     "predicted_missing": 21,
+     "median_px": 2.710318560942778,
+     "p90_px": 5.836876913969427,
+     "pck5": 0.819672131147541,
+     "pck10": 0.9241803278688525,
+     "pck20": 0.9405737704918032
+    },
+    "Arm": {
+     "labelled_in_matched": 331,
+     "predicted_missing": 22,
+     "median_px": 3.133321915683505,
+     "p90_px": 7.8435854461956795,
+     "pck5": 0.6918429003021148,
+     "pck10": 0.879154078549849,
+     "pck20": 0.9063444108761329
+    }
+   }
+  },
+  "male/v008/v008_val/clip2": {
+   "frames": [
+    [
+     "clip",
+     84
+    ],
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 287,
+   "truth_instances_without_body_point": 4,
+   "predictions": 292,
+   "by_radius": {
+    "5": {
+     "tp": 238,
+     "fp_vs_labels": 54,
+     "fn": 49,
+     "precision": 0.815068493150685,
+     "recall": 0.8292682926829268,
+     "f1": 0.8221070811744386,
+     "body_err_median_px": 2.1226458114891247,
+     "body_err_p90_px": 3.649913024757544
+    },
+    "10": {
+     "tp": 248,
+     "fp_vs_labels": 44,
+     "fn": 39,
+     "precision": 0.8493150684931506,
+     "recall": 0.8641114982578397,
+     "f1": 0.8566493955094991,
+     "body_err_median_px": 2.1853000382932715,
+     "body_err_p90_px": 3.996049903182592
+    },
+    "20": {
+     "tp": 255,
+     "fp_vs_labels": 37,
+     "fn": 32,
+     "precision": 0.8732876712328768,
+     "recall": 0.8885017421602788,
+     "f1": 0.8808290155440415,
+     "body_err_median_px": 2.2451823137503624,
+     "body_err_p90_px": 4.410266650639098
+    },
+    "50": {
+     "tp": 256,
+     "fp_vs_labels": 36,
+     "fn": 31,
+     "precision": 0.8767123287671232,
+     "recall": 0.89198606271777,
+     "f1": 0.8842832469775475,
+     "body_err_median_px": 2.2620406338744896,
+     "body_err_p90_px": 4.445900238777572
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 255,
+     "predicted_missing": 0,
+     "median_px": 2.2451823137503624,
+     "p90_px": 4.410266650639098,
+     "pck5": 0.9333333333333333,
+     "pck10": 0.9725490196078431,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 254,
+     "predicted_missing": 1,
+     "median_px": 3.0462650396693,
+     "p90_px": 5.950320711780543,
+     "pck5": 0.8110236220472441,
+     "pck10": 0.9606299212598425,
+     "pck20": 0.9803149606299213
+    },
+    "Elbow": {
+     "labelled_in_matched": 252,
+     "predicted_missing": 2,
+     "median_px": 2.577276217115897,
+     "p90_px": 6.539866454825774,
+     "pck5": 0.8373015873015873,
+     "pck10": 0.9603174603174603,
+     "pck20": 0.9642857142857143
+    },
+    "Claw": {
+     "labelled_in_matched": 255,
+     "predicted_missing": 9,
+     "median_px": 3.0199842756450197,
+     "p90_px": 6.271061049546002,
+     "pck5": 0.803921568627451,
+     "pck10": 0.9333333333333333,
+     "pck20": 0.9490196078431372
+    },
+    "Arm": {
+     "labelled_in_matched": 122,
+     "predicted_missing": 9,
+     "median_px": 3.6095431918803476,
+     "p90_px": 8.443424998576067,
+     "pck5": 0.6147540983606558,
+     "pck10": 0.8688524590163934,
+     "pck20": 0.9016393442622951
+    }
+   }
+  },
+  "male/v008/v008_val/vlm2": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     20928
+    ],
+    [
+     "Crab_Cam_2_3",
+     10560
+    ]
+   ],
+   "truth_instances_scored": 285,
+   "truth_instances_without_body_point": 2,
+   "predictions": 300,
+   "by_radius": {
+    "5": {
+     "tp": 218,
+     "fp_vs_labels": 82,
+     "fn": 67,
+     "precision": 0.7266666666666667,
+     "recall": 0.7649122807017544,
+     "f1": 0.7452991452991453,
+     "body_err_median_px": 1.8224097530524015,
+     "body_err_p90_px": 3.2176496041482263
+    },
+    "10": {
+     "tp": 226,
+     "fp_vs_labels": 74,
+     "fn": 59,
+     "precision": 0.7533333333333333,
+     "recall": 0.7929824561403509,
+     "f1": 0.7726495726495727,
+     "body_err_median_px": 1.8419492972360192,
+     "body_err_p90_px": 3.7151372446144215
+    },
+    "20": {
+     "tp": 233,
+     "fp_vs_labels": 67,
+     "fn": 52,
+     "precision": 0.7766666666666666,
+     "recall": 0.8175438596491228,
+     "f1": 0.7965811965811965,
+     "body_err_median_px": 1.870908807681373,
+     "body_err_p90_px": 4.094844885135016
+    },
+    "50": {
+     "tp": 237,
+     "fp_vs_labels": 63,
+     "fn": 48,
+     "precision": 0.79,
+     "recall": 0.8315789473684211,
+     "f1": 0.8102564102564103,
+     "body_err_median_px": 1.8760729948137824,
+     "body_err_p90_px": 4.519050212451623
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 233,
+     "predicted_missing": 0,
+     "median_px": 1.870908807681373,
+     "p90_px": 4.094844885135016,
+     "pck5": 0.9356223175965666,
+     "pck10": 0.9699570815450643,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 233,
+     "predicted_missing": 1,
+     "median_px": 2.3495000494381686,
+     "p90_px": 4.656203179620429,
+     "pck5": 0.9184549356223176,
+     "pck10": 0.9699570815450643,
+     "pck20": 0.9785407725321889
+    },
+    "Elbow": {
+     "labelled_in_matched": 233,
+     "predicted_missing": 2,
+     "median_px": 2.2153540636026006,
+     "p90_px": 4.470457124420641,
+     "pck5": 0.927038626609442,
+     "pck10": 0.9570815450643777,
+     "pck20": 0.9699570815450643
+    },
+    "Claw": {
+     "labelled_in_matched": 233,
+     "predicted_missing": 12,
+     "median_px": 2.421365170499289,
+     "p90_px": 5.327521824185634,
+     "pck5": 0.8369098712446352,
+     "pck10": 0.9141630901287554,
+     "pck20": 0.9313304721030042
+    },
+    "Arm": {
+     "labelled_in_matched": 209,
+     "predicted_missing": 13,
+     "median_px": 2.9185085349585504,
+     "p90_px": 7.149554154040362,
+     "pck5": 0.7368421052631579,
+     "pck10": 0.8851674641148325,
+     "pck20": 0.9090909090909091
+    }
+   }
+  },
+  "male/v008/human_original/clip2": {
+   "frames": [
+    [
+     "clip",
+     84
+    ],
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 278,
+   "truth_instances_without_body_point": 4,
+   "predictions": 292,
+   "by_radius": {
+    "5": {
+     "tp": 234,
+     "fp_vs_labels": 58,
+     "fn": 44,
+     "precision": 0.8013698630136986,
+     "recall": 0.841726618705036,
+     "f1": 0.8210526315789474,
+     "body_err_median_px": 2.128879005987863,
+     "body_err_p90_px": 3.650850900391191
+    },
+    "10": {
+     "tp": 244,
+     "fp_vs_labels": 48,
+     "fn": 34,
+     "precision": 0.8356164383561644,
+     "recall": 0.8776978417266187,
+     "f1": 0.856140350877193,
+     "body_err_median_px": 2.2419362941120617,
+     "body_err_p90_px": 4.002660791559037
+    },
+    "20": {
+     "tp": 251,
+     "fp_vs_labels": 41,
+     "fn": 27,
+     "precision": 0.8595890410958904,
+     "recall": 0.9028776978417267,
+     "f1": 0.8807017543859649,
+     "body_err_median_px": 2.2805574301688933,
+     "body_err_p90_px": 4.432096137277296
+    },
+    "50": {
+     "tp": 251,
+     "fp_vs_labels": 41,
+     "fn": 27,
+     "precision": 0.8595890410958904,
+     "recall": 0.9028776978417267,
+     "f1": 0.8807017543859649,
+     "body_err_median_px": 2.2805574301688933,
+     "body_err_p90_px": 4.432096137277296
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 251,
+     "predicted_missing": 0,
+     "median_px": 2.2805574301688933,
+     "p90_px": 4.432096137277296,
+     "pck5": 0.9322709163346613,
+     "pck10": 0.9721115537848606,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 250,
+     "predicted_missing": 1,
+     "median_px": 3.0591308617089163,
+     "p90_px": 5.921727471423688,
+     "pck5": 0.812,
+     "pck10": 0.96,
+     "pck20": 0.98
+    },
+    "Elbow": {
+     "labelled_in_matched": 248,
+     "predicted_missing": 1,
+     "median_px": 2.5821323976961783,
+     "p90_px": 6.403477204914076,
+     "pck5": 0.842741935483871,
+     "pck10": 0.9637096774193549,
+     "pck20": 0.967741935483871
+    },
+    "Claw": {
+     "labelled_in_matched": 251,
+     "predicted_missing": 9,
+     "median_px": 3.0199842756450197,
+     "p90_px": 6.073834974086156,
+     "pck5": 0.8047808764940239,
+     "pck10": 0.9322709163346613,
+     "pck20": 0.9482071713147411
+    },
+    "Arm": {
+     "labelled_in_matched": 118,
+     "predicted_missing": 9,
+     "median_px": 3.769705609962332,
+     "p90_px": 8.621617510913854,
+     "pck5": 0.6101694915254238,
+     "pck10": 0.864406779661017,
+     "pck20": 0.8983050847457628
+    }
+   }
+  },
+  "male/v008/v008_val/Crab_Cam_2_2_20928": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     20928
+    ]
+   ],
+   "truth_instances_scored": 133,
+   "truth_instances_without_body_point": 0,
+   "predictions": 141,
+   "by_radius": {
+    "5": {
+     "tp": 110,
+     "fp_vs_labels": 31,
+     "fn": 23,
+     "precision": 0.7801418439716312,
+     "recall": 0.8270676691729323,
+     "f1": 0.8029197080291971,
+     "body_err_median_px": 1.8510137995502935,
+     "body_err_p90_px": 3.055815051958346
+    },
+    "10": {
+     "tp": 112,
+     "fp_vs_labels": 29,
+     "fn": 21,
+     "precision": 0.7943262411347518,
+     "recall": 0.8421052631578947,
+     "f1": 0.8175182481751825,
+     "body_err_median_px": 1.8621010809936358,
+     "body_err_p90_px": 3.196467083187857
+    },
+    "20": {
+     "tp": 115,
+     "fp_vs_labels": 26,
+     "fn": 18,
+     "precision": 0.8156028368794326,
+     "recall": 0.8646616541353384,
+     "f1": 0.8394160583941606,
+     "body_err_median_px": 1.8867061764631825,
+     "body_err_p90_px": 3.4405825619943586
+    },
+    "50": {
+     "tp": 116,
+     "fp_vs_labels": 25,
+     "fn": 17,
+     "precision": 0.8226950354609929,
+     "recall": 0.8721804511278195,
+     "f1": 0.8467153284671532,
+     "body_err_median_px": 1.893702742296012,
+     "body_err_p90_px": 3.6254558719496273
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 115,
+     "predicted_missing": 0,
+     "median_px": 1.8867061764631825,
+     "p90_px": 3.4405825619943586,
+     "pck5": 0.9565217391304348,
+     "pck10": 0.9739130434782609,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 115,
+     "predicted_missing": 1,
+     "median_px": 2.142988176626305,
+     "p90_px": 4.165842785611636,
+     "pck5": 0.9304347826086956,
+     "pck10": 0.9652173913043478,
+     "pck20": 0.9739130434782609
+    },
+    "Elbow": {
+     "labelled_in_matched": 115,
+     "predicted_missing": 1,
+     "median_px": 2.451707828990198,
+     "p90_px": 4.449782366295974,
+     "pck5": 0.9304347826086956,
+     "pck10": 0.9652173913043478,
+     "pck20": 0.9739130434782609
+    },
+    "Claw": {
+     "labelled_in_matched": 115,
+     "predicted_missing": 4,
+     "median_px": 2.2490847045464353,
+     "p90_px": 5.5368972280185105,
+     "pck5": 0.8434782608695652,
+     "pck10": 0.9304347826086956,
+     "pck20": 0.9478260869565217
+    },
+    "Arm": {
+     "labelled_in_matched": 104,
+     "predicted_missing": 5,
+     "median_px": 2.9926088698779285,
+     "p90_px": 7.9218152771527,
+     "pck5": 0.7115384615384616,
+     "pck10": 0.8942307692307693,
+     "pck20": 0.9230769230769231
+    }
+   }
+  },
+  "male/v008/v008_val/Crab_Cam_2_3_10560": {
+   "frames": [
+    [
+     "Crab_Cam_2_3",
+     10560
+    ]
+   ],
+   "truth_instances_scored": 152,
+   "truth_instances_without_body_point": 2,
+   "predictions": 159,
+   "by_radius": {
+    "5": {
+     "tp": 108,
+     "fp_vs_labels": 51,
+     "fn": 44,
+     "precision": 0.6792452830188679,
+     "recall": 0.7105263157894737,
+     "f1": 0.6945337620578779,
+     "body_err_median_px": 1.7152511251536178,
+     "body_err_p90_px": 3.340218624794635
+    },
+    "10": {
+     "tp": 114,
+     "fp_vs_labels": 45,
+     "fn": 38,
+     "precision": 0.7169811320754716,
+     "recall": 0.75,
+     "f1": 0.7331189710610932,
+     "body_err_median_px": 1.761113719860076,
+     "body_err_p90_px": 4.082529062712175
+    },
+    "20": {
+     "tp": 118,
+     "fp_vs_labels": 41,
+     "fn": 34,
+     "precision": 0.7421383647798742,
+     "recall": 0.7763157894736842,
+     "f1": 0.7588424437299035,
+     "body_err_median_px": 1.8491991471040774,
+     "body_err_p90_px": 4.666437667273139
+    },
+    "50": {
+     "tp": 121,
+     "fp_vs_labels": 38,
+     "fn": 31,
+     "precision": 0.7610062893081762,
+     "recall": 0.7960526315789473,
+     "f1": 0.7781350482315113,
+     "body_err_median_px": 1.8731564836780517,
+     "body_err_p90_px": 5.085527611548102
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 118,
+     "predicted_missing": 0,
+     "median_px": 1.8491991471040774,
+     "p90_px": 4.666437667273139,
+     "pck5": 0.9152542372881356,
+     "pck10": 0.9661016949152542,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 118,
+     "predicted_missing": 0,
+     "median_px": 2.6103626691917556,
+     "p90_px": 4.880975767453799,
+     "pck5": 0.9067796610169492,
+     "pck10": 0.9745762711864406,
+     "pck20": 0.9830508474576272
+    },
+    "Elbow": {
+     "labelled_in_matched": 118,
+     "predicted_missing": 1,
+     "median_px": 1.9033414194611158,
+     "p90_px": 4.401223545420567,
+     "pck5": 0.923728813559322,
+     "pck10": 0.9491525423728814,
+     "pck20": 0.9661016949152542
+    },
+    "Claw": {
+     "labelled_in_matched": 118,
+     "predicted_missing": 8,
+     "median_px": 2.65214042871852,
+     "p90_px": 5.132494821864112,
+     "pck5": 0.8305084745762712,
+     "pck10": 0.8983050847457628,
+     "pck20": 0.9152542372881356
+    },
+    "Arm": {
+     "labelled_in_matched": 105,
+     "predicted_missing": 8,
+     "median_px": 2.846034222508336,
+     "p90_px": 5.9594636994440675,
+     "pck5": 0.7619047619047619,
+     "pck10": 0.8761904761904762,
+     "pck20": 0.8952380952380953
+    }
+   }
+  },
+  "male/v008/v008_val/clip_84": {
+   "frames": [
+    [
+     "clip",
+     84
+    ]
+   ],
+   "truth_instances_scored": 157,
+   "truth_instances_without_body_point": 1,
+   "predictions": 166,
+   "by_radius": {
+    "5": {
+     "tp": 129,
+     "fp_vs_labels": 37,
+     "fn": 28,
+     "precision": 0.7771084337349398,
+     "recall": 0.821656050955414,
+     "f1": 0.7987616099071208,
+     "body_err_median_px": 2.122320484648908,
+     "body_err_p90_px": 3.5924634297123372
+    },
+    "10": {
+     "tp": 136,
+     "fp_vs_labels": 30,
+     "fn": 21,
+     "precision": 0.8192771084337349,
+     "recall": 0.8662420382165605,
+     "f1": 0.8421052631578947,
+     "body_err_median_px": 2.218059938302474,
+     "body_err_p90_px": 4.010296221660877
+    },
+    "20": {
+     "tp": 140,
+     "fp_vs_labels": 26,
+     "fn": 17,
+     "precision": 0.8433734939759037,
+     "recall": 0.89171974522293,
+     "f1": 0.8668730650154799,
+     "body_err_median_px": 2.2614323526951137,
+     "body_err_p90_px": 4.53595104631554
+    },
+    "50": {
+     "tp": 140,
+     "fp_vs_labels": 26,
+     "fn": 17,
+     "precision": 0.8433734939759037,
+     "recall": 0.89171974522293,
+     "f1": 0.8668730650154799,
+     "body_err_median_px": 2.2614323526951137,
+     "body_err_p90_px": 4.53595104631554
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 140,
+     "predicted_missing": 0,
+     "median_px": 2.2614323526951137,
+     "p90_px": 4.53595104631554,
+     "pck5": 0.9214285714285714,
+     "pck10": 0.9714285714285714,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 140,
+     "predicted_missing": 0,
+     "median_px": 3.1947410634796434,
+     "p90_px": 7.098969752652782,
+     "pck5": 0.7642857142857142,
+     "pck10": 0.9428571428571428,
+     "pck20": 0.9714285714285714
+    },
+    "Elbow": {
+     "labelled_in_matched": 140,
+     "predicted_missing": 1,
+     "median_px": 2.530177198096462,
+     "p90_px": 6.893440161452551,
+     "pck5": 0.8357142857142857,
+     "pck10": 0.95,
+     "pck20": 0.95
+    },
+    "Claw": {
+     "labelled_in_matched": 140,
+     "predicted_missing": 5,
+     "median_px": 3.1693009310629594,
+     "p90_px": 6.722522669745888,
+     "pck5": 0.7928571428571428,
+     "pck10": 0.9214285714285714,
+     "pck20": 0.9357142857142857
+    },
+    "Arm": {
+     "labelled_in_matched": 55,
+     "predicted_missing": 3,
+     "median_px": 4.36082435393044,
+     "p90_px": 9.091641581211734,
+     "pck5": 0.5636363636363636,
+     "pck10": 0.8727272727272727,
+     "pck20": 0.9090909090909091
+    }
+   }
+  },
+  "male/v008/v008_val/clip_1359": {
+   "frames": [
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 130,
+   "truth_instances_without_body_point": 3,
+   "predictions": 126,
+   "by_radius": {
+    "5": {
+     "tp": 109,
+     "fp_vs_labels": 17,
+     "fn": 21,
+     "precision": 0.8650793650793651,
+     "recall": 0.8384615384615385,
+     "f1": 0.8515625,
+     "body_err_median_px": 2.125795665432522,
+     "body_err_p90_px": 3.65289069181368
+    },
+    "10": {
+     "tp": 112,
+     "fp_vs_labels": 14,
+     "fn": 18,
+     "precision": 0.8888888888888888,
+     "recall": 0.8615384615384616,
+     "f1": 0.875,
+     "body_err_median_px": 2.1563175234785996,
+     "body_err_p90_px": 3.84058787440948
+    },
+    "20": {
+     "tp": 115,
+     "fp_vs_labels": 11,
+     "fn": 15,
+     "precision": 0.9126984126984127,
+     "recall": 0.8846153846153846,
+     "f1": 0.8984375,
+     "body_err_median_px": 2.2451823137503624,
+     "body_err_p90_px": 4.150781489716461
+    },
+    "50": {
+     "tp": 116,
+     "fp_vs_labels": 10,
+     "fn": 14,
+     "precision": 0.9206349206349206,
+     "recall": 0.8923076923076924,
+     "f1": 0.90625,
+     "body_err_median_px": 2.2620406338744896,
+     "body_err_p90_px": 4.240861552239041
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 115,
+     "predicted_missing": 0,
+     "median_px": 2.2451823137503624,
+     "p90_px": 4.150781489716461,
+     "pck5": 0.9478260869565217,
+     "pck10": 0.9739130434782609,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 114,
+     "predicted_missing": 1,
+     "median_px": 2.947757353275416,
+     "p90_px": 5.048322774604164,
+     "pck5": 0.868421052631579,
+     "pck10": 0.9824561403508771,
+     "pck20": 0.9912280701754386
+    },
+    "Elbow": {
+     "labelled_in_matched": 112,
+     "predicted_missing": 1,
+     "median_px": 2.596459964893789,
+     "p90_px": 5.80371703430118,
+     "pck5": 0.8392857142857143,
+     "pck10": 0.9732142857142857,
+     "pck20": 0.9821428571428571
+    },
+    "Claw": {
+     "labelled_in_matched": 115,
+     "predicted_missing": 4,
+     "median_px": 2.8630415118572827,
+     "p90_px": 5.731230517345579,
+     "pck5": 0.8173913043478261,
+     "pck10": 0.9478260869565217,
+     "pck20": 0.9652173913043478
+    },
+    "Arm": {
+     "labelled_in_matched": 67,
+     "predicted_missing": 6,
+     "median_px": 3.4315967130977985,
+     "p90_px": 7.7869337874415105,
+     "pck5": 0.6567164179104478,
+     "pck10": 0.8656716417910447,
+     "pck20": 0.8955223880597015
+    }
+   }
+  },
+  "male/previous/v008_val/all4": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     20928
+    ],
+    [
+     "Crab_Cam_2_3",
+     10560
+    ],
+    [
+     "clip",
+     84
+    ],
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 572,
+   "truth_instances_without_body_point": 6,
+   "predictions": 543,
+   "by_radius": {
+    "5": {
+     "tp": 489,
+     "fp_vs_labels": 54,
+     "fn": 83,
+     "precision": 0.9005524861878453,
+     "recall": 0.8548951048951049,
+     "f1": 0.8771300448430494,
+     "body_err_median_px": 0.22664036475146904,
+     "body_err_p90_px": 2.7149161836801152
+    },
+    "10": {
+     "tp": 497,
+     "fp_vs_labels": 46,
+     "fn": 75,
+     "precision": 0.9152854511970534,
+     "recall": 0.8688811188811189,
+     "f1": 0.8914798206278027,
+     "body_err_median_px": 0.3185492708025981,
+     "body_err_p90_px": 2.886440583963969
+    },
+    "20": {
+     "tp": 500,
+     "fp_vs_labels": 43,
+     "fn": 72,
+     "precision": 0.9208103130755064,
+     "recall": 0.8741258741258742,
+     "f1": 0.8968609865470852,
+     "body_err_median_px": 0.3513969497687608,
+     "body_err_p90_px": 2.986283264920265
+    },
+    "50": {
+     "tp": 500,
+     "fp_vs_labels": 43,
+     "fn": 72,
+     "precision": 0.9208103130755064,
+     "recall": 0.8741258741258742,
+     "f1": 0.8968609865470852,
+     "body_err_median_px": 0.3513969497687608,
+     "body_err_p90_px": 2.986283264920265
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 500,
+     "predicted_missing": 0,
+     "median_px": 0.3513969497687608,
+     "p90_px": 2.986283264920265,
+     "pck5": 0.978,
+     "pck10": 0.994,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 499,
+     "predicted_missing": 1,
+     "median_px": 0.4898850064114566,
+     "p90_px": 3.7941105901402556,
+     "pck5": 0.9519038076152304,
+     "pck10": 0.9899799599198397,
+     "pck20": 0.9919839679358717
+    },
+    "Elbow": {
+     "labelled_in_matched": 497,
+     "predicted_missing": 0,
+     "median_px": 0.3261904685222257,
+     "p90_px": 3.2230720189169513,
+     "pck5": 0.96579476861167,
+     "pck10": 0.9919517102615694,
+     "pck20": 0.9919517102615694
+    },
+    "Claw": {
+     "labelled_in_matched": 500,
+     "predicted_missing": 2,
+     "median_px": 0.4619180684883615,
+     "p90_px": 3.7455626695297286,
+     "pck5": 0.95,
+     "pck10": 0.982,
+     "pck20": 0.99
+    },
+    "Arm": {
+     "labelled_in_matched": 338,
+     "predicted_missing": 7,
+     "median_px": 0.0001220703125,
+     "p90_px": 4.43152332788307,
+     "pck5": 0.9053254437869822,
+     "pck10": 0.9556213017751479,
+     "pck20": 0.9644970414201184
+    }
+   }
+  },
+  "male/previous/v008_val/clip2": {
+   "frames": [
+    [
+     "clip",
+     84
+    ],
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 287,
+   "truth_instances_without_body_point": 4,
+   "predictions": 281,
+   "by_radius": {
+    "5": {
+     "tp": 255,
+     "fp_vs_labels": 26,
+     "fn": 32,
+     "precision": 0.9074733096085409,
+     "recall": 0.8885017421602788,
+     "f1": 0.897887323943662,
+     "body_err_median_px": 1.6218611870664816,
+     "body_err_p90_px": 3.4365256007151466
+    },
+    "10": {
+     "tp": 263,
+     "fp_vs_labels": 18,
+     "fn": 24,
+     "precision": 0.9359430604982206,
+     "recall": 0.9163763066202091,
+     "f1": 0.926056338028169,
+     "body_err_median_px": 1.6732645641729795,
+     "body_err_p90_px": 3.67852877136716
+    },
+    "20": {
+     "tp": 265,
+     "fp_vs_labels": 16,
+     "fn": 22,
+     "precision": 0.9430604982206405,
+     "recall": 0.9233449477351916,
+     "f1": 0.9330985915492958,
+     "body_err_median_px": 1.6747459721722948,
+     "body_err_p90_px": 3.7745838100249913
+    },
+    "50": {
+     "tp": 265,
+     "fp_vs_labels": 16,
+     "fn": 22,
+     "precision": 0.9430604982206405,
+     "recall": 0.9233449477351916,
+     "f1": 0.9330985915492958,
+     "body_err_median_px": 1.6747459721722948,
+     "body_err_p90_px": 3.7745838100249913
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 265,
+     "predicted_missing": 0,
+     "median_px": 1.6747459721722948,
+     "p90_px": 3.7745838100249913,
+     "pck5": 0.9622641509433962,
+     "pck10": 0.9924528301886792,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 264,
+     "predicted_missing": 1,
+     "median_px": 2.0598456334696302,
+     "p90_px": 4.77395787476667,
+     "pck5": 0.9128787878787878,
+     "pck10": 0.9848484848484849,
+     "pck20": 0.9886363636363636
+    },
+    "Elbow": {
+     "labelled_in_matched": 262,
+     "predicted_missing": 0,
+     "median_px": 1.932845866457468,
+     "p90_px": 4.007486645935971,
+     "pck5": 0.9389312977099237,
+     "pck10": 0.9885496183206107,
+     "pck20": 0.9885496183206107
+    },
+    "Claw": {
+     "labelled_in_matched": 265,
+     "predicted_missing": 2,
+     "median_px": 2.258686777567098,
+     "p90_px": 4.76039499182921,
+     "pck5": 0.909433962264151,
+     "pck10": 0.969811320754717,
+     "pck20": 0.9849056603773585
+    },
+    "Arm": {
+     "labelled_in_matched": 130,
+     "predicted_missing": 7,
+     "median_px": 3.1682878777372885,
+     "p90_px": 6.585340258182605,
+     "pck5": 0.7615384615384615,
+     "pck10": 0.8923076923076924,
+     "pck20": 0.9153846153846154
+    }
+   }
+  },
+  "male/previous/v008_val/vlm2": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     20928
+    ],
+    [
+     "Crab_Cam_2_3",
+     10560
+    ]
+   ],
+   "truth_instances_scored": 285,
+   "truth_instances_without_body_point": 2,
+   "predictions": 262,
+   "by_radius": {
+    "5": {
+     "tp": 234,
+     "fp_vs_labels": 28,
+     "fn": 51,
+     "precision": 0.8931297709923665,
+     "recall": 0.8210526315789474,
+     "f1": 0.8555758683729433,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.00013328329028884918
+    },
+    "10": {
+     "tp": 234,
+     "fp_vs_labels": 28,
+     "fn": 51,
+     "precision": 0.8931297709923665,
+     "recall": 0.8210526315789474,
+     "f1": 0.8555758683729433,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.00013328329028884918
+    },
+    "20": {
+     "tp": 235,
+     "fp_vs_labels": 27,
+     "fn": 50,
+     "precision": 0.8969465648854962,
+     "recall": 0.8245614035087719,
+     "f1": 0.8592321755027422,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.00013647875839232116
+    },
+    "50": {
+     "tp": 235,
+     "fp_vs_labels": 27,
+     "fn": 50,
+     "precision": 0.8969465648854962,
+     "recall": 0.8245614035087719,
+     "f1": 0.8592321755027422,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.00013647875839232116
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 235,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.00013647875839232116,
+     "pck5": 0.9957446808510638,
+     "pck10": 0.9957446808510638,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 235,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.000244140625,
+     "pck5": 0.9957446808510638,
+     "pck10": 0.9957446808510638,
+     "pck20": 0.9957446808510638
+    },
+    "Elbow": {
+     "labelled_in_matched": 235,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.00018310546875,
+     "pck5": 0.9957446808510638,
+     "pck10": 0.9957446808510638,
+     "pck20": 0.9957446808510638
+    },
+    "Claw": {
+     "labelled_in_matched": 235,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.0001220703125,
+     "pck5": 0.9957446808510638,
+     "pck10": 0.9957446808510638,
+     "pck20": 0.9957446808510638
+    },
+    "Arm": {
+     "labelled_in_matched": 208,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.000244140625,
+     "pck5": 0.9951923076923077,
+     "pck10": 0.9951923076923077,
+     "pck20": 0.9951923076923077
+    }
+   }
+  },
+  "male/previous/human_original/clip2": {
+   "frames": [
+    [
+     "clip",
+     84
+    ],
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 278,
+   "truth_instances_without_body_point": 4,
+   "predictions": 281,
+   "by_radius": {
+    "5": {
+     "tp": 247,
+     "fp_vs_labels": 34,
+     "fn": 31,
+     "precision": 0.8790035587188612,
+     "recall": 0.8884892086330936,
+     "f1": 0.8837209302325582,
+     "body_err_median_px": 1.6732645641729795,
+     "body_err_p90_px": 3.4805026292408283
+    },
+    "10": {
+     "tp": 255,
+     "fp_vs_labels": 26,
+     "fn": 23,
+     "precision": 0.9074733096085409,
+     "recall": 0.9172661870503597,
+     "f1": 0.9123434704830053,
+     "body_err_median_px": 1.7100304252870393,
+     "body_err_p90_px": 3.7048530811820823
+    },
+    "20": {
+     "tp": 257,
+     "fp_vs_labels": 24,
+     "fn": 21,
+     "precision": 0.9145907473309609,
+     "recall": 0.9244604316546763,
+     "f1": 0.9194991055456172,
+     "body_err_median_px": 1.717599520042773,
+     "body_err_p90_px": 3.8254231499222042
+    },
+    "50": {
+     "tp": 257,
+     "fp_vs_labels": 24,
+     "fn": 21,
+     "precision": 0.9145907473309609,
+     "recall": 0.9244604316546763,
+     "f1": 0.9194991055456172,
+     "body_err_median_px": 1.717599520042773,
+     "body_err_p90_px": 3.8254231499222042
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 257,
+     "predicted_missing": 0,
+     "median_px": 1.717599520042773,
+     "p90_px": 3.8254231499222042,
+     "pck5": 0.9610894941634242,
+     "pck10": 0.9922178988326849,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 256,
+     "predicted_missing": 1,
+     "median_px": 2.136553762313556,
+     "p90_px": 4.819945297169395,
+     "pck5": 0.91015625,
+     "pck10": 0.984375,
+     "pck20": 0.98828125
+    },
+    "Elbow": {
+     "labelled_in_matched": 254,
+     "predicted_missing": 0,
+     "median_px": 1.9757532614167783,
+     "p90_px": 4.051989784029595,
+     "pck5": 0.937007874015748,
+     "pck10": 0.9881889763779528,
+     "pck20": 0.9881889763779528
+    },
+    "Claw": {
+     "labelled_in_matched": 257,
+     "predicted_missing": 2,
+     "median_px": 2.3505118276982406,
+     "p90_px": 4.765931182770162,
+     "pck5": 0.9066147859922179,
+     "pck10": 0.9688715953307393,
+     "pck20": 0.9844357976653697
+    },
+    "Arm": {
+     "labelled_in_matched": 123,
+     "predicted_missing": 7,
+     "median_px": 3.2511789002750975,
+     "p90_px": 6.692814616721659,
+     "pck5": 0.7479674796747967,
+     "pck10": 0.8861788617886179,
+     "pck20": 0.9105691056910569
+    }
+   }
+  },
+  "male/previous/v008_val/Crab_Cam_2_2_20928": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     20928
+    ]
+   ],
+   "truth_instances_scored": 133,
+   "truth_instances_without_body_point": 0,
+   "predictions": 123,
+   "by_radius": {
+    "5": {
+     "tp": 112,
+     "fp_vs_labels": 11,
+     "fn": 21,
+     "precision": 0.9105691056910569,
+     "recall": 0.8421052631578947,
+     "f1": 0.875,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.000244140625
+    },
+    "10": {
+     "tp": 112,
+     "fp_vs_labels": 11,
+     "fn": 21,
+     "precision": 0.9105691056910569,
+     "recall": 0.8421052631578947,
+     "f1": 0.875,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.000244140625
+    },
+    "20": {
+     "tp": 113,
+     "fp_vs_labels": 10,
+     "fn": 20,
+     "precision": 0.9186991869918699,
+     "recall": 0.849624060150376,
+     "f1": 0.8828125,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.000244140625
+    },
+    "50": {
+     "tp": 113,
+     "fp_vs_labels": 10,
+     "fn": 20,
+     "precision": 0.9186991869918699,
+     "recall": 0.849624060150376,
+     "f1": 0.8828125,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.000244140625
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 113,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.000244140625,
+     "pck5": 0.9911504424778761,
+     "pck10": 0.9911504424778761,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 113,
+     "predicted_missing": 0,
+     "median_px": 0.0001220703125,
+     "p90_px": 0.0002729575167846423,
+     "pck5": 0.9911504424778761,
+     "pck10": 0.9911504424778761,
+     "pck20": 0.9911504424778761
+    },
+    "Elbow": {
+     "labelled_in_matched": 113,
+     "predicted_missing": 0,
+     "median_px": 1.52587890625e-05,
+     "p90_px": 0.000244140625,
+     "pck5": 0.9911504424778761,
+     "pck10": 0.9911504424778761,
+     "pck20": 0.9911504424778761
+    },
+    "Claw": {
+     "labelled_in_matched": 113,
+     "predicted_missing": 0,
+     "median_px": 3.0517578125e-05,
+     "p90_px": 0.000244140625,
+     "pck5": 0.9911504424778761,
+     "pck10": 0.9911504424778761,
+     "pck20": 0.9911504424778761
+    },
+    "Arm": {
+     "labelled_in_matched": 101,
+     "predicted_missing": 0,
+     "median_px": 5.340576171875e-05,
+     "p90_px": 0.0002729575167846423,
+     "pck5": 0.9900990099009901,
+     "pck10": 0.9900990099009901,
+     "pck20": 0.9900990099009901
+    }
+   }
+  },
+  "male/previous/v008_val/Crab_Cam_2_3_10560": {
+   "frames": [
+    [
+     "Crab_Cam_2_3",
+     10560
+    ]
+   ],
+   "truth_instances_scored": 152,
+   "truth_instances_without_body_point": 2,
+   "predictions": 139,
+   "by_radius": {
+    "5": {
+     "tp": 122,
+     "fp_vs_labels": 17,
+     "fn": 30,
+     "precision": 0.8776978417266187,
+     "recall": 0.8026315789473685,
+     "f1": 0.8384879725085911,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    },
+    "10": {
+     "tp": 122,
+     "fp_vs_labels": 17,
+     "fn": 30,
+     "precision": 0.8776978417266187,
+     "recall": 0.8026315789473685,
+     "f1": 0.8384879725085911,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    },
+    "20": {
+     "tp": 122,
+     "fp_vs_labels": 17,
+     "fn": 30,
+     "precision": 0.8776978417266187,
+     "recall": 0.8026315789473685,
+     "f1": 0.8384879725085911,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    },
+    "50": {
+     "tp": 122,
+     "fp_vs_labels": 17,
+     "fn": 30,
+     "precision": 0.8776978417266187,
+     "recall": 0.8026315789473685,
+     "f1": 0.8384879725085911,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 122,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.0,
+     "pck5": 1.0,
+     "pck10": 1.0,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 122,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.0,
+     "pck5": 1.0,
+     "pck10": 1.0,
+     "pck20": 1.0
+    },
+    "Elbow": {
+     "labelled_in_matched": 122,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.0,
+     "pck5": 1.0,
+     "pck10": 1.0,
+     "pck20": 1.0
+    },
+    "Claw": {
+     "labelled_in_matched": 122,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.0,
+     "pck5": 1.0,
+     "pck10": 1.0,
+     "pck20": 1.0
+    },
+    "Arm": {
+     "labelled_in_matched": 107,
+     "predicted_missing": 0,
+     "median_px": 0.0,
+     "p90_px": 0.0,
+     "pck5": 1.0,
+     "pck10": 1.0,
+     "pck20": 1.0
+    }
+   }
+  },
+  "male/previous/v008_val/clip_84": {
+   "frames": [
+    [
+     "clip",
+     84
+    ]
+   ],
+   "truth_instances_scored": 157,
+   "truth_instances_without_body_point": 1,
+   "predictions": 151,
+   "by_radius": {
+    "5": {
+     "tp": 143,
+     "fp_vs_labels": 8,
+     "fn": 14,
+     "precision": 0.9470198675496688,
+     "recall": 0.910828025477707,
+     "f1": 0.9285714285714286,
+     "body_err_median_px": 1.5738257111088836,
+     "body_err_p90_px": 3.4416791997695877
+    },
+    "10": {
+     "tp": 146,
+     "fp_vs_labels": 5,
+     "fn": 11,
+     "precision": 0.9668874172185431,
+     "recall": 0.9299363057324841,
+     "f1": 0.948051948051948,
+     "body_err_median_px": 1.6199293628864173,
+     "body_err_p90_px": 3.6382327793908944
+    },
+    "20": {
+     "tp": 146,
+     "fp_vs_labels": 5,
+     "fn": 11,
+     "precision": 0.9668874172185431,
+     "recall": 0.9299363057324841,
+     "f1": 0.948051948051948,
+     "body_err_median_px": 1.6199293628864173,
+     "body_err_p90_px": 3.6382327793908944
+    },
+    "50": {
+     "tp": 146,
+     "fp_vs_labels": 5,
+     "fn": 11,
+     "precision": 0.9668874172185431,
+     "recall": 0.9299363057324841,
+     "f1": 0.948051948051948,
+     "body_err_median_px": 1.6199293628864173,
+     "body_err_p90_px": 3.6382327793908944
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 146,
+     "predicted_missing": 0,
+     "median_px": 1.6199293628864173,
+     "p90_px": 3.6382327793908944,
+     "pck5": 0.9794520547945206,
+     "pck10": 1.0,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 146,
+     "predicted_missing": 1,
+     "median_px": 2.359739853119657,
+     "p90_px": 5.236516817699794,
+     "pck5": 0.8835616438356164,
+     "pck10": 0.9794520547945206,
+     "pck20": 0.9863013698630136
+    },
+    "Elbow": {
+     "labelled_in_matched": 146,
+     "predicted_missing": 0,
+     "median_px": 1.9079059167090064,
+     "p90_px": 3.8115311131234058,
+     "pck5": 0.9383561643835616,
+     "pck10": 0.9863013698630136,
+     "pck20": 0.9863013698630136
+    },
+    "Claw": {
+     "labelled_in_matched": 146,
+     "predicted_missing": 1,
+     "median_px": 2.5052420474290216,
+     "p90_px": 4.765931182770162,
+     "pck5": 0.9041095890410958,
+     "pck10": 0.9726027397260274,
+     "pck20": 0.9794520547945206
+    },
+    "Arm": {
+     "labelled_in_matched": 60,
+     "predicted_missing": 3,
+     "median_px": 3.2519037731402602,
+     "p90_px": 6.710691572320028,
+     "pck5": 0.7666666666666667,
+     "pck10": 0.8833333333333333,
+     "pck20": 0.9166666666666666
+    }
+   }
+  },
+  "male/previous/v008_val/clip_1359": {
+   "frames": [
+    [
+     "clip",
+     1359
+    ]
+   ],
+   "truth_instances_scored": 130,
+   "truth_instances_without_body_point": 3,
+   "predictions": 130,
+   "by_radius": {
+    "5": {
+     "tp": 112,
+     "fp_vs_labels": 18,
+     "fn": 18,
+     "precision": 0.8615384615384616,
+     "recall": 0.8615384615384616,
+     "f1": 0.8615384615384616,
+     "body_err_median_px": 1.6669749425148654,
+     "body_err_p90_px": 3.293905015392505
+    },
+    "10": {
+     "tp": 117,
+     "fp_vs_labels": 13,
+     "fn": 13,
+     "precision": 0.9,
+     "recall": 0.9,
+     "f1": 0.9,
+     "body_err_median_px": 1.7963185752759905,
+     "body_err_p90_px": 3.7551855859208496
+    },
+    "20": {
+     "tp": 119,
+     "fp_vs_labels": 11,
+     "fn": 11,
+     "precision": 0.9153846153846154,
+     "recall": 0.9153846153846154,
+     "f1": 0.9153846153846154,
+     "body_err_median_px": 1.8206062856650025,
+     "body_err_p90_px": 3.8551301194680563
+    },
+    "50": {
+     "tp": 119,
+     "fp_vs_labels": 11,
+     "fn": 11,
+     "precision": 0.9153846153846154,
+     "recall": 0.9153846153846154,
+     "f1": 0.9153846153846154,
+     "body_err_median_px": 1.8206062856650025,
+     "body_err_p90_px": 3.8551301194680563
+    }
+   },
+   "nodes_at_20px_body_matches": {
+    "Shell": {
+     "labelled_in_matched": 119,
+     "predicted_missing": 0,
+     "median_px": 1.8206062856650025,
+     "p90_px": 3.8551301194680563,
+     "pck5": 0.9411764705882353,
+     "pck10": 0.9831932773109243,
+     "pck20": 1.0
+    },
+    "Shoulder": {
+     "labelled_in_matched": 118,
+     "predicted_missing": 0,
+     "median_px": 1.9015663137913799,
+     "p90_px": 4.170874037581861,
+     "pck5": 0.9491525423728814,
+     "pck10": 0.9915254237288136,
+     "pck20": 0.9915254237288136
+    },
+    "Elbow": {
+     "labelled_in_matched": 116,
+     "predicted_missing": 0,
+     "median_px": 2.0334343005751325,
+     "p90_px": 4.263796816659482,
+     "pck5": 0.9396551724137931,
+     "pck10": 0.9913793103448276,
+     "pck20": 0.9913793103448276
+    },
+    "Claw": {
+     "labelled_in_matched": 119,
+     "predicted_missing": 1,
+     "median_px": 2.023723846671836,
+     "p90_px": 4.516924438339092,
+     "pck5": 0.9159663865546218,
+     "pck10": 0.9663865546218487,
+     "pck20": 0.9915966386554622
+    },
+    "Arm": {
+     "labelled_in_matched": 70,
+     "predicted_missing": 4,
+     "median_px": 3.0796058892241325,
+     "p90_px": 6.529015733330773,
+     "pck5": 0.7571428571428571,
+     "pck10": 0.9,
+     "pck20": 0.9142857142857143
+    }
+   }
+  },
+  "female/v008/v008_val/all4": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     14400
+    ],
+    [
+     "Crab_Cam_2_3",
+     20928
+    ],
+    [
+     "clip",
+     481
+    ],
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 338,
+   "truth_instances_without_body_point": 0,
+   "predictions": 403,
+   "by_radius": {
+    "5": {
+     "tp": 269,
+     "fp_vs_labels": 134,
+     "fn": 69,
+     "precision": 0.6674937965260546,
+     "recall": 0.7958579881656804,
+     "f1": 0.7260458839406208,
+     "body_err_median_px": 1.5540623773896571,
+     "body_err_p90_px": 3.7016081429769603
+    },
+    "10": {
+     "tp": 280,
+     "fp_vs_labels": 123,
+     "fn": 58,
+     "precision": 0.6947890818858561,
+     "recall": 0.8284023668639053,
+     "f1": 0.7557354925775979,
+     "body_err_median_px": 1.5787123813251482,
+     "body_err_p90_px": 4.078547121656403
+    },
+    "20": {
+     "tp": 280,
+     "fp_vs_labels": 123,
+     "fn": 58,
+     "precision": 0.6947890818858561,
+     "recall": 0.8284023668639053,
+     "f1": 0.7557354925775979,
+     "body_err_median_px": 1.5787123813251482,
+     "body_err_p90_px": 4.078547121656403
+    },
+    "50": {
+     "tp": 282,
+     "fp_vs_labels": 121,
+     "fn": 56,
+     "precision": 0.6997518610421837,
+     "recall": 0.834319526627219,
+     "f1": 0.7611336032388664,
+     "body_err_median_px": 1.5871951618276794,
+     "body_err_p90_px": 4.1999119956327995
+    }
+   }
+  },
+  "female/v008/v008_val/clip2": {
+   "frames": [
+    [
+     "clip",
+     481
+    ],
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 190,
+   "truth_instances_without_body_point": 0,
+   "predictions": 191,
+   "by_radius": {
+    "5": {
+     "tp": 137,
+     "fp_vs_labels": 54,
+     "fn": 53,
+     "precision": 0.7172774869109948,
+     "recall": 0.7210526315789474,
+     "f1": 0.7191601049868767,
+     "body_err_median_px": 2.28374977781386,
+     "body_err_p90_px": 4.248990755691782
+    },
+    "10": {
+     "tp": 147,
+     "fp_vs_labels": 44,
+     "fn": 43,
+     "precision": 0.7696335078534031,
+     "recall": 0.7736842105263158,
+     "f1": 0.7716535433070866,
+     "body_err_median_px": 2.4536748059711346,
+     "body_err_p90_px": 4.766138460700178
+    },
+    "20": {
+     "tp": 147,
+     "fp_vs_labels": 44,
+     "fn": 43,
+     "precision": 0.7696335078534031,
+     "recall": 0.7736842105263158,
+     "f1": 0.7716535433070866,
+     "body_err_median_px": 2.4536748059711346,
+     "body_err_p90_px": 4.766138460700178
+    },
+    "50": {
+     "tp": 149,
+     "fp_vs_labels": 42,
+     "fn": 41,
+     "precision": 0.7801047120418848,
+     "recall": 0.7842105263157895,
+     "f1": 0.7821522309711286,
+     "body_err_median_px": 2.511131360378685,
+     "body_err_p90_px": 4.806968992350066
+    }
+   }
+  },
+  "female/v008/v008_val/vlm2": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     14400
+    ],
+    [
+     "Crab_Cam_2_3",
+     20928
+    ]
+   ],
+   "truth_instances_scored": 148,
+   "truth_instances_without_body_point": 0,
+   "predictions": 212,
+   "by_radius": {
+    "5": {
+     "tp": 132,
+     "fp_vs_labels": 80,
+     "fn": 16,
+     "precision": 0.6226415094339622,
+     "recall": 0.8918918918918919,
+     "f1": 0.7333333333333333,
+     "body_err_median_px": 1.263697014144667,
+     "body_err_p90_px": 1.9855609578730409
+    },
+    "10": {
+     "tp": 133,
+     "fp_vs_labels": 79,
+     "fn": 15,
+     "precision": 0.6273584905660378,
+     "recall": 0.8986486486486487,
+     "f1": 0.7388888888888889,
+     "body_err_median_px": 1.2663917102955682,
+     "body_err_p90_px": 1.9901801393482448
+    },
+    "20": {
+     "tp": 133,
+     "fp_vs_labels": 79,
+     "fn": 15,
+     "precision": 0.6273584905660378,
+     "recall": 0.8986486486486487,
+     "f1": 0.7388888888888889,
+     "body_err_median_px": 1.2663917102955682,
+     "body_err_p90_px": 1.9901801393482448
+    },
+    "50": {
+     "tp": 133,
+     "fp_vs_labels": 79,
+     "fn": 15,
+     "precision": 0.6273584905660378,
+     "recall": 0.8986486486486487,
+     "f1": 0.7388888888888889,
+     "body_err_median_px": 1.2663917102955682,
+     "body_err_p90_px": 1.9901801393482448
+    }
+   }
+  },
+  "female/v008/human_original/clip2": {
+   "frames": [
+    [
+     "clip",
+     481
+    ],
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 184,
+   "truth_instances_without_body_point": 0,
+   "predictions": 191,
+   "by_radius": {
+    "5": {
+     "tp": 131,
+     "fp_vs_labels": 60,
+     "fn": 53,
+     "precision": 0.6858638743455497,
+     "recall": 0.7119565217391305,
+     "f1": 0.6986666666666667,
+     "body_err_median_px": 2.3408674245631667,
+     "body_err_p90_px": 4.253431895652747
+    },
+    "10": {
+     "tp": 141,
+     "fp_vs_labels": 50,
+     "fn": 43,
+     "precision": 0.7382198952879581,
+     "recall": 0.7663043478260869,
+     "f1": 0.752,
+     "body_err_median_px": 2.558179106728843,
+     "body_err_p90_px": 4.792883961942552
+    },
+    "20": {
+     "tp": 141,
+     "fp_vs_labels": 50,
+     "fn": 43,
+     "precision": 0.7382198952879581,
+     "recall": 0.7663043478260869,
+     "f1": 0.752,
+     "body_err_median_px": 2.558179106728843,
+     "body_err_p90_px": 4.792883961942552
+    },
+    "50": {
+     "tp": 144,
+     "fp_vs_labels": 47,
+     "fn": 40,
+     "precision": 0.7539267015706806,
+     "recall": 0.782608695652174,
+     "f1": 0.768,
+     "body_err_median_px": 2.6222090026187344,
+     "body_err_p90_px": 4.881601965426134
+    }
+   }
+  },
+  "female/v008/v008_val/Crab_Cam_2_2_14400": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     14400
+    ]
+   ],
+   "truth_instances_scored": 70,
+   "truth_instances_without_body_point": 0,
+   "predictions": 98,
+   "by_radius": {
+    "5": {
+     "tp": 65,
+     "fp_vs_labels": 33,
+     "fn": 5,
+     "precision": 0.6632653061224489,
+     "recall": 0.9285714285714286,
+     "f1": 0.7738095238095238,
+     "body_err_median_px": 0.5592236468603542,
+     "body_err_p90_px": 1.6956235034264246
+    },
+    "10": {
+     "tp": 65,
+     "fp_vs_labels": 33,
+     "fn": 5,
+     "precision": 0.6632653061224489,
+     "recall": 0.9285714285714286,
+     "f1": 0.7738095238095238,
+     "body_err_median_px": 0.5592236468603542,
+     "body_err_p90_px": 1.6956235034264246
+    },
+    "20": {
+     "tp": 65,
+     "fp_vs_labels": 33,
+     "fn": 5,
+     "precision": 0.6632653061224489,
+     "recall": 0.9285714285714286,
+     "f1": 0.7738095238095238,
+     "body_err_median_px": 0.5592236468603542,
+     "body_err_p90_px": 1.6956235034264246
+    },
+    "50": {
+     "tp": 65,
+     "fp_vs_labels": 33,
+     "fn": 5,
+     "precision": 0.6632653061224489,
+     "recall": 0.9285714285714286,
+     "f1": 0.7738095238095238,
+     "body_err_median_px": 0.5592236468603542,
+     "body_err_p90_px": 1.6956235034264246
+    }
+   }
+  },
+  "female/v008/v008_val/Crab_Cam_2_3_20928": {
+   "frames": [
+    [
+     "Crab_Cam_2_3",
+     20928
+    ]
+   ],
+   "truth_instances_scored": 78,
+   "truth_instances_without_body_point": 0,
+   "predictions": 114,
+   "by_radius": {
+    "5": {
+     "tp": 67,
+     "fp_vs_labels": 47,
+     "fn": 11,
+     "precision": 0.5877192982456141,
+     "recall": 0.8589743589743589,
+     "f1": 0.6979166666666666,
+     "body_err_median_px": 1.4475671451524215,
+     "body_err_p90_px": 2.09255325967954
+    },
+    "10": {
+     "tp": 68,
+     "fp_vs_labels": 46,
+     "fn": 10,
+     "precision": 0.5964912280701754,
+     "recall": 0.8717948717948718,
+     "f1": 0.7083333333333334,
+     "body_err_median_px": 1.45280547641218,
+     "body_err_p90_px": 2.1339149247209623
+    },
+    "20": {
+     "tp": 68,
+     "fp_vs_labels": 46,
+     "fn": 10,
+     "precision": 0.5964912280701754,
+     "recall": 0.8717948717948718,
+     "f1": 0.7083333333333334,
+     "body_err_median_px": 1.45280547641218,
+     "body_err_p90_px": 2.1339149247209623
+    },
+    "50": {
+     "tp": 68,
+     "fp_vs_labels": 46,
+     "fn": 10,
+     "precision": 0.5964912280701754,
+     "recall": 0.8717948717948718,
+     "f1": 0.7083333333333334,
+     "body_err_median_px": 1.45280547641218,
+     "body_err_p90_px": 2.1339149247209623
+    }
+   }
+  },
+  "female/v008/v008_val/clip_481": {
+   "frames": [
+    [
+     "clip",
+     481
+    ]
+   ],
+   "truth_instances_scored": 98,
+   "truth_instances_without_body_point": 0,
+   "predictions": 96,
+   "by_radius": {
+    "5": {
+     "tp": 71,
+     "fp_vs_labels": 25,
+     "fn": 27,
+     "precision": 0.7395833333333334,
+     "recall": 0.7244897959183674,
+     "f1": 0.7319587628865979,
+     "body_err_median_px": 2.0122113939466453,
+     "body_err_p90_px": 4.073594820022834
+    },
+    "10": {
+     "tp": 73,
+     "fp_vs_labels": 23,
+     "fn": 25,
+     "precision": 0.7604166666666666,
+     "recall": 0.7448979591836735,
+     "f1": 0.7525773195876289,
+     "body_err_median_px": 2.119162666775341,
+     "body_err_p90_px": 4.244434452521518
+    },
+    "20": {
+     "tp": 73,
+     "fp_vs_labels": 23,
+     "fn": 25,
+     "precision": 0.7604166666666666,
+     "recall": 0.7448979591836735,
+     "f1": 0.7525773195876289,
+     "body_err_median_px": 2.119162666775341,
+     "body_err_p90_px": 4.244434452521518
+    },
+    "50": {
+     "tp": 74,
+     "fp_vs_labels": 22,
+     "fn": 24,
+     "precision": 0.7708333333333334,
+     "recall": 0.7551020408163265,
+     "f1": 0.7628865979381443,
+     "body_err_median_px": 2.18348342734302,
+     "body_err_p90_px": 4.360364925258492
+    }
+   }
+  },
+  "female/v008/v008_val/clip_1252": {
+   "frames": [
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 92,
+   "truth_instances_without_body_point": 0,
+   "predictions": 95,
+   "by_radius": {
+    "5": {
+     "tp": 66,
+     "fp_vs_labels": 29,
+     "fn": 26,
+     "precision": 0.6947368421052632,
+     "recall": 0.717391304347826,
+     "f1": 0.7058823529411765,
+     "body_err_median_px": 2.3976439446428595,
+     "body_err_p90_px": 4.460743561120382
+    },
+    "10": {
+     "tp": 74,
+     "fp_vs_labels": 21,
+     "fn": 18,
+     "precision": 0.7789473684210526,
+     "recall": 0.8043478260869565,
+     "f1": 0.7914438502673797,
+     "body_err_median_px": 2.865634526432557,
+     "body_err_p90_px": 4.980594074617371
+    },
+    "20": {
+     "tp": 74,
+     "fp_vs_labels": 21,
+     "fn": 18,
+     "precision": 0.7789473684210526,
+     "recall": 0.8043478260869565,
+     "f1": 0.7914438502673797,
+     "body_err_median_px": 2.865634526432557,
+     "body_err_p90_px": 4.980594074617371
+    },
+    "50": {
+     "tp": 75,
+     "fp_vs_labels": 20,
+     "fn": 17,
+     "precision": 0.7894736842105263,
+     "recall": 0.8152173913043478,
+     "f1": 0.8021390374331551,
+     "body_err_median_px": 2.867120232749084,
+     "body_err_p90_px": 5.087889210142451
+    }
+   }
+  },
+  "female/previous/v008_val/all4": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     14400
+    ],
+    [
+     "Crab_Cam_2_3",
+     20928
+    ],
+    [
+     "clip",
+     481
+    ],
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 338,
+   "truth_instances_without_body_point": 0,
+   "predictions": 259,
+   "by_radius": {
+    "5": {
+     "tp": 213,
+     "fp_vs_labels": 46,
+     "fn": 125,
+     "precision": 0.8223938223938224,
+     "recall": 0.6301775147928994,
+     "f1": 0.7135678391959799,
+     "body_err_median_px": 0.47368689872725805,
+     "body_err_p90_px": 3.3851721385807902
+    },
+    "10": {
+     "tp": 220,
+     "fp_vs_labels": 39,
+     "fn": 118,
+     "precision": 0.8494208494208494,
+     "recall": 0.650887573964497,
+     "f1": 0.7370184254606366,
+     "body_err_median_px": 0.7891726354779842,
+     "body_err_p90_px": 3.759249441353036
+    },
+    "20": {
+     "tp": 220,
+     "fp_vs_labels": 39,
+     "fn": 118,
+     "precision": 0.8494208494208494,
+     "recall": 0.650887573964497,
+     "f1": 0.7370184254606366,
+     "body_err_median_px": 0.7891726354779842,
+     "body_err_p90_px": 3.759249441353036
+    },
+    "50": {
+     "tp": 221,
+     "fp_vs_labels": 38,
+     "fn": 117,
+     "precision": 0.8532818532818532,
+     "recall": 0.6538461538461539,
+     "f1": 0.7403685092127303,
+     "body_err_median_px": 0.8022596842628849,
+     "body_err_p90_px": 3.763242973697409
+    }
+   }
+  },
+  "female/previous/v008_val/clip2": {
+   "frames": [
+    [
+     "clip",
+     481
+    ],
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 190,
+   "truth_instances_without_body_point": 0,
+   "predictions": 142,
+   "by_radius": {
+    "5": {
+     "tp": 115,
+     "fp_vs_labels": 27,
+     "fn": 75,
+     "precision": 0.8098591549295775,
+     "recall": 0.6052631578947368,
+     "f1": 0.6927710843373494,
+     "body_err_median_px": 2.2100214195908325,
+     "body_err_p90_px": 4.057497549576586
+    },
+    "10": {
+     "tp": 122,
+     "fp_vs_labels": 20,
+     "fn": 68,
+     "precision": 0.8591549295774648,
+     "recall": 0.6421052631578947,
+     "f1": 0.7349397590361446,
+     "body_err_median_px": 2.3895550457166865,
+     "body_err_p90_px": 4.229743785402679
+    },
+    "20": {
+     "tp": 122,
+     "fp_vs_labels": 20,
+     "fn": 68,
+     "precision": 0.8591549295774648,
+     "recall": 0.6421052631578947,
+     "f1": 0.7349397590361446,
+     "body_err_median_px": 2.3895550457166865,
+     "body_err_p90_px": 4.229743785402679
+    },
+    "50": {
+     "tp": 123,
+     "fp_vs_labels": 19,
+     "fn": 67,
+     "precision": 0.8661971830985915,
+     "recall": 0.6473684210526316,
+     "f1": 0.7409638554216867,
+     "body_err_median_px": 2.421273336316353,
+     "body_err_p90_px": 4.369272900922915
+    }
+   }
+  },
+  "female/previous/v008_val/vlm2": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     14400
+    ],
+    [
+     "Crab_Cam_2_3",
+     20928
+    ]
+   ],
+   "truth_instances_scored": 148,
+   "truth_instances_without_body_point": 0,
+   "predictions": 117,
+   "by_radius": {
+    "5": {
+     "tp": 98,
+     "fp_vs_labels": 19,
+     "fn": 50,
+     "precision": 0.8376068376068376,
+     "recall": 0.6621621621621622,
+     "f1": 0.7396226415094339,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0003845214843749998
+    },
+    "10": {
+     "tp": 98,
+     "fp_vs_labels": 19,
+     "fn": 50,
+     "precision": 0.8376068376068376,
+     "recall": 0.6621621621621622,
+     "f1": 0.7396226415094339,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0003845214843749998
+    },
+    "20": {
+     "tp": 98,
+     "fp_vs_labels": 19,
+     "fn": 50,
+     "precision": 0.8376068376068376,
+     "recall": 0.6621621621621622,
+     "f1": 0.7396226415094339,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0003845214843749998
+    },
+    "50": {
+     "tp": 98,
+     "fp_vs_labels": 19,
+     "fn": 50,
+     "precision": 0.8376068376068376,
+     "recall": 0.6621621621621622,
+     "f1": 0.7396226415094339,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0003845214843749998
+    }
+   }
+  },
+  "female/previous/human_original/clip2": {
+   "frames": [
+    [
+     "clip",
+     481
+    ],
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 184,
+   "truth_instances_without_body_point": 0,
+   "predictions": 142,
+   "by_radius": {
+    "5": {
+     "tp": 110,
+     "fp_vs_labels": 32,
+     "fn": 74,
+     "precision": 0.7746478873239436,
+     "recall": 0.5978260869565217,
+     "f1": 0.6748466257668712,
+     "body_err_median_px": 2.338573215898971,
+     "body_err_p90_px": 4.072053849863617
+    },
+    "10": {
+     "tp": 117,
+     "fp_vs_labels": 25,
+     "fn": 67,
+     "precision": 0.823943661971831,
+     "recall": 0.6358695652173914,
+     "f1": 0.7177914110429447,
+     "body_err_median_px": 2.4914400553784075,
+     "body_err_p90_px": 4.302161346590209
+    },
+    "20": {
+     "tp": 117,
+     "fp_vs_labels": 25,
+     "fn": 67,
+     "precision": 0.823943661971831,
+     "recall": 0.6358695652173914,
+     "f1": 0.7177914110429447,
+     "body_err_median_px": 2.4914400553784075,
+     "body_err_p90_px": 4.302161346590209
+    },
+    "50": {
+     "tp": 118,
+     "fp_vs_labels": 24,
+     "fn": 66,
+     "precision": 0.8309859154929577,
+     "recall": 0.6413043478260869,
+     "f1": 0.7239263803680982,
+     "body_err_median_px": 2.491690837442552,
+     "body_err_p90_px": 4.404142183179393
+    }
+   }
+  },
+  "female/previous/v008_val/Crab_Cam_2_2_14400": {
+   "frames": [
+    [
+     "Crab_Cam_2_2",
+     14400
+    ]
+   ],
+   "truth_instances_scored": 70,
+   "truth_instances_without_body_point": 0,
+   "predictions": 58,
+   "by_radius": {
+    "5": {
+     "tp": 52,
+     "fp_vs_labels": 6,
+     "fn": 18,
+     "precision": 0.896551724137931,
+     "recall": 0.7428571428571429,
+     "f1": 0.8125,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    },
+    "10": {
+     "tp": 52,
+     "fp_vs_labels": 6,
+     "fn": 18,
+     "precision": 0.896551724137931,
+     "recall": 0.7428571428571429,
+     "f1": 0.8125,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    },
+    "20": {
+     "tp": 52,
+     "fp_vs_labels": 6,
+     "fn": 18,
+     "precision": 0.896551724137931,
+     "recall": 0.7428571428571429,
+     "f1": 0.8125,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    },
+    "50": {
+     "tp": 52,
+     "fp_vs_labels": 6,
+     "fn": 18,
+     "precision": 0.896551724137931,
+     "recall": 0.7428571428571429,
+     "f1": 0.8125,
+     "body_err_median_px": 0.0,
+     "body_err_p90_px": 0.0
+    }
+   }
+  },
+  "female/previous/v008_val/Crab_Cam_2_3_20928": {
+   "frames": [
+    [
+     "Crab_Cam_2_3",
+     20928
+    ]
+   ],
+   "truth_instances_scored": 78,
+   "truth_instances_without_body_point": 0,
+   "predictions": 59,
+   "by_radius": {
+    "5": {
+     "tp": 46,
+     "fp_vs_labels": 13,
+     "fn": 32,
+     "precision": 0.7796610169491526,
+     "recall": 0.5897435897435898,
+     "f1": 0.6715328467153284,
+     "body_err_median_px": 0.000244140625,
+     "body_err_p90_px": 0.0005170981417846423
+    },
+    "10": {
+     "tp": 46,
+     "fp_vs_labels": 13,
+     "fn": 32,
+     "precision": 0.7796610169491526,
+     "recall": 0.5897435897435898,
+     "f1": 0.6715328467153284,
+     "body_err_median_px": 0.000244140625,
+     "body_err_p90_px": 0.0005170981417846423
+    },
+    "20": {
+     "tp": 46,
+     "fp_vs_labels": 13,
+     "fn": 32,
+     "precision": 0.7796610169491526,
+     "recall": 0.5897435897435898,
+     "f1": 0.6715328467153284,
+     "body_err_median_px": 0.000244140625,
+     "body_err_p90_px": 0.0005170981417846423
+    },
+    "50": {
+     "tp": 46,
+     "fp_vs_labels": 13,
+     "fn": 32,
+     "precision": 0.7796610169491526,
+     "recall": 0.5897435897435898,
+     "f1": 0.6715328467153284,
+     "body_err_median_px": 0.000244140625,
+     "body_err_p90_px": 0.0005170981417846423
+    }
+   }
+  },
+  "female/previous/v008_val/clip_481": {
+   "frames": [
+    [
+     "clip",
+     481
+    ]
+   ],
+   "truth_instances_scored": 98,
+   "truth_instances_without_body_point": 0,
+   "predictions": 70,
+   "by_radius": {
+    "5": {
+     "tp": 58,
+     "fp_vs_labels": 12,
+     "fn": 40,
+     "precision": 0.8285714285714286,
+     "recall": 0.5918367346938775,
+     "f1": 0.6904761904761905,
+     "body_err_median_px": 2.2161695810222897,
+     "body_err_p90_px": 3.9011628623641634
+    },
+    "10": {
+     "tp": 59,
+     "fp_vs_labels": 11,
+     "fn": 39,
+     "precision": 0.8428571428571429,
+     "recall": 0.6020408163265306,
+     "f1": 0.7023809523809523,
+     "body_err_median_px": 2.2223177424537464,
+     "body_err_p90_px": 4.045257172348166
+    },
+    "20": {
+     "tp": 59,
+     "fp_vs_labels": 11,
+     "fn": 39,
+     "precision": 0.8428571428571429,
+     "recall": 0.6020408163265306,
+     "f1": 0.7023809523809523,
+     "body_err_median_px": 2.2223177424537464,
+     "body_err_p90_px": 4.045257172348166
+    },
+    "50": {
+     "tp": 59,
+     "fp_vs_labels": 11,
+     "fn": 39,
+     "precision": 0.8428571428571429,
+     "recall": 0.6020408163265306,
+     "f1": 0.7023809523809523,
+     "body_err_median_px": 2.2223177424537464,
+     "body_err_p90_px": 4.045257172348166
+    }
+   }
+  },
+  "female/previous/v008_val/clip_1252": {
+   "frames": [
+    [
+     "clip",
+     1252
+    ]
+   ],
+   "truth_instances_scored": 92,
+   "truth_instances_without_body_point": 0,
+   "predictions": 72,
+   "by_radius": {
+    "5": {
+     "tp": 57,
+     "fp_vs_labels": 15,
+     "fn": 35,
+     "precision": 0.7916666666666666,
+     "recall": 0.6195652173913043,
+     "f1": 0.6951219512195121,
+     "body_err_median_px": 2.1760888495462773,
+     "body_err_p90_px": 4.096281578637882
+    },
+    "10": {
+     "tp": 63,
+     "fp_vs_labels": 9,
+     "fn": 29,
+     "precision": 0.875,
+     "recall": 0.6847826086956522,
+     "f1": 0.7682926829268293,
+     "body_err_median_px": 2.54517443880347,
+     "body_err_p90_px": 4.827970106921076
+    },
+    "20": {
+     "tp": 63,
+     "fp_vs_labels": 9,
+     "fn": 29,
+     "precision": 0.875,
+     "recall": 0.6847826086956522,
+     "f1": 0.7682926829268293,
+     "body_err_median_px": 2.54517443880347,
+     "body_err_p90_px": 4.827970106921076
+    },
+    "50": {
+     "tp": 64,
+     "fp_vs_labels": 8,
+     "fn": 28,
+     "precision": 0.8888888888888888,
+     "recall": 0.6956521739130435,
+     "f1": 0.7804878048780488,
+     "body_err_median_px": 2.5562296760898544,
+     "body_err_p90_px": 5.051953262340641
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+{"qc": {},
+ "low": {"L61": "add", "L3": "add"}, "candidates": {"C66": "add", "C72": "add", "C75": "add_burrow", "C19": "add", "C73": "add", "C59": "add", "C55": "add", "C81": "add_burrow"},
+ "added": [],
+ "notes": "Validation frame. QC sheet 1 viewed (28 flagged): human FBody points sit on carapaces; no confident errors (Q56 male-model 0.9 and Q89 next to a male claw are doubtful but kept, human view preferred). Candidates skipped: C34, C89, C85, C90, C32, C1, C86, C50, C53, C23, C31, C54 (unclear sex/visibility)."}

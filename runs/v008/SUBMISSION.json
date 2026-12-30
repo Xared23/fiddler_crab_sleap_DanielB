@@ -1,0 +1,41 @@
+{
+ "run_id": "v008",
+ "receipt_type": "submission_record_not_completion",
+ "current_submission": "attempt_2",
+ "attempt_2": {
+  "submitted_utc_date": "2026-11-27",
+  "reason": "attempt_1 smoke gate 18409572 FAILED (exit 1) at the male finalize assert: outputs_to_arrays took the node count from sleap-nn's output, which for an all-empty batch is a placeholder size. Fixed: node count from the skeleton; smoke now predicts with the existing trained models (v007_19f male, female_v002) and requires detections, a full-pose array/Labels cross-check and tracked detections. The 13 dependent attempt_1 jobs were cancelled.",
+  "smoke_test_gate": {"job_id": "18496540", "script": "jobs/v008/smoke.sh", "dependency": "none", "outputs": "checks/v008_smoke/ (SMOKE_COMPLETE.json on success)"},
+  "prepare": {"job_id": "18496541", "script": "jobs/v008/prepare.sh", "dependency": "afterok:18496540"},
+  "training": {
+   "male_centroid":   {"job_id": "18496542", "script": "jobs/v008/train_male_centroid.sh",   "dependency": "afterok:18496541"},
+   "male_centered":   {"job_id": "18496543", "script": "jobs/v008/train_male_centered.sh",   "dependency": "afterok:18496541"},
+   "female_centroid": {"job_id": "18496544", "script": "jobs/v008/train_female_centroid.sh", "dependency": "afterok:18496541"},
+   "female_centered": {"job_id": "18496546", "script": "jobs/v008/train_female_centered.sh", "dependency": "afterok:18496541"}
+  },
+  "prediction": {
+   "male_Crab_Cam_2_2":   {"job_id": "18496552", "dependency": "afterok:18496542:18496543"},
+   "male_Crab_Cam_2_3":   {"job_id": "18496553", "dependency": "afterok:18496542:18496543"},
+   "female_Crab_Cam_2_2": {"job_id": "18496554", "dependency": "afterok:18496544:18496546"},
+   "female_Crab_Cam_2_3": {"job_id": "18496555", "dependency": "afterok:18496544:18496546"}
+  },
+  "finalize_tracking": {
+   "male_Crab_Cam_2_2":   {"job_id": "18496557", "dependency": "afterok:18496552"},
+   "male_Crab_Cam_2_3":   {"job_id": "18496558", "dependency": "afterok:18496553"},
+   "female_Crab_Cam_2_2": {"job_id": "18496559", "dependency": "afterok:18496554"},
+   "female_Crab_Cam_2_3": {"job_id": "18496560", "dependency": "afterok:18496555"}
+  }
+ },
+ "attempt_1": {
+  "submitted_utc_date": "2026-11-26",
+  "outcome": "smoke gate FAILED; all dependents cancelled 2026-11-27",
+  "labels_v003_apply": {"job_id": "18409569", "observed": "COMPLETED 0:0"},
+  "smoke_test_gate": "18409572 (FAILED 1:0)",
+  "cancelled": ["18409724", "18409746", "18409748", "18409749", "18409750", "18409764", "18409765", "18409768", "18409769", "18409775", "18409776", "18409788", "18409789"]
+ },
+ "notes": [
+  "Training and prediction jobs requeue themselves (same job ID) only on worker exit 75; dependents wait through requeues.",
+  "A failed stage leaves its dependents PENDING with reason DependencyNeverSatisfied; nothing is resubmitted automatically.",
+  "The timestamped output folder path is written to runs/v008/output_dir.txt by the prepare job."
+ ]
+}

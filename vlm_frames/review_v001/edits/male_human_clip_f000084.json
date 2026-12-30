@@ -1,0 +1,4 @@
+{"qc": {},
+ "candidates": {"C20": "add_water", "C67": "add_water", "C133": "add_burrow", "C142": "add_burrow", "C151": "add_burrow", "C59": "add_burrow", "C31": "add_water"},
+ "added": [],
+ "notes": "QC sheet 1 (all 19 flagged) viewed: no clear errors; flags = model disagreement only. Candidates: added clear males (pale major claw visible); tags add_burrow/add_water mark crabs the human labelers apparently skipped by policy. Skipped C122, C125 (unclear), C148, C149, C84, C154."}

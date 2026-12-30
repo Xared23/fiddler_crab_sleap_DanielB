@@ -1,0 +1,8 @@
+{
+ "video": "Crab_Cam_2_3",
+ "start": 20400,
+ "stop": 24000,
+ "peak_threshold": 0.05,
+ "detections": 568785,
+ "models": "models/v008/female/{centroid,centered}/best.ckpt"
+}

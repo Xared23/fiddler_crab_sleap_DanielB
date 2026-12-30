@@ -1,0 +1,4 @@
+{"seeds": {"S0": "keep", "S2": "keep", "S10": "keep", "S14": "keep", "S18": "keep", "S20": "keep", "S24": "keep", "S25": "keep", "S26": "keep", "S27": "keep", "S29": "keep", "S36": "keep", "S42": "keep", "S46": "keep", "S48": "keep", "S59": "keep", "S62": "keep", "S64": "keep", "S70": "keep", "S75": "keep", "S79": "keep", "S80": "keep", "S81": "keep",
+           "S1": "delete", "S9": "delete", "S49": "delete", "S54": "delete", "S69": "delete", "S78": "delete", "S82": "delete"},
+ "low": {"L21": "add", "L58": "add", "L62": "add", "L108": "add", "L129": "add", "L56": "add", "L11": "add", "L97": "add", "L105": "add", "L73": "add", "L10": "add", "L27": "add", "L118": "add"}, "added": [],
+ "notes": "Seed sheet reviewed. Deleted S9, S49, S78 (male model 0.9-1.0) and unclear S1, S54, S69, S82."}

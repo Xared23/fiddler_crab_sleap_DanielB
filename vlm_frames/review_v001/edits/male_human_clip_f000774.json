@@ -1,0 +1,4 @@
+{"qc": {},
+ "candidates": {"C91": "add", "C10": "add", "C89": "add_burrow"},
+ "added": [],
+ "notes": "Skipped C128 (dark, unclear), C50 (water, nothing), C87 (duplicate of C89)."}

@@ -1,0 +1,4 @@
+{"delete": ["V25", "V61", "V83", "V82", "V101", "V107", "V103", "V105", "V128", "V140", "V136", "V115", "V96", "V123"],
+ "low": {"L95": "add", "L182": "add", "L8": "add", "L35": "add", "L94": "add", "L154": "add", "L166": "add", "L33": "add", "L49": "add", "L22": "add", "L24": "add", "L83": "add", "L45": "add", "L47": "add", "L13": "add", "L152": "add", "L50": "add", "L99": "add", "L164": "add", "L23": "add", "L15": "add", "L103": "add", "L157": "add", "L48": "add", "L123": "add", "L172": "add", "L1": "add", "L92": "add", "L138": "add"},
+ "marks": [[1640, 1605], [1635, 1010]], "points": [],
+ "notes": "QC 4 sheets: deleted V25 (pale blob in water), dark-burrow detections without body (V61, V83, V82, V101, V107, V103, V105, V136), grass V128, V140, duplicates V115=V114, V96=V95, V123=V122. Low sheets: 29 males added (duplicate low detections are dropped by the apply job's 12 px check). Overview not scanned."}

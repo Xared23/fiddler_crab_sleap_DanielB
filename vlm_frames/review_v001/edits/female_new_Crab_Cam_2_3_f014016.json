@@ -1,0 +1,5 @@
+{"seeds": {"S0": "keep", "S5": "keep", "S23": "keep", "S28": "keep", "S29": "keep", "S33": "keep", "S34": "keep", "S43": "keep", "S52": "keep", "S53": "keep", "S56": "keep", "S58": "keep", "S71": "keep", "S72": "keep", "S78": "keep", "S82": "keep", "S83": "keep", "S85": "keep", "S86": "keep", "S89": "keep", "S91": "keep", "S92": "keep", "S93": "keep",
+           "S4": "delete", "S9": "delete", "S20": "delete", "S37": "delete", "S40": "delete", "S42": "delete", "S59": "delete", "S62": "delete", "S68": "delete", "S74": "delete", "S76": "delete", "S80": "delete", "S88": "delete", "S90": "delete", "S94": "delete", "S97": "delete", "S98": "delete"},
+ "low": {"L64": "add", "L38": "add", "L6": "add", "L136": "add", "L120": "add", "L29": "add", "L22": "add", "L52": "add", "L87": "add", "L155": "add"},
+ "added": [],
+ "notes": "Seed sheet reviewed. Overview tiles r0c0-r0c4 and r2c2 viewed: unmarked dark crabs could not be sexed reliably at 1:1, so no manual adds; the 0.01-threshold candidates (job 18401626) replace the overview scan. Deleted S37, S40 (pale/yellow, likely male), S74 (male model 0.5), S4 (water) and unclear others."}

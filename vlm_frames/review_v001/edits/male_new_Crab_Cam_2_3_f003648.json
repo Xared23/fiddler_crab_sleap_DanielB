@@ -1,0 +1,4 @@
+{"seeds": {"S2": "keep", "S7": "keep", "S11": "keep", "S13": "keep", "S23": "keep", "S26": "keep", "S31": "keep", "S44": "keep", "S51": "keep", "S59": "keep", "S65": "keep", "S68": "keep", "S74": "keep", "S84": "keep", "S87": "keep", "S96": "keep", "S99": "keep", "S134": "keep", "S141": "keep", "S149": "keep",
+           "S0": "delete", "S10": "delete", "S27": "delete", "S46": "delete", "S55": "delete", "S63": "delete", "S76": "delete", "S82": "delete", "S86": "delete", "S135": "delete"},
+ "added": [],
+ "notes": "Seed sheet reviewed; overview tiles not viewed. Kept S87 over duplicate S86. Deleted grass/stick detections S0, S27, S55, S63, S82 and unclear S10, S46, S76, S135."}

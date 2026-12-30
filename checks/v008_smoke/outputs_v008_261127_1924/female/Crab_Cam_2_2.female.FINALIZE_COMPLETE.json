@@ -1,0 +1,15 @@
+{
+ "sex": "female",
+ "video": "Crab_Cam_2_2",
+ "frames": 80,
+ "detections": 5397,
+ "tracked_detections": 5397,
+ "tracklets": 400,
+ "mean_detections_per_frame": 67.4625,
+ "files": [
+  "Crab_Cam_2_2.female.centroid.slp",
+  "Crab_Cam_2_2.female.observations.parquet",
+  "Crab_Cam_2_2.female.pose.slp",
+  "Crab_Cam_2_2.female.tracklets.csv"
+ ]
+}

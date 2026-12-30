@@ -1,0 +1,13 @@
+{"qc": {},
+ "low": {"L94": "add", "L120": "add", "L15": "add", "L73": "add", "L75": "add", "L37": "add", "L56": "add", "L66": "add", "L130": "add", "L52": "add", "L46": "add", "L90": "add", "L30": "add", "L36": "add", "L22": "add", "L44": "add"},
+ "candidates": {
+  "C55": "add", "C35": "add", "C59": "add", "C0": "add", "C24": "add", "C43": "add", "C23": "add_burrow",
+  "C60": "add", "C33": "add", "C69": "add", "C30": "add", "C19": "add", "C48": "add", "C51": "add", "C29": "add",
+  "C15": "add_burrow", "C49": "add", "C54": "add_burrow", "C47": "add", "C72": "add", "C46": "add", "C37": "add", "C26": "add",
+  "C65": "add", "C44": "add", "C7": "add_water", "C66": "add", "C70": "add", "C31": "add", "C52": "add", "C11": "add", "C12": "add",
+  "C27": "add_burrow", "C34": "add", "C45": "add", "C2": "add", "C8": "add_burrow", "C64": "add", "C58": "add", "C71": "add",
+  "C41": "add", "C36": "add", "C21": "add", "C50": "add_burrow", "C25": "add", "C4": "add", "C53": "add",
+  "C3": "add", "C17": "add", "C22": "add", "C39": "add", "C20": "add", "C6": "add",
+  "C9": "add_burrow", "C63": "add", "C61": "add"},
+ "added": [],
+ "notes": "Human file has only 1 FBody label in this frame although ~70 females are visible: the frame was effectively unlabeled but used for training (teaching the model to ignore females). Added 56 clear females. Skipped C67, C42 (possible male claw), C13, C10, C5, C28, C62, C14, C40, C38, C56, C68, C18, C1, C32, C57. Frame is still NOT guaranteed complete (females the model missed entirely are not added)."}

@@ -1,0 +1,1 @@
+{"total": {"human": 184, "detections": 191, "matched": 141, "unmatched_detections": 50, "missed_human": 43}, "files": {"unmatched_detections": ["unmatched_detections_01.jpg", "unmatched_detections_02.jpg"], "missed_human_labels": ["missed_human_labels_01.jpg", "missed_human_labels_02.jpg"], "overviews": ["overview_clip_f0481.jpg", "overview_clip_f1252.jpg"]}}

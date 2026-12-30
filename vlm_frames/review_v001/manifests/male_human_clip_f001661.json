@@ -1,0 +1,1875 @@
+{
+ "set": "male_human",
+ "sex": "male",
+ "video_key": "clip",
+ "video": "clip_cam2_8k.mp4",
+ "frame_idx": 1661,
+ "qc": [
+  {
+   "id": "Q126",
+   "human_index": 126,
+   "anchor": [
+    1348.3,
+    35.3
+   ],
+   "flags": [
+    "nomatch"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    1
+   ]
+  },
+  {
+   "id": "Q121",
+   "human_index": 121,
+   "anchor": [
+    2805.2,
+    372.7
+   ],
+   "flags": [
+    "nomatch"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    2
+   ]
+  },
+  {
+   "id": "Q53",
+   "human_index": 53,
+   "anchor": [
+    3180.2,
+    609.7
+   ],
+   "flags": [
+    "nomatch"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    3
+   ]
+  },
+  {
+   "id": "Q67",
+   "human_index": 67,
+   "anchor": [
+    4186.0,
+    723.7
+   ],
+   "flags": [
+    "nomatch"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    4
+   ]
+  },
+  {
+   "id": "Q45",
+   "human_index": 45,
+   "anchor": [
+    4769.1,
+    874.6
+   ],
+   "flags": [
+    "nomatch"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    5
+   ]
+  },
+  {
+   "id": "Q41",
+   "human_index": 41,
+   "anchor": [
+    5159.3,
+    1173.9
+   ],
+   "flags": [
+    "nodes:E"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    6
+   ]
+  },
+  {
+   "id": "Q107",
+   "human_index": 107,
+   "anchor": [
+    2442.1,
+    1234.1
+   ],
+   "flags": [
+    "nomatch"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    7
+   ]
+  },
+  {
+   "id": "Q20",
+   "human_index": 20,
+   "anchor": [
+    3859.6,
+    1628.6
+   ],
+   "flags": [
+    "nomatch"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    8
+   ]
+  },
+  {
+   "id": "Q2",
+   "human_index": 2,
+   "anchor": [
+    3006.2,
+    2596.2
+   ],
+   "flags": [
+    "nodes:CA"
+   ],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    9
+   ]
+  },
+  {
+   "id": "Q127",
+   "human_index": 127,
+   "anchor": [
+    1687.6,
+    13.1
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    10
+   ]
+  },
+  {
+   "id": "Q130",
+   "human_index": 130,
+   "anchor": [
+    2520.2,
+    46.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    11
+   ]
+  },
+  {
+   "id": "Q87",
+   "human_index": 87,
+   "anchor": [
+    5397.6,
+    94.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    12
+   ]
+  },
+  {
+   "id": "Q84",
+   "human_index": 84,
+   "anchor": [
+    4355.5,
+    96.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    13
+   ]
+  },
+  {
+   "id": "Q77",
+   "human_index": 77,
+   "anchor": [
+    4847.1,
+    121.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    14
+   ]
+  },
+  {
+   "id": "Q83",
+   "human_index": 83,
+   "anchor": [
+    4556.4,
+    156.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    15
+   ]
+  },
+  {
+   "id": "Q73",
+   "human_index": 73,
+   "anchor": [
+    3914.6,
+    157.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    16
+   ]
+  },
+  {
+   "id": "Q125",
+   "human_index": 125,
+   "anchor": [
+    2296.4,
+    180.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    17
+   ]
+  },
+  {
+   "id": "Q76",
+   "human_index": 76,
+   "anchor": [
+    4353.2,
+    192.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    18
+   ]
+  },
+  {
+   "id": "Q85",
+   "human_index": 85,
+   "anchor": [
+    5053.1,
+    201.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    19
+   ]
+  },
+  {
+   "id": "Q123",
+   "human_index": 123,
+   "anchor": [
+    2823.6,
+    211.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    20
+   ]
+  },
+  {
+   "id": "Q128",
+   "human_index": 128,
+   "anchor": [
+    1774.2,
+    211.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    21
+   ]
+  },
+  {
+   "id": "Q71",
+   "human_index": 71,
+   "anchor": [
+    4500.3,
+    216.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    22
+   ]
+  },
+  {
+   "id": "Q74",
+   "human_index": 74,
+   "anchor": [
+    3985.0,
+    235.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    23
+   ]
+  },
+  {
+   "id": "Q122",
+   "human_index": 122,
+   "anchor": [
+    2775.7,
+    257.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    24
+   ]
+  },
+  {
+   "id": "Q86",
+   "human_index": 86,
+   "anchor": [
+    5077.5,
+    280.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    25
+   ]
+  },
+  {
+   "id": "Q124",
+   "human_index": 124,
+   "anchor": [
+    2373.3,
+    287.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    26
+   ]
+  },
+  {
+   "id": "Q129",
+   "human_index": 129,
+   "anchor": [
+    1949.1,
+    314.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    27
+   ]
+  },
+  {
+   "id": "Q61",
+   "human_index": 61,
+   "anchor": [
+    3602.4,
+    325.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    28
+   ]
+  },
+  {
+   "id": "Q72",
+   "human_index": 72,
+   "anchor": [
+    3201.5,
+    354.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    29
+   ]
+  },
+  {
+   "id": "Q120",
+   "human_index": 120,
+   "anchor": [
+    2654.0,
+    366.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    30
+   ]
+  },
+  {
+   "id": "Q70",
+   "human_index": 70,
+   "anchor": [
+    4577.9,
+    379.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    31
+   ]
+  },
+  {
+   "id": "Q75",
+   "human_index": 75,
+   "anchor": [
+    4083.8,
+    410.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    32
+   ]
+  },
+  {
+   "id": "Q119",
+   "human_index": 119,
+   "anchor": [
+    2402.7,
+    411.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    33
+   ]
+  },
+  {
+   "id": "Q60",
+   "human_index": 60,
+   "anchor": [
+    3579.9,
+    446.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    34
+   ]
+  },
+  {
+   "id": "Q62",
+   "human_index": 62,
+   "anchor": [
+    3990.7,
+    449.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    35
+   ]
+  },
+  {
+   "id": "Q69",
+   "human_index": 69,
+   "anchor": [
+    4507.3,
+    487.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    36
+   ]
+  },
+  {
+   "id": "Q88",
+   "human_index": 88,
+   "anchor": [
+    5251.5,
+    510.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    37
+   ]
+  },
+  {
+   "id": "Q89",
+   "human_index": 89,
+   "anchor": [
+    5096.9,
+    529.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    38
+   ]
+  },
+  {
+   "id": "Q81",
+   "human_index": 81,
+   "anchor": [
+    4932.9,
+    540.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    39
+   ]
+  },
+  {
+   "id": "Q59",
+   "human_index": 59,
+   "anchor": [
+    3695.5,
+    546.1
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    40
+   ]
+  },
+  {
+   "id": "Q82",
+   "human_index": 82,
+   "anchor": [
+    4805.7,
+    555.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    41
+   ]
+  },
+  {
+   "id": "Q115",
+   "human_index": 115,
+   "anchor": [
+    1502.6,
+    591.1
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_01.jpg",
+    42
+   ]
+  },
+  {
+   "id": "Q68",
+   "human_index": 68,
+   "anchor": [
+    4411.5,
+    633.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    1
+   ]
+  },
+  {
+   "id": "Q80",
+   "human_index": 80,
+   "anchor": [
+    4950.4,
+    681.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    2
+   ]
+  },
+  {
+   "id": "Q65",
+   "human_index": 65,
+   "anchor": [
+    3976.0,
+    697.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    3
+   ]
+  },
+  {
+   "id": "Q79",
+   "human_index": 79,
+   "anchor": [
+    4633.0,
+    714.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    4
+   ]
+  },
+  {
+   "id": "Q64",
+   "human_index": 64,
+   "anchor": [
+    3906.3,
+    729.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    5
+   ]
+  },
+  {
+   "id": "Q44",
+   "human_index": 44,
+   "anchor": [
+    4932.5,
+    774.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    6
+   ]
+  },
+  {
+   "id": "Q118",
+   "human_index": 118,
+   "anchor": [
+    2371.5,
+    785.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    7
+   ]
+  },
+  {
+   "id": "Q116",
+   "human_index": 116,
+   "anchor": [
+    2070.6,
+    789.1
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    8
+   ]
+  },
+  {
+   "id": "Q66",
+   "human_index": 66,
+   "anchor": [
+    4017.6,
+    797.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    9
+   ]
+  },
+  {
+   "id": "Q63",
+   "human_index": 63,
+   "anchor": [
+    3891.9,
+    824.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    10
+   ]
+  },
+  {
+   "id": "Q78",
+   "human_index": 78,
+   "anchor": [
+    4610.4,
+    832.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    11
+   ]
+  },
+  {
+   "id": "Q56",
+   "human_index": 56,
+   "anchor": [
+    4288.7,
+    848.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    12
+   ]
+  },
+  {
+   "id": "Q43",
+   "human_index": 43,
+   "anchor": [
+    4975.4,
+    855.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    13
+   ]
+  },
+  {
+   "id": "Q58",
+   "human_index": 58,
+   "anchor": [
+    3090.1,
+    863.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    14
+   ]
+  },
+  {
+   "id": "Q42",
+   "human_index": 42,
+   "anchor": [
+    5011.2,
+    893.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    15
+   ]
+  },
+  {
+   "id": "Q52",
+   "human_index": 52,
+   "anchor": [
+    3625.1,
+    894.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    16
+   ]
+  },
+  {
+   "id": "Q57",
+   "human_index": 57,
+   "anchor": [
+    3905.6,
+    969.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    17
+   ]
+  },
+  {
+   "id": "Q117",
+   "human_index": 117,
+   "anchor": [
+    2446.9,
+    976.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    18
+   ]
+  },
+  {
+   "id": "Q55",
+   "human_index": 55,
+   "anchor": [
+    4444.1,
+    991.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    19
+   ]
+  },
+  {
+   "id": "Q114",
+   "human_index": 114,
+   "anchor": [
+    1636.5,
+    1025.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    20
+   ]
+  },
+  {
+   "id": "Q40",
+   "human_index": 40,
+   "anchor": [
+    4801.0,
+    1030.1
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    21
+   ]
+  },
+  {
+   "id": "Q49",
+   "human_index": 49,
+   "anchor": [
+    3026.0,
+    1039.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    22
+   ]
+  },
+  {
+   "id": "Q51",
+   "human_index": 51,
+   "anchor": [
+    3327.8,
+    1053.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    23
+   ]
+  },
+  {
+   "id": "Q39",
+   "human_index": 39,
+   "anchor": [
+    4675.6,
+    1062.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    24
+   ]
+  },
+  {
+   "id": "Q54",
+   "human_index": 54,
+   "anchor": [
+    3939.1,
+    1092.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    25
+   ]
+  },
+  {
+   "id": "Q113",
+   "human_index": 113,
+   "anchor": [
+    2129.7,
+    1118.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    26
+   ]
+  },
+  {
+   "id": "Q50",
+   "human_index": 50,
+   "anchor": [
+    3675.7,
+    1146.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    27
+   ]
+  },
+  {
+   "id": "Q48",
+   "human_index": 48,
+   "anchor": [
+    2905.1,
+    1150.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    28
+   ]
+  },
+  {
+   "id": "Q106",
+   "human_index": 106,
+   "anchor": [
+    2576.2,
+    1163.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    29
+   ]
+  },
+  {
+   "id": "Q47",
+   "human_index": 47,
+   "anchor": [
+    2847.4,
+    1184.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    30
+   ]
+  },
+  {
+   "id": "Q35",
+   "human_index": 35,
+   "anchor": [
+    4520.4,
+    1206.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    31
+   ]
+  },
+  {
+   "id": "Q108",
+   "human_index": 108,
+   "anchor": [
+    2393.2,
+    1206.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    32
+   ]
+  },
+  {
+   "id": "Q112",
+   "human_index": 112,
+   "anchor": [
+    1972.3,
+    1224.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    33
+   ]
+  },
+  {
+   "id": "Q38",
+   "human_index": 38,
+   "anchor": [
+    4298.7,
+    1249.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    34
+   ]
+  },
+  {
+   "id": "Q34",
+   "human_index": 34,
+   "anchor": [
+    4778.5,
+    1258.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    35
+   ]
+  },
+  {
+   "id": "Q105",
+   "human_index": 105,
+   "anchor": [
+    2578.7,
+    1262.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    36
+   ]
+  },
+  {
+   "id": "Q111",
+   "human_index": 111,
+   "anchor": [
+    1869.4,
+    1292.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    37
+   ]
+  },
+  {
+   "id": "Q46",
+   "human_index": 46,
+   "anchor": [
+    3458.6,
+    1306.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    38
+   ]
+  },
+  {
+   "id": "Q131",
+   "human_index": 131,
+   "anchor": [
+    4693.6,
+    1322.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    39
+   ]
+  },
+  {
+   "id": "Q110",
+   "human_index": 110,
+   "anchor": [
+    2091.8,
+    1341.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    40
+   ]
+  },
+  {
+   "id": "Q109",
+   "human_index": 109,
+   "anchor": [
+    2217.0,
+    1351.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    41
+   ]
+  },
+  {
+   "id": "Q36",
+   "human_index": 36,
+   "anchor": [
+    4045.2,
+    1358.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_02.jpg",
+    42
+   ]
+  },
+  {
+   "id": "Q37",
+   "human_index": 37,
+   "anchor": [
+    4277.9,
+    1360.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    1
+   ]
+  },
+  {
+   "id": "Q103",
+   "human_index": 103,
+   "anchor": [
+    1270.4,
+    1368.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    2
+   ]
+  },
+  {
+   "id": "Q25",
+   "human_index": 25,
+   "anchor": [
+    3676.4,
+    1370.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    3
+   ]
+  },
+  {
+   "id": "Q26",
+   "human_index": 26,
+   "anchor": [
+    3609.4,
+    1386.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    4
+   ]
+  },
+  {
+   "id": "Q104",
+   "human_index": 104,
+   "anchor": [
+    2556.0,
+    1394.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    5
+   ]
+  },
+  {
+   "id": "Q23",
+   "human_index": 23,
+   "anchor": [
+    3328.1,
+    1440.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    6
+   ]
+  },
+  {
+   "id": "Q22",
+   "human_index": 22,
+   "anchor": [
+    3164.8,
+    1484.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    7
+   ]
+  },
+  {
+   "id": "Q30",
+   "human_index": 30,
+   "anchor": [
+    4477.1,
+    1489.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    8
+   ]
+  },
+  {
+   "id": "Q29",
+   "human_index": 29,
+   "anchor": [
+    4330.8,
+    1498.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    9
+   ]
+  },
+  {
+   "id": "Q28",
+   "human_index": 28,
+   "anchor": [
+    4166.0,
+    1510.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    10
+   ]
+  },
+  {
+   "id": "Q24",
+   "human_index": 24,
+   "anchor": [
+    3596.7,
+    1520.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    11
+   ]
+  },
+  {
+   "id": "Q33",
+   "human_index": 33,
+   "anchor": [
+    5118.6,
+    1538.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    12
+   ]
+  },
+  {
+   "id": "Q102",
+   "human_index": 102,
+   "anchor": [
+    2223.0,
+    1539.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    13
+   ]
+  },
+  {
+   "id": "Q100",
+   "human_index": 100,
+   "anchor": [
+    1985.1,
+    1547.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    14
+   ]
+  },
+  {
+   "id": "Q101",
+   "human_index": 101,
+   "anchor": [
+    1846.3,
+    1562.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    15
+   ]
+  },
+  {
+   "id": "Q31",
+   "human_index": 31,
+   "anchor": [
+    4676.5,
+    1569.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    16
+   ]
+  },
+  {
+   "id": "Q32",
+   "human_index": 32,
+   "anchor": [
+    5220.6,
+    1578.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    17
+   ]
+  },
+  {
+   "id": "Q21",
+   "human_index": 21,
+   "anchor": [
+    3983.4,
+    1643.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    18
+   ]
+  },
+  {
+   "id": "Q13",
+   "human_index": 13,
+   "anchor": [
+    3065.3,
+    1643.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    19
+   ]
+  },
+  {
+   "id": "Q19",
+   "human_index": 19,
+   "anchor": [
+    4414.9,
+    1710.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    20
+   ]
+  },
+  {
+   "id": "Q27",
+   "human_index": 27,
+   "anchor": [
+    4140.5,
+    1727.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    21
+   ]
+  },
+  {
+   "id": "Q12",
+   "human_index": 12,
+   "anchor": [
+    2998.9,
+    1756.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    22
+   ]
+  },
+  {
+   "id": "Q16",
+   "human_index": 16,
+   "anchor": [
+    3811.5,
+    1816.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    23
+   ]
+  },
+  {
+   "id": "Q11",
+   "human_index": 11,
+   "anchor": [
+    2951.8,
+    1836.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    24
+   ]
+  },
+  {
+   "id": "Q10",
+   "human_index": 10,
+   "anchor": [
+    2891.0,
+    1921.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    25
+   ]
+  },
+  {
+   "id": "Q98",
+   "human_index": 98,
+   "anchor": [
+    2344.8,
+    1961.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    26
+   ]
+  },
+  {
+   "id": "Q15",
+   "human_index": 15,
+   "anchor": [
+    3483.3,
+    1965.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    27
+   ]
+  },
+  {
+   "id": "Q14",
+   "human_index": 14,
+   "anchor": [
+    3386.5,
+    1990.0
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    28
+   ]
+  },
+  {
+   "id": "Q99",
+   "human_index": 99,
+   "anchor": [
+    1770.3,
+    2042.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    29
+   ]
+  },
+  {
+   "id": "Q18",
+   "human_index": 18,
+   "anchor": [
+    4231.9,
+    2046.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    30
+   ]
+  },
+  {
+   "id": "Q9",
+   "human_index": 9,
+   "anchor": [
+    3261.6,
+    2099.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    31
+   ]
+  },
+  {
+   "id": "Q8",
+   "human_index": 8,
+   "anchor": [
+    3304.3,
+    2140.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    32
+   ]
+  },
+  {
+   "id": "Q6",
+   "human_index": 6,
+   "anchor": [
+    4192.6,
+    2190.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    33
+   ]
+  },
+  {
+   "id": "Q5",
+   "human_index": 5,
+   "anchor": [
+    3947.8,
+    2243.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    34
+   ]
+  },
+  {
+   "id": "Q97",
+   "human_index": 97,
+   "anchor": [
+    2238.7,
+    2247.8
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    35
+   ]
+  },
+  {
+   "id": "Q4",
+   "human_index": 4,
+   "anchor": [
+    3881.5,
+    2331.1
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    36
+   ]
+  },
+  {
+   "id": "Q17",
+   "human_index": 17,
+   "anchor": [
+    4979.1,
+    2339.2
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    37
+   ]
+  },
+  {
+   "id": "Q7",
+   "human_index": 7,
+   "anchor": [
+    3504.9,
+    2347.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    38
+   ]
+  },
+  {
+   "id": "Q95",
+   "human_index": 95,
+   "anchor": [
+    2436.9,
+    2347.4
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    39
+   ]
+  },
+  {
+   "id": "Q96",
+   "human_index": 96,
+   "anchor": [
+    2568.7,
+    2363.9
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    40
+   ]
+  },
+  {
+   "id": "Q94",
+   "human_index": 94,
+   "anchor": [
+    2252.6,
+    2366.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    41
+   ]
+  },
+  {
+   "id": "Q93",
+   "human_index": 93,
+   "anchor": [
+    2194.4,
+    2460.5
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_03.jpg",
+    42
+   ]
+  },
+  {
+   "id": "Q1",
+   "human_index": 1,
+   "anchor": [
+    3987.4,
+    2481.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_04.jpg",
+    1
+   ]
+  },
+  {
+   "id": "Q92",
+   "human_index": 92,
+   "anchor": [
+    2104.8,
+    2497.7
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_04.jpg",
+    2
+   ]
+  },
+  {
+   "id": "Q91",
+   "human_index": 91,
+   "anchor": [
+    2369.5,
+    2545.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_04.jpg",
+    3
+   ]
+  },
+  {
+   "id": "Q3",
+   "human_index": 3,
+   "anchor": [
+    3546.9,
+    2710.3
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_04.jpg",
+    4
+   ]
+  },
+  {
+   "id": "Q0",
+   "human_index": 0,
+   "anchor": [
+    4176.1,
+    3015.6
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_04.jpg",
+    5
+   ]
+  },
+  {
+   "id": "Q90",
+   "human_index": 90,
+   "anchor": [
+    744.6,
+    3982.1
+   ],
+   "flags": [],
+   "sheet": [
+    "male_human_clip_f001661_qc_04.jpg",
+    6
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "C135",
+   "pred_index": 135,
+   "score": 0.906,
+   "anchor": [
+    2172.0,
+    3512.4
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    1
+   ]
+  },
+  {
+   "id": "C126",
+   "pred_index": 126,
+   "score": 0.796,
+   "anchor": [
+    2454.8,
+    2448.9
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    2
+   ]
+  },
+  {
+   "id": "C25",
+   "pred_index": 25,
+   "score": 0.787,
+   "anchor": [
+    2805.9,
+    397.0
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    3
+   ]
+  },
+  {
+   "id": "C58",
+   "pred_index": 58,
+   "score": 0.579,
+   "anchor": [
+    4100.6,
+    1012.6
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    4
+   ]
+  },
+  {
+   "id": "C101",
+   "pred_index": 101,
+   "score": 0.488,
+   "anchor": [
+    4480.4,
+    1598.6
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    5
+   ]
+  },
+  {
+   "id": "C38",
+   "pred_index": 38,
+   "score": 0.306,
+   "anchor": [
+    3184.7,
+    630.2
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    6
+   ]
+  },
+  {
+   "id": "C13",
+   "pred_index": 13,
+   "score": 0.296,
+   "anchor": [
+    5238.7,
+    208.4
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    7
+   ]
+  },
+  {
+   "id": "C131",
+   "pred_index": 131,
+   "score": 0.284,
+   "anchor": [
+    4168.7,
+    2552.0
+   ],
+   "other_sex_score": null,
+   "sheet": [
+    "male_human_clip_f001661_cand_01.jpg",
+    8
+   ]
+  }
+ ],
+ "seeds": [],
+ "overview": [],
+ "pred_slp": "vlm_frames/review_v001/predictions/male_clip.slp",
+ "pred_nodes": [
+  "Shell",
+  "Shoulder",
+  "Elbow",
+  "Claw",
+  "Arm"
+ ],
+ "human_slp": "danlabels.v007.slp",
+ "human_nodes": [
+  "Shell",
+  "Shoulder",
+  "Elbow",
+  "Claw",
+  "Arm"
+ ]
+}

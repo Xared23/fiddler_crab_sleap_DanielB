@@ -1,0 +1,4 @@
+{"seeds": {"S1": "keep", "S2": "keep", "S8": "keep", "S9": "keep", "S10": "keep", "S12": "keep", "S27": "keep", "S32": "keep", "S42": "keep", "S46": "keep", "S53": "keep", "S54": "keep", "S55": "keep", "S56": "keep", "S60": "keep", "S64": "keep", "S68": "keep", "S72": "keep", "S82": "keep", "S85": "keep", "S87": "keep", "S97": "keep",
+           "S7": "delete", "S15": "delete", "S16": "delete", "S48": "delete", "S49": "delete", "S57": "delete", "S70": "delete", "S80": "delete", "S88": "delete", "S91": "delete", "S95": "delete", "S98": "delete"},
+ "low": {"L100": "add", "L18": "add", "L106": "add", "L44": "add", "L19": "add", "L41": "add"}, "added": [],
+ "notes": "Seed sheet reviewed. Deleted S15 (yellow claw, male), S16/S57/S70 (male model 0.4-0.6), faint/unclear others."}

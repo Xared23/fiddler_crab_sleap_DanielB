@@ -1,0 +1,681 @@
+[
+ {
+  "stem": "male_human_clip_f000000",
+  "reviewed": true,
+  "human_before": 149,
+  "deleted": 0,
+  "modified": 0,
+  "added": 9,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 4,
+   "add_burrow": 4,
+   "add_water": 1
+  },
+  "user_after": 158
+ },
+ {
+  "stem": "male_human_clip_f000151",
+  "reviewed": true,
+  "human_before": 153,
+  "deleted": 0,
+  "modified": 0,
+  "added": 6,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 2,
+   "add_burrow": 3,
+   "add_water": 1
+  },
+  "user_after": 159
+ },
+ {
+  "stem": "male_human_clip_f000302",
+  "reviewed": true,
+  "human_before": 148,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 1,
+   "add_burrow": 4
+  },
+  "user_after": 153
+ },
+ {
+  "stem": "male_human_clip_f000453",
+  "reviewed": true,
+  "human_before": 134,
+  "deleted": 0,
+  "modified": 0,
+  "added": 6,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 3,
+   "add_burrow": 2,
+   "add_water": 1
+  },
+  "user_after": 140
+ },
+ {
+  "stem": "male_human_clip_f000604",
+  "reviewed": true,
+  "human_before": 135,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 1,
+   "add_burrow": 3,
+   "add_water": 1
+  },
+  "user_after": 140
+ },
+ {
+  "stem": "male_human_clip_f000755",
+  "reviewed": true,
+  "human_before": 130,
+  "deleted": 0,
+  "modified": 0,
+  "added": 4,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 1,
+   "add_burrow": 3
+  },
+  "user_after": 134
+ },
+ {
+  "stem": "male_human_clip_f000906",
+  "reviewed": true,
+  "human_before": 129,
+  "deleted": 0,
+  "modified": 0,
+  "added": 2,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 1,
+   "add": 1
+  },
+  "user_after": 131
+ },
+ {
+  "stem": "male_human_clip_f001057",
+  "reviewed": true,
+  "human_before": 126,
+  "deleted": 0,
+  "modified": 0,
+  "added": 4,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 3,
+   "add": 1
+  },
+  "user_after": 130
+ },
+ {
+  "stem": "male_human_clip_f001208",
+  "reviewed": true,
+  "human_before": 128,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 3,
+   "add": 2
+  },
+  "user_after": 133
+ },
+ {
+  "stem": "male_human_clip_f001359",
+  "reviewed": true,
+  "human_before": 130,
+  "deleted": 0,
+  "modified": 0,
+  "added": 7,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_water": 3,
+   "add": 2,
+   "add_burrow": 2
+  },
+  "user_after": 137
+ },
+ {
+  "stem": "male_human_clip_f001510",
+  "reviewed": true,
+  "human_before": 131,
+  "deleted": 0,
+  "modified": 0,
+  "added": 3,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 2,
+   "add_water": 1
+  },
+  "user_after": 134
+ },
+ {
+  "stem": "male_human_clip_f001661",
+  "reviewed": true,
+  "human_before": 132,
+  "deleted": 0,
+  "modified": 0,
+  "added": 7,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 4,
+   "add_burrow": 2,
+   "add_water": 1
+  },
+  "user_after": 139
+ },
+ {
+  "stem": "male_human_clip_f001762",
+  "reviewed": true,
+  "human_before": 128,
+  "deleted": 0,
+  "modified": 0,
+  "added": 8,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 6,
+   "add_burrow": 2
+  },
+  "user_after": 136
+ },
+ {
+  "stem": "male_human_clip_f000774",
+  "reviewed": true,
+  "human_before": 128,
+  "deleted": 0,
+  "modified": 0,
+  "added": 3,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 2,
+   "add_burrow": 1
+  },
+  "user_after": 131
+ },
+ {
+  "stem": "male_human_clip_f000084",
+  "reviewed": true,
+  "human_before": 152,
+  "deleted": 0,
+  "modified": 0,
+  "added": 7,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_water": 3,
+   "add_burrow": 4
+  },
+  "user_after": 159
+ },
+ {
+  "stem": "male_human_clip_f000984",
+  "reviewed": true,
+  "human_before": 125,
+  "deleted": 0,
+  "modified": 0,
+  "added": 4,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 3,
+   "add_water": 1
+  },
+  "user_after": 129
+ },
+ {
+  "stem": "male_human_clip_f001593",
+  "reviewed": true,
+  "human_before": 138,
+  "deleted": 0,
+  "modified": 0,
+  "added": 4,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 2,
+   "add_burrow": 2
+  },
+  "user_after": 142
+ },
+ {
+  "stem": "male_human_clip_f000205",
+  "reviewed": true,
+  "human_before": 148,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_water": 1,
+   "add_burrow": 3,
+   "add": 1
+  },
+  "user_after": 153
+ },
+ {
+  "stem": "male_human_clip_f000682",
+  "reviewed": true,
+  "human_before": 129,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 3,
+   "add_water": 1,
+   "add": 1
+  },
+  "user_after": 134
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f007104",
+  "reviewed": true,
+  "seeds": 125,
+  "deleted": 4,
+  "modified": 0,
+  "added": 0,
+  "user_after": 121
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f020928",
+  "reviewed": true,
+  "seeds": 137,
+  "deleted": 6,
+  "modified": 0,
+  "added": 0,
+  "user_after": 131
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f028608",
+  "reviewed": true,
+  "seeds": 152,
+  "deleted": 12,
+  "modified": 0,
+  "added": 0,
+  "user_after": 140
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f003648",
+  "reviewed": true,
+  "seeds": 150,
+  "deleted": 10,
+  "modified": 0,
+  "added": 0,
+  "user_after": 140
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f010560",
+  "reviewed": true,
+  "seeds": 150,
+  "deleted": 8,
+  "modified": 0,
+  "added": 0,
+  "user_after": 142
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f017472",
+  "reviewed": true,
+  "seeds": 182,
+  "deleted": 15,
+  "modified": 0,
+  "added": 0,
+  "user_after": 167
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f024384",
+  "reviewed": true,
+  "seeds": 171,
+  "deleted": 12,
+  "modified": 0,
+  "added": 0,
+  "user_after": 159
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f028224",
+  "reviewed": true,
+  "seeds": 152,
+  "deleted": 11,
+  "modified": 0,
+  "added": 0,
+  "user_after": 141
+ },
+ {
+  "stem": "male_pilot_Crab_Cam_2_2_f000192",
+  "reviewed": true,
+  "user_after": 138
+ },
+ {
+  "stem": "male_pilot_Crab_Cam_2_2_f014016",
+  "reviewed": true,
+  "user_after": 115
+ },
+ {
+  "stem": "female_human_clip_f001252",
+  "reviewed": true,
+  "human_before": 91,
+  "deleted": 0,
+  "modified": 0,
+  "added": 6,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 4,
+   "add_water": 1,
+   "add_burrow": 1
+  },
+  "user_after": 97
+ },
+ {
+  "stem": "female_human_clip_f001760",
+  "reviewed": true,
+  "human_before": 1,
+  "deleted": 0,
+  "modified": 0,
+  "added": 72,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 48,
+   "add_burrow": 7,
+   "add_water": 1
+  },
+  "added_low": 16,
+  "user_after": 73
+ },
+ {
+  "stem": "female_human_clip_f000350",
+  "reviewed": true,
+  "human_before": 90,
+  "deleted": 0,
+  "modified": 0,
+  "added": 6,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 4,
+   "add_burrow": 1
+  },
+  "added_low": 1,
+  "user_after": 96
+ },
+ {
+  "stem": "female_human_clip_f001600",
+  "reviewed": true,
+  "human_before": 86,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 5
+  },
+  "user_after": 91
+ },
+ {
+  "stem": "female_human_clip_f001046",
+  "reviewed": true,
+  "human_before": 93,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 4,
+   "add_burrow": 1
+  },
+  "user_after": 98
+ },
+ {
+  "stem": "female_human_clip_f000481",
+  "reviewed": true,
+  "human_before": 93,
+  "deleted": 0,
+  "modified": 0,
+  "added": 10,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 6,
+   "add_burrow": 2
+  },
+  "added_low": 2,
+  "user_after": 103
+ },
+ {
+  "stem": "female_human_clip_f001470",
+  "reviewed": true,
+  "human_before": 89,
+  "deleted": 0,
+  "modified": 0,
+  "added": 1,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 1
+  },
+  "user_after": 90
+ },
+ {
+  "stem": "female_human_clip_f000967",
+  "reviewed": true,
+  "human_before": 91,
+  "deleted": 0,
+  "modified": 0,
+  "added": 4,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 4
+  },
+  "user_after": 95
+ },
+ {
+  "stem": "female_human_clip_f000847",
+  "reviewed": true,
+  "human_before": 90,
+  "deleted": 0,
+  "modified": 0,
+  "added": 6,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 2,
+   "add": 4
+  },
+  "user_after": 96
+ },
+ {
+  "stem": "female_human_clip_f000797",
+  "reviewed": true,
+  "human_before": 94,
+  "deleted": 0,
+  "modified": 0,
+  "added": 7,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 1,
+   "add": 6
+  },
+  "user_after": 101
+ },
+ {
+  "stem": "female_human_clip_f001001",
+  "reviewed": true,
+  "human_before": 91,
+  "deleted": 0,
+  "modified": 0,
+  "added": 6,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 3,
+   "add": 3
+  },
+  "user_after": 97
+ },
+ {
+  "stem": "female_human_clip_f000698",
+  "reviewed": true,
+  "human_before": 92,
+  "deleted": 0,
+  "modified": 0,
+  "added": 3,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 3
+  },
+  "user_after": 95
+ },
+ {
+  "stem": "female_human_clip_f000713",
+  "reviewed": true,
+  "human_before": 92,
+  "deleted": 0,
+  "modified": 0,
+  "added": 6,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 6
+  },
+  "user_after": 98
+ },
+ {
+  "stem": "female_human_clip_f000875",
+  "reviewed": true,
+  "human_before": 95,
+  "deleted": 0,
+  "modified": 0,
+  "added": 3,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 2,
+   "add_burrow": 1
+  },
+  "user_after": 98
+ },
+ {
+  "stem": "female_human_clip_f000892",
+  "reviewed": true,
+  "human_before": 92,
+  "deleted": 0,
+  "modified": 0,
+  "added": 5,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add": 5
+  },
+  "user_after": 97
+ },
+ {
+  "stem": "female_human_clip_f000899",
+  "reviewed": true,
+  "human_before": 89,
+  "deleted": 0,
+  "modified": 0,
+  "added": 3,
+  "dup_skipped": 0,
+  "added_tags": {
+   "add_burrow": 1,
+   "add": 2
+  },
+  "user_after": 92
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f000576",
+  "reviewed": true,
+  "seeds": 100,
+  "deleted": 12,
+  "modified": 0,
+  "added": 6,
+  "added_low": 6,
+  "user_after": 94
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f007488",
+  "reviewed": true,
+  "seeds": 83,
+  "deleted": 7,
+  "modified": 0,
+  "added": 13,
+  "added_low": 13,
+  "user_after": 89
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f014400",
+  "reviewed": true,
+  "seeds": 78,
+  "deleted": 7,
+  "modified": 0,
+  "added": 8,
+  "added_low": 8,
+  "user_after": 79
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f021312",
+  "reviewed": true,
+  "seeds": 76,
+  "deleted": 8,
+  "modified": 0,
+  "added": 8,
+  "added_low": 8,
+  "user_after": 76
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f028224",
+  "reviewed": true,
+  "seeds": 62,
+  "deleted": 16,
+  "modified": 0,
+  "added": 15,
+  "added_low": 15,
+  "user_after": 61
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f000192",
+  "reviewed": true,
+  "seeds": 74,
+  "deleted": 12,
+  "modified": 0,
+  "added": 14,
+  "added_low": 14,
+  "user_after": 76
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f007104",
+  "reviewed": true,
+  "seeds": 69,
+  "deleted": 12,
+  "modified": 0,
+  "added": 16,
+  "added_low": 16,
+  "user_after": 73
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f014016",
+  "reviewed": true,
+  "seeds": 101,
+  "deleted": 17,
+  "modified": 0,
+  "added": 10,
+  "added_low": 10,
+  "user_after": 94
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f020928",
+  "reviewed": true,
+  "seeds": 86,
+  "deleted": 12,
+  "modified": 0,
+  "added": 20,
+  "added_low": 20,
+  "user_after": 94
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f028608",
+  "reviewed": true,
+  "seeds": 83,
+  "deleted": 10,
+  "modified": 0,
+  "added": 11,
+  "added_low": 11,
+  "user_after": 84
+ }
+]

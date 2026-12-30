@@ -1,0 +1,136 @@
+{
+ "sex": "female",
+ "kind": "human",
+ "video_key": "clip",
+ "frame_idx": 481,
+ "v001_slp": "data/labels/female_vlm/female_labels.v002.vlm_revised_v001.slp",
+ "nodes": [
+  "FBody"
+ ],
+ "first_vlm_index": 93,
+ "n_instances": 103,
+ "qc": [
+  {
+   "id": "V102",
+   "index": 102,
+   "center": [
+    2164.5,
+    24.2
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    1
+   ]
+  },
+  {
+   "id": "V101",
+   "index": 101,
+   "center": [
+    3348.1,
+    954.2
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    2
+   ]
+  },
+  {
+   "id": "V96",
+   "index": 96,
+   "center": [
+    3356.5,
+    650.2
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    3
+   ]
+  },
+  {
+   "id": "V93",
+   "index": 93,
+   "center": [
+    3814.2,
+    1720.4
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    4
+   ]
+  },
+  {
+   "id": "V98",
+   "index": 98,
+   "center": [
+    4100.2,
+    1554.2
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    5
+   ]
+  },
+  {
+   "id": "V99",
+   "index": 99,
+   "center": [
+    4604.0,
+    1417.9
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    6
+   ]
+  },
+  {
+   "id": "V100",
+   "index": 100,
+   "center": [
+    4030.0,
+    2105.9
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    7
+   ]
+  },
+  {
+   "id": "V97",
+   "index": 97,
+   "center": [
+    4038.5,
+    1954.4
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    8
+   ]
+  },
+  {
+   "id": "V94",
+   "index": 94,
+   "center": [
+    4068.7,
+    1872.3
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    9
+   ]
+  },
+  {
+   "id": "V95",
+   "index": 95,
+   "center": [
+    4090.2,
+    1985.8
+   ],
+   "sheet": [
+    "female_human_clip_f000481_qc_01.jpg",
+    10
+   ]
+  }
+ ],
+ "overview": [],
+ "low": []
+}

@@ -1,0 +1,6 @@
+{"delete": ["V1", "V6", "V109", "V18", "V52", "V20", "V81", "V82", "V86", "V158"],
+ "low": {"L18": "add", "L28": "add", "L10": "add", "L36": "add", "L9": "add", "L53": "add", "L19": "add", "L25": "add", "L218": "add", "L164": "add",
+         "L120": "add", "L3": "add", "L6": "add", "L65": "add", "L4": "add", "L205": "add", "L237": "add"},
+ "marks": [[1630, 1507], [2245, 2365], [2440, 2455], [3380, 2370], [3225, 2580], [4205, 2232], [2605, 3478]],
+ "points": [{"Shell": [4932, 1428], "Elbow": [4906, 1413], "Claw": [4878, 1432]}],
+ "notes": "QC 4 sheets: deleted water-blob detections (V1, V6, V109, V82), duplicates (V18=V22, V52=V50, V20=V21), faint/unclear V81, V86, V158. Low sheets: 17 missed males added incl. extended-claw L10, L28, L9, L53, L65. Overview r1c2: 1 extended-claw male added manually."}

@@ -1,0 +1,12 @@
+versions python 3.13.13 sleap-nn 0.3.3 sleap-io 0.9.2 torch 2.13.0+cu130 lightning 2.6.5
+burrows ['/Users/krystianrzeczycki/LLP Proj/Daniel_videos/clip_cam2_8k.mp4'] ['Burrow'] [(563, 282), (948, 282), (949, 0)]
+2026-12-23 10:57:22 | sleap-nn 0.3.3 | Python 3.13.13 | PyTorch 2.13.0+cu130 | CUDA 13.0 | 1 GPU(s)
+2026-12-23 10:57:24 | Loaded inference model | type=centroid+centered_instance | backbone=unet | nodes=5 | device=cuda | batch_size=1 | peak_threshold=0.2 | max_instances=None | integral_refinement=integral | paf_workers=0
+2026-12-23 10:57:25 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4 | frames=2 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+2026-12-23 10:57:38 | Inference complete | frames=2 | instances=366 (183.00/frame) | elapsed=6.1s | throughput=0.3 fps | tracking=False
+male: 2 frames, 366 crabs, per frame {20928: 178, 21600: 188} nodes ['Shell', 'Shoulder', 'Elbow', 'Claw', 'Arm'] (24 s) -> pred_male.slp
+2026-12-23 10:57:49 | sleap-nn 0.3.3 | Python 3.13.13 | PyTorch 2.13.0+cu130 | CUDA 13.0 | 1 GPU(s)
+2026-12-23 10:57:50 | Loaded inference model | type=centroid+centered_instance | backbone=unet | nodes=1 | device=cuda | batch_size=1 | peak_threshold=0.2 | max_instances=None | integral_refinement=integral | paf_workers=0
+2026-12-23 10:57:51 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4 | frames=2 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+2026-12-23 10:57:56 | Inference complete | frames=2 | instances=227 (113.50/frame) | elapsed=4.6s | throughput=0.4 fps | tracking=False
+female: 2 frames, 227 crabs, per frame {20928: 114, 21600: 113} nodes ['FBody'] (9 s) -> pred_female.slp

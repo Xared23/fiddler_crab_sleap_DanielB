@@ -1,0 +1,4 @@
+{"seeds": {"S5": "keep", "S31": "keep", "S36": "keep", "S44": "keep", "S59": "keep", "S63": "keep", "S70": "keep", "S90": "keep", "S140": "keep", "S147": "keep",
+           "S24": "delete", "S30": "delete", "S43": "delete", "S64": "delete", "S75": "delete", "S76": "delete", "S77": "delete", "S83": "delete", "S85": "delete", "S94": "delete", "S95": "delete", "S96": "delete"},
+ "added": [],
+ "notes": "Seed sheet reviewed; overview tiles not viewed. Kept S31 over duplicate S30. Deleted water patch S43, burrow/dark detections without visible major claw, and S96 (female model 0.7)."}

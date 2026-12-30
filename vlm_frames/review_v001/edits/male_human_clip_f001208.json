@@ -1,0 +1,4 @@
+{"qc": {},
+ "candidates": {"C123": "add_burrow", "C2": "add", "C99": "add_burrow", "C121": "add_burrow", "C19": "add"},
+ "added": [],
+ "notes": "Skipped C29 (no clear claw), C53 (recurring water-patch false positive), C0 (likely duplicate of C2 at image top)."}

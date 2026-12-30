@@ -1,0 +1,532 @@
+[
+ {
+  "stem": "female_new_Crab_Cam_2_2_f000576",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 100,
+  "seeds_review": 34,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f007104",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 125,
+  "seeds_review": 16,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f007488",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 83,
+  "seeds_review": 30,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f014400",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 78,
+  "seeds_review": 31,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f020928",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 137,
+  "seeds_review": 20,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f021312",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 76,
+  "seeds_review": 31,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_2_f028224",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 62,
+  "seeds_review": 30,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_2_f028608",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 152,
+  "seeds_review": 36,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f000192",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 74,
+  "seeds_review": 37,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f003648",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 150,
+  "seeds_review": 30,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f007104",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 69,
+  "seeds_review": 30,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f010560",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 150,
+  "seeds_review": 31,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f014016",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 101,
+  "seeds_review": 40,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f017472",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 182,
+  "seeds_review": 32,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f020928",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 86,
+  "seeds_review": 35,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f024384",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 171,
+  "seeds_review": 22,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "male_new_Crab_Cam_2_3_f028224",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 152,
+  "seeds_review": 25,
+  "sheets": 1,
+  "overview": 16
+ },
+ {
+  "stem": "female_new_Crab_Cam_2_3_f028608",
+  "qc": 0,
+  "qc_flagged": 0,
+  "candidates": 0,
+  "seeds": 83,
+  "seeds_review": 31,
+  "sheets": 1,
+  "overview": 25
+ },
+ {
+  "stem": "male_human_clip_f000000",
+  "qc": 149,
+  "qc_flagged": 24,
+  "candidates": 13,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000084",
+  "qc": 152,
+  "qc_flagged": 19,
+  "candidates": 13,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000151",
+  "qc": 153,
+  "qc_flagged": 22,
+  "candidates": 7,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000205",
+  "qc": 148,
+  "qc_flagged": 23,
+  "candidates": 10,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000302",
+  "qc": 148,
+  "qc_flagged": 23,
+  "candidates": 6,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000350",
+  "qc": 90,
+  "qc_flagged": 21,
+  "candidates": 14,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000453",
+  "qc": 134,
+  "qc_flagged": 23,
+  "candidates": 10,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000481",
+  "qc": 93,
+  "qc_flagged": 28,
+  "candidates": 20,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000604",
+  "qc": 135,
+  "qc_flagged": 21,
+  "candidates": 7,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000682",
+  "qc": 129,
+  "qc_flagged": 10,
+  "candidates": 5,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000698",
+  "qc": 92,
+  "qc_flagged": 11,
+  "candidates": 8,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000713",
+  "qc": 92,
+  "qc_flagged": 13,
+  "candidates": 12,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000755",
+  "qc": 130,
+  "qc_flagged": 13,
+  "candidates": 8,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000774",
+  "qc": 128,
+  "qc_flagged": 17,
+  "candidates": 6,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000797",
+  "qc": 94,
+  "qc_flagged": 17,
+  "candidates": 11,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000847",
+  "qc": 90,
+  "qc_flagged": 17,
+  "candidates": 13,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000875",
+  "qc": 95,
+  "qc_flagged": 19,
+  "candidates": 11,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000892",
+  "qc": 92,
+  "qc_flagged": 15,
+  "candidates": 9,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000899",
+  "qc": 89,
+  "qc_flagged": 9,
+  "candidates": 11,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000906",
+  "qc": 129,
+  "qc_flagged": 13,
+  "candidates": 4,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f000967",
+  "qc": 91,
+  "qc_flagged": 14,
+  "candidates": 10,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f000984",
+  "qc": 125,
+  "qc_flagged": 11,
+  "candidates": 8,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 4,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f001001",
+  "qc": 91,
+  "qc_flagged": 20,
+  "candidates": 11,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f001046",
+  "qc": 93,
+  "qc_flagged": 17,
+  "candidates": 11,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f001057",
+  "qc": 126,
+  "qc_flagged": 13,
+  "candidates": 8,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 4,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f001208",
+  "qc": 128,
+  "qc_flagged": 13,
+  "candidates": 8,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f001252",
+  "qc": 91,
+  "qc_flagged": 21,
+  "candidates": 14,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f001359",
+  "qc": 130,
+  "qc_flagged": 16,
+  "candidates": 12,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f001470",
+  "qc": 89,
+  "qc_flagged": 17,
+  "candidates": 10,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f001510",
+  "qc": 131,
+  "qc_flagged": 13,
+  "candidates": 6,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f001593",
+  "qc": 138,
+  "qc_flagged": 17,
+  "candidates": 6,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f001600",
+  "qc": 86,
+  "qc_flagged": 13,
+  "candidates": 9,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 3,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f001661",
+  "qc": 132,
+  "qc_flagged": 9,
+  "candidates": 8,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ },
+ {
+  "stem": "female_human_clip_f001760",
+  "qc": 1,
+  "qc_flagged": 0,
+  "candidates": 72,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 2,
+  "overview": 0
+ },
+ {
+  "stem": "male_human_clip_f001762",
+  "qc": 128,
+  "qc_flagged": 18,
+  "candidates": 12,
+  "seeds": 0,
+  "seeds_review": 0,
+  "sheets": 5,
+  "overview": 0
+ }
+]

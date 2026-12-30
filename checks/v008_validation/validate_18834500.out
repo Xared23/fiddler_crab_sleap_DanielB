@@ -1,0 +1,69 @@
+2026-12-02 08:11:37 | sleap-nn 0.3.3 | Python 3.13.13 | PyTorch 2.13.0+cu130 | CUDA 13.0 | 1 GPU(s)
+2026-12-02 08:11:38 | Loaded inference model | type=centroid+centered_instance | backbone=unet | nodes=5 | device=cuda | batch_size=1 | peak_threshold=0.2 | max_instances=None | integral_refinement=integral | paf_workers=0
+2026-12-02 08:11:39 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:11:44 male v008 Crab_Cam_2_2 20928 predictions 141
+2026-12-02 08:11:45 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:11:48 male v008 Crab_Cam_2_3 10560 predictions 159
+2026-12-02 08:11:50 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/clip_cam2_8k.mp4 | frames=2 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:11:54 male v008 clip 84 predictions 166
+08:11:54 male v008 clip 1359 predictions 126
+08:11:54 male v008 v008_val/all4 P=0.824 R=0.853 F1=0.838
+08:11:54 male v008 v008_val/clip2 P=0.873 R=0.889 F1=0.881
+08:11:54 male v008 v008_val/vlm2 P=0.777 R=0.818 F1=0.797
+08:11:54 male v008 human_original/clip2 P=0.860 R=0.903 F1=0.881
+08:11:54 male v008 v008_val/Crab_Cam_2_2_20928 P=0.816 R=0.865 F1=0.839
+08:11:55 male v008 v008_val/Crab_Cam_2_3_10560 P=0.742 R=0.776 F1=0.759
+08:11:55 male v008 v008_val/clip_84 P=0.843 R=0.892 F1=0.867
+08:11:55 male v008 v008_val/clip_1359 P=0.913 R=0.885 F1=0.898
+2026-12-02 08:11:55 | sleap-nn 0.3.3 | Python 3.13.13 | PyTorch 2.13.0+cu130 | CUDA 13.0 | 1 GPU(s)
+2026-12-02 08:11:55 | Loaded inference model | type=centroid+centered_instance | backbone=unet | nodes=5 | device=cuda | batch_size=1 | peak_threshold=0.2 | max_instances=None | integral_refinement=integral | paf_workers=0
+2026-12-02 08:11:56 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:11:58 male previous Crab_Cam_2_2 20928 predictions 123
+2026-12-02 08:11:58 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:01 male previous Crab_Cam_2_3 10560 predictions 139
+2026-12-02 08:12:03 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/clip_cam2_8k.mp4 | frames=2 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:07 male previous clip 84 predictions 151
+08:12:07 male previous clip 1359 predictions 130
+08:12:07 male previous v008_val/all4 P=0.921 R=0.874 F1=0.897
+08:12:07 male previous v008_val/clip2 P=0.943 R=0.923 F1=0.933
+08:12:07 male previous v008_val/vlm2 P=0.897 R=0.825 F1=0.859
+08:12:07 male previous human_original/clip2 P=0.915 R=0.924 F1=0.919
+08:12:07 male previous v008_val/Crab_Cam_2_2_20928 P=0.919 R=0.850 F1=0.883
+08:12:08 male previous v008_val/Crab_Cam_2_3_10560 P=0.878 R=0.803 F1=0.838
+08:12:08 male previous v008_val/clip_84 P=0.967 R=0.930 F1=0.948
+08:12:08 male previous v008_val/clip_1359 P=0.915 R=0.915 F1=0.915
+2026-12-02 08:12:08 | sleap-nn 0.3.3 | Python 3.13.13 | PyTorch 2.13.0+cu130 | CUDA 13.0 | 1 GPU(s)
+2026-12-02 08:12:08 | Loaded inference model | type=centroid+centered_instance | backbone=unet | nodes=1 | device=cuda | batch_size=1 | peak_threshold=0.2 | max_instances=None | integral_refinement=integral | paf_workers=0
+2026-12-02 08:12:09 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:11 female v008 Crab_Cam_2_2 14400 predictions 98
+2026-12-02 08:12:12 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:14 female v008 Crab_Cam_2_3 20928 predictions 114
+2026-12-02 08:12:16 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/clip_cam2_8k.mp4 | frames=2 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:21 female v008 clip 481 predictions 96
+08:12:21 female v008 clip 1252 predictions 95
+08:12:21 female v008 v008_val/all4 P=0.695 R=0.828 F1=0.756
+08:12:21 female v008 v008_val/clip2 P=0.770 R=0.774 F1=0.772
+08:12:21 female v008 v008_val/vlm2 P=0.627 R=0.899 F1=0.739
+08:12:21 female v008 human_original/clip2 P=0.738 R=0.766 F1=0.752
+08:12:21 female v008 v008_val/Crab_Cam_2_2_14400 P=0.663 R=0.929 F1=0.774
+08:12:21 female v008 v008_val/Crab_Cam_2_3_20928 P=0.596 R=0.872 F1=0.708
+08:12:21 female v008 v008_val/clip_481 P=0.760 R=0.745 F1=0.753
+08:12:21 female v008 v008_val/clip_1252 P=0.779 R=0.804 F1=0.791
+2026-12-02 08:12:21 | sleap-nn 0.3.3 | Python 3.13.13 | PyTorch 2.13.0+cu130 | CUDA 13.0 | 1 GPU(s)
+2026-12-02 08:12:21 | Loaded inference model | type=centroid+centered_instance | backbone=unet | nodes=1 | device=cuda | batch_size=1 | peak_threshold=0.2 | max_instances=None | integral_refinement=integral | paf_workers=0
+2026-12-02 08:12:22 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_2.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:24 female previous Crab_Cam_2_2 14400 predictions 58
+2026-12-02 08:12:25 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/crab_vids/Crab_Cam_2_3.mp4 | frames=1 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:27 female previous Crab_Cam_2_3 20928 predictions 59
+2026-12-02 08:12:29 | Starting inference | source=/scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/clip_cam2_8k.mp4 | frames=2 | videos=1 | shape=4320x7680x3 | fps=29.97002997002997 | tracking=False
+08:12:34 female previous clip 481 predictions 70
+08:12:34 female previous clip 1252 predictions 72
+08:12:34 female previous v008_val/all4 P=0.849 R=0.651 F1=0.737
+08:12:34 female previous v008_val/clip2 P=0.859 R=0.642 F1=0.735
+08:12:34 female previous v008_val/vlm2 P=0.838 R=0.662 F1=0.740
+08:12:34 female previous human_original/clip2 P=0.824 R=0.636 F1=0.718
+08:12:34 female previous v008_val/Crab_Cam_2_2_14400 P=0.897 R=0.743 F1=0.812
+08:12:34 female previous v008_val/Crab_Cam_2_3_20928 P=0.780 R=0.590 F1=0.672
+08:12:34 female previous v008_val/clip_481 P=0.843 R=0.602 F1=0.702
+08:12:34 female previous v008_val/clip_1252 P=0.875 R=0.685 F1=0.768
+08:12:34 wrote /scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/checks/v008_validation/VALIDATION_v008.json
