@@ -1,0 +1,9 @@
+[compare] hand_male: chosen max_gap 60; at 60 through gap 30: precision_ok True, recall_ok True 
+[compare] hand_female: chosen max_gap 60; at 60 through gap 30: precision_ok True, recall_ok True 
+[compare] s1_male: chosen max_gap 15; at 60 through gap 30: precision_ok False, recall_ok True 20:precision
+[compare] s1f: chosen max_gap 15; at 60 through gap 30: precision_ok False, recall_ok True 20:precision 30:precision
+[compare] wrote logs/female_gap_bridging_v001/compare/Crab_Cam_2_3/all/comparison_by_gap.csv, comparison_by_horizon.csv, promotion.json
+[compare] hand_male: chosen horizon 60; promotion PASS
+[compare] hand_female: chosen horizon 60; promotion PASS
+[compare] s1_male: chosen horizon 15; promotion FAIL 20:precision
+[compare] s1f: chosen horizon 15; promotion FAIL 20:precision,30:precision

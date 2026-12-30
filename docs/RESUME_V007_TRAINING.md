@@ -199,7 +199,7 @@ history. The centered model is finished and should NOT be resubmitted.
 - [CPU resume check](../checks/v007_19f/pause_15256499/RESUME_CHECK.json)
 - [75-epoch snapshot record](../models/v007_19f/centroid/milestones/epoch_0075/snapshot.json)
 - [100-epoch snapshot record](../models/v007_19f/centroid/milestones/epoch_0100/snapshot.json)
-- [Future resume script](../jobs/resume_v007_centroid.sh)
+- [Future resume script](../legacy/jobs/resume_v007_centroid.sh) (frozen in `legacy/`; see [legacy/README.md](../legacy/README.md))
 
 `jobs/maintain_v007.sh verify-resume` can run the CPU-only checks again through
 Slurm without starting training, if requested. Do not rerun `preserve` against

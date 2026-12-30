@@ -1,0 +1,9 @@
+# Vision-model wiring on the blind female sample (checks/female_blind_labels_v001) with the
+# stub model, which answers `unsure` to everything: it shows the calls table and the
+# per-group scoring end to end and hands no group to the model. Swap `model` once a real
+# model is registered in fiddler_crab.vlm.interface.MODELS (docs/handoff_v008/VLM_PLAN.md).
+run_id: female_blind_vlm_stub_v001
+output_root: outputs/female_blind_vlm_stub_v001
+stages:
+  vlm_calls: {sample: checks/female_blind_labels_v001, model: stub, repeats: 2}
+  vlm_score: {labels: [checks/female_blind_labels_v001/labels.csv], bar: 0.95}

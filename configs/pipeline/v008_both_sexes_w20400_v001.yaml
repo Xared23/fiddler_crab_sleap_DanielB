@@ -1,0 +1,31 @@
+# Males and females on the same 2,000 frames (20400-22399, 67 s) of both cameras, for the
+# male/female and before/after-bridging comparison figures (`crab analyze track-figures`).
+# - females: the full-video pilot runs, sliced to the window (as checks/female_gap_bridging_v001
+#   did), as gap-bridging observations, then learned S1 bridging;
+# - males: v008 male chunks (threshold 0.2) through the body-first tracker, then S1 bridging.
+#   S1 and the tracker parameters were fitted on v007 males; on v008 males they are untested.
+# Needs the full-video v008 chunks and pilot runs (not in git):
+#   sbatch jobs/pipeline_run.slurm configs/pipeline/v008_both_sexes_w20400_v001.yaml
+run_id: v008_both_sexes_w20400_v001
+output_root: outputs/v008_both_sexes_w20400_v001
+cameras:
+  Crab_Cam_2_2:
+    video: crab_vids/Crab_Cam_2_2.mp4
+    frames: [20400, 22400]
+    size: [7680, 4320]
+    female_chunks: predictions/v008_cam2_2/female_t005
+    male_chunks: predictions/v008_cam2_2/male_t020
+    female_pilot: checks/female_temporal_v008_cam2_2_full
+  Crab_Cam_2_3:
+    video: crab_vids/Crab_Cam_2_3.mp4
+    frames: [20400, 22400]
+    size: [7680, 4320]
+    female_chunks: predictions/v008_cam2_3/female_t005
+    male_chunks: predictions/v008_cam2_3/male_t020
+    female_pilot: checks/female_temporal_v008_cam2_3_full
+stages:
+  female_obs: {}
+  female_bridge: {config: configs/tracking/gap_bridging_v007.yaml}
+  female_agreement: {}
+  male_tracklets: {config: configs/tracking/body_first_v001.yaml}
+  male_bridge: {config: configs/tracking/gap_bridging_v007.yaml}

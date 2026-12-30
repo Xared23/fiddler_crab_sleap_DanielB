@@ -1,0 +1,8 @@
+{
+ "video": "Crab_Cam_2_3",
+ "start": 20400,
+ "stop": 24000,
+ "female_chunks": "predictions/v008_cam2_3/female_t005",
+ "male_chunks": "predictions/v008_cam2_3/male_t020",
+ "detections": 568785
+}

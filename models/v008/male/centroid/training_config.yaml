@@ -164,13 +164,13 @@ trainer_config:
   visualize_preds_during_training: false
   keep_viz: false
   viz_img_format: png
-  max_epochs: 75
+  max_epochs: 200
   seed: 42
   use_wandb: false
   save_ckpt: true
-  ckpt_dir: /scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/male
+  ckpt_dir: /scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/male_r200
   run_name: centroid
-  resume_ckpt_path: /scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/male/centroid/last-v1.ckpt
+  resume_ckpt_path: /scratch/gpfs/WBIALEK/db8682/fiddler_crab_sleap/models/v008/male_r200/centroid/last-v1.ckpt
   wandb:
     entity: null
     project: null
@@ -224,7 +224,7 @@ trainer_config:
     oks_scale: null
     match_threshold: 50.0
 name: ''
-description: 'v008 male centroid: human + VLM v003 labels; 75 epochs; fresh weights;
-  early stopping off'
+description: 'v008 male centroid r200: resumed from models/v008/male/centroid epoch
+  75 to 200 epochs; same labels/settings; early stopping off'
 sleap_nn_version: 0.3.3
 filename: ''

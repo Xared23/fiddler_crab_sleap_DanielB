@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Answer-key files for the female temporal pilot v002 (run with the SLEAP Python).
+"""Answer-key files for the female temporal pilot v002 (handoff copy) (run with the SLEAP Python).
 
   build <pilot_dir>                  answer_key/answer_key_fNNNNNN.slp, pre-filled with model suggestions
   score <pilot_dir> <key.slp> ...    score each version of the pipeline against YOUR labels

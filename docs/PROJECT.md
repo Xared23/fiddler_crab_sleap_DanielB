@@ -30,9 +30,9 @@ prediction: no region masks, weighting, filtering, or separate models.
 
 | Artifact | Path |
 | --- | --- |
-| Run decisions and limits | [`configs/v007_19f/run.yaml`](../configs/v007_19f/run.yaml) |
-| Full centroid config | [`configs/v007_19f/centroid.yaml`](../configs/v007_19f/centroid.yaml) |
-| Full pose config | [`configs/v007_19f/centered.yaml`](../configs/v007_19f/centered.yaml) |
+| Run decisions and limits | [`legacy/configs/v007_19f/run.yaml`](../legacy/configs/v007_19f/run.yaml) |
+| Full centroid config | [`legacy/configs/v007_19f/centroid.yaml`](../legacy/configs/v007_19f/centroid.yaml) |
+| Full pose config | [`legacy/configs/v007_19f/centered.yaml`](../legacy/configs/v007_19f/centered.yaml) |
 | Fixed split, counts, checksums, source provenance | [`data/labels/v007_19f/manifest.json`](../data/labels/v007_19f/manifest.json) |
 | Derived training/validation labels | `data/labels/v007_19f/{train,val}.slp` |
 | Original collaborator file, unchanged backup | `data/labels/v007_19f/source/danlabels.v007.collaborator.slp` |
@@ -156,6 +156,12 @@ validation. Narrow `.gitignore` exceptions include only this demo's payloads.
 The user authorized replacement on GitHub; local completion and successful push
 have separate receipts. See [2,000-frame replacement notes](demo/REPLACEMENT_2000.md)
 and [historical archive/demo preparation](demo/PREPARATION.md).
+
+A 2,000-frame demo, `demo/crab_cam2_2_middle_2000/` (original frames 13410–15409
+in losslessly copied video chunks, matching v007 SLPs and dataframe rows per
+chunk; require its `DEMO_COMPLETE.json`), was prepared on `my-code` and copied
+onto `sam` beside the 300-frame demo, which `sam` keeps as the gap-bridging
+reference set. See [2,000-frame demo notes](demo/REPLACEMENT_2000.md).
 
 ## Original-prediction dataset organization: separate agent task
 

@@ -1,0 +1,128 @@
+{
+  "baseline": "hand_male",
+  "command": "bridge_gaps.py compare --variant hand_male=logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_0,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_1,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_2,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_3,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_4, --variant hand_female=logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_0,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_1,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_2,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_3,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_4, --variant s1_male=logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_0,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_1,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_2,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_3,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_4, --variant s1f=logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_0,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_1,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_2,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_3,logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_4, --fold all --through-gap 30 --out logs/female_gap_bridging_v001/compare/Crab_Cam_2_2/all --force",
+  "demo_horizon": null,
+  "fold": "all",
+  "horizon": 60,
+  "profile": "short",
+  "rule_precision": 1.0,
+  "through_gap": 30,
+  "variants": {
+    "hand_female": {
+      "chosen": 60,
+      "promotion": {
+        "failing": [],
+        "gaps": [
+          1,
+          2,
+          3,
+          5,
+          10,
+          15,
+          20,
+          30
+        ],
+        "horizon": 60,
+        "ok": true,
+        "precision_ok": true,
+        "recall_ok": true,
+        "through_gap": 30
+      },
+      "sweeps": [
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_0",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_1",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_2",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_3",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_female/seed_4"
+      ]
+    },
+    "hand_male": {
+      "chosen": 60,
+      "promotion": {
+        "failing": [],
+        "gaps": [
+          1,
+          2,
+          3,
+          5,
+          10,
+          15,
+          20,
+          30
+        ],
+        "horizon": 60,
+        "ok": true,
+        "precision_ok": true,
+        "recall_ok": true,
+        "through_gap": 30
+      },
+      "sweeps": [
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_0",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_1",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_2",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_3",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/hand_male/seed_4"
+      ]
+    },
+    "s1_male": {
+      "chosen": 10,
+      "promotion": {
+        "failing": [
+          "20:precision"
+        ],
+        "gaps": [
+          1,
+          2,
+          3,
+          5,
+          10,
+          15,
+          20,
+          30
+        ],
+        "horizon": 60,
+        "ok": false,
+        "precision_ok": false,
+        "recall_ok": true,
+        "through_gap": 30
+      },
+      "sweeps": [
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_0",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_1",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_2",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_3",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1_male/seed_4"
+      ]
+    },
+    "s1f": {
+      "chosen": 10,
+      "promotion": {
+        "failing": [
+          "20:precision"
+        ],
+        "gaps": [
+          1,
+          2,
+          3,
+          5,
+          10,
+          15,
+          20,
+          30
+        ],
+        "horizon": 60,
+        "ok": false,
+        "precision_ok": false,
+        "recall_ok": true,
+        "through_gap": 30
+      },
+      "sweeps": [
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_0",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_1",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_2",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_3",
+        "logs/female_gap_bridging_v001/sweeps/Crab_Cam_2_2/s1f/seed_4"
+      ]
+    }
+  }
+}

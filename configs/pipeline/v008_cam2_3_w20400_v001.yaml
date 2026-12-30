@@ -1,0 +1,21 @@
+# Female path on Crab_Cam_2_3 frames 20400-24000 (the hand-off's pilot window), reusing the
+# full-video v008 predictions: the frozen pilot's track stage, its tracks as gap-bridging
+# observations, learned S1 bridging, and agreement with the pilot's own links.
+# Needs the video and the prediction chunks (not in git):
+#   sbatch jobs/pipeline_run.slurm configs/pipeline/v008_cam2_3_w20400_v001.yaml
+# Without the chunks, `crab run` prints the GPU array command that makes them.
+run_id: v008_cam2_3_w20400_v001
+output_root: outputs/v008_cam2_3_w20400_v001
+cameras:
+  Crab_Cam_2_3:
+    video: crab_vids/Crab_Cam_2_3.mp4
+    frames: [20400, 24000]
+    size: [7680, 4320]
+    female_chunks: predictions/v008_cam2_3/female_t005
+    male_chunks: predictions/v008_cam2_3/male_t020
+stages:
+  predict: {female_threshold: 0.05, male_threshold: 0.2, span: 3600}
+  female_pilot: {ak_frames: [20928, 21600]}
+  female_obs: {}
+  female_bridge: {config: configs/tracking/gap_bridging_v007.yaml}
+  female_agreement: {}
